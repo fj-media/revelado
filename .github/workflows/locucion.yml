@@ -3,6 +3,8 @@ on:
   push:
     paths: ["pedidos-voz/*.json"]
   workflow_dispatch:
+  schedule:
+    - cron: "40 8 * * *"
 permissions:
   contents: write
 concurrency: { group: locucion, cancel-in-progress: false }
@@ -28,23 +30,38 @@ jobs:
                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
               r = json.loads(urllib.request.urlopen(req, timeout=180).read())
               return base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+          import re
+          def dur(f):
+              return float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f],capture_output=True,text=True).stdout)
           for p in sorted(glob.glob("pedidos-voz/*.json")):
               pid = os.path.splitext(os.path.basename(p))[0]; out = f"audio/{pid}"
-              if os.path.isdir(out): continue
-              os.makedirs(out); d = json.load(open(p, encoding="utf-8"))
+              if os.path.isdir(out) and glob.glob(f"{out}/*.wav"): continue
+              os.makedirs(out, exist_ok=True); d = json.load(open(p, encoding="utf-8"))
               loc = cfg["locutores"][d.get("locutor", "narrador")]
-              for i, frase in enumerate(d["frases"], 1):
-                  for intento in range(4):
-                      try:
-                          pcm = tts(loc["direccion"] + "\n\n" + frase, loc["voz"], cfg["modelo"]); break
-                      except urllib.error.HTTPError as e:
-                          print(i, e.code, e.read()[:200]); time.sleep(30)
-                  else: raise SystemExit(f"Falla la frase {i}")
-                  raw = f"{out}/{i:02d}.pcm"; open(raw, "wb").write(pcm)
-                  subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw,
-                                  "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
-                                  "-ar", "48000", f"{out}/{i:02d}.wav"], check=True)
-                  os.remove(raw); print("frase", i, "OK"); time.sleep(32)
+              frases = d["frases"]
+              texto = loc["direccion"] + cfg.get("pausa", "") + "\n\n" + " ".join(frases)
+              for intento in range(3):
+                  try:
+                      pcm = tts(texto, loc["voz"], cfg["modelo"]); break
+                  except urllib.error.HTTPError as e:
+                      print("intento", intento, e.code, e.read()[:200]); time.sleep(60)
+              else:
+                  print("Sin cuota para", pid); continue
+              raw = f"{out}/todo.pcm"; open(raw, "wb").write(pcm)
+              full = f"{out}/todo.wav"
+              subprocess.run(["ffmpeg","-loglevel","error","-y","-f","s16le","-ar","24000","-ac","1","-i",raw,"-ar","48000",full],check=True); os.remove(raw)
+              # cortar por los silencios mas largos
+              r = subprocess.run(["ffmpeg","-i",full,"-af","silencedetect=noise=-40dB:d=0.25","-f","null","-"],capture_output=True,text=True).stderr
+              ss = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", r)]; se = [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", r)]
+              total = dur(full); gaps = [(e - s, s, e) for s, e in zip(ss, se) if s > 0.2 and e < total - 0.1]
+              cuts = sorted(sorted(gaps, reverse=True)[:len(frases) - 1], key=lambda g: g[1])
+              if len(cuts) != len(frases) - 1: print("Cortes insuficientes", len(cuts)); continue
+              bounds = [0.0] + [ (s + e) / 2 for _, s, e in cuts ] + [total]
+              for i in range(len(frases)):
+                  subprocess.run(["ffmpeg","-loglevel","error","-y","-i",full,"-ss",str(bounds[i]),"-to",str(bounds[i+1]),
+                                  "-af","silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+                                  f"{out}/{i+1:02d}.wav"],check=True)
+              print(pid, "OK", len(frases), "frases")
           PY
       - name: Guardar
         run: |
