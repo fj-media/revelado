@@ -1,0 +1,21 @@
+name: Comprobar claves
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/comprobar-claves.yml']
+jobs:
+  claves:
+    runs-on: ubuntu-latest
+    steps:
+      - name: TMDB
+        env: { T: "${{ secrets.TMDB_TOKEN }}" }
+        run: |
+          test -n "$T" || { echo "Falta TMDB_TOKEN"; exit 1; }
+          code=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $T" https://api.themoviedb.org/3/configuration)
+          echo "TMDB responde $code"; test "$code" = 200
+      - name: Gemini
+        env: { K: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          test -n "$K" || { echo "Falta GEMINI_API_KEY"; exit 1; }
+          code=$(curl -s -o /dev/null -w "%{http_code}" "https://generativelanguage.googleapis.com/v1beta/models?key=$K")
+          echo "Gemini responde $code"; test "$code" = 200
