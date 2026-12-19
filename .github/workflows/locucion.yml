@@ -1,0 +1,55 @@
+name: Locución
+on:
+  push:
+    paths: ["pedidos-voz/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: locucion, cancel-in-progress: false }
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 - <<'PY'
+          import json, glob, os, base64, urllib.request, urllib.error, subprocess, time
+          key = os.environ["GEMINI_API_KEY"]
+          cfg = json.load(open("sistema/voces.json", encoding="utf-8"))
+          def tts(texto, voz, modelo):
+              body = {"contents": [{"parts": [{"text": texto}]}],
+                      "generationConfig": {"responseModalities": ["AUDIO"],
+                                           "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voz}}}}}
+              req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent",
+                    data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
+              r = json.loads(urllib.request.urlopen(req, timeout=180).read())
+              return base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+          for p in sorted(glob.glob("pedidos-voz/*.json")):
+              pid = os.path.splitext(os.path.basename(p))[0]; out = f"audio/{pid}"
+              if os.path.isdir(out): continue
+              os.makedirs(out); d = json.load(open(p, encoding="utf-8"))
+              loc = cfg["locutores"][d.get("locutor", "narrador")]
+              for i, frase in enumerate(d["frases"], 1):
+                  for intento in range(4):
+                      try:
+                          pcm = tts(loc["direccion"] + "\n\n" + frase, loc["voz"], cfg["modelo"]); break
+                      except urllib.error.HTTPError as e:
+                          print(i, e.code, e.read()[:200]); time.sleep(30)
+                  else: raise SystemExit(f"Falla la frase {i}")
+                  raw = f"{out}/{i:02d}.pcm"; open(raw, "wb").write(pcm)
+                  subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw,
+                                  "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+                                  "-ar", "48000", f"{out}/{i:02d}.wav"], check=True)
+                  os.remove(raw); print("frase", i, "OK"); time.sleep(21)
+          PY
+      - name: Guardar
+        run: |
+          git config user.name "Revelado"
+          git config user.email "revelado.cine.es@gmail.com"
+          git add audio
+          git commit -m "Locución" || exit 0
+          git pull --rebase -q && git push
