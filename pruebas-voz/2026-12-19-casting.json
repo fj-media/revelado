@@ -1,0 +1,38 @@
+{
+ "voces": [
+  {
+   "nombre": "1_charon",
+   "voz": "Charon",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar, como el narrador de un vídeo divulgativo de cine para redes sociales: voz masculina adulta, grave y cercana, con un punto de misterio, ritmo pausado pero ágil, cierres de frase descendentes.",
+   "prefijo": "Voz 1.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "nombre": "2_algieba",
+   "voz": "Algieba",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar, como el narrador de un vídeo divulgativo de cine para redes sociales: voz masculina adulta, grave y cercana, con un punto de misterio, ritmo pausado pero ágil, cierres de frase descendentes.",
+   "prefijo": "Voz 2.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "nombre": "3_kore",
+   "voz": "Kore",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar, como el narrador de un vídeo divulgativo de cine para redes sociales: voz femenina adulta, grave y cercana, con un punto de misterio, ritmo pausado pero ágil, cierres de frase descendentes.",
+   "prefijo": "Voz 3.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  },
+  {
+   "nombre": "4_gacrux",
+   "voz": "Gacrux",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar, como el narrador de un vídeo divulgativo de cine para redes sociales: voz femenina adulta, grave y cercana, con un punto de misterio, ritmo pausado pero ágil, cierres de frase descendentes.",
+   "prefijo": "Voz 4.",
+   "modelo": "gemini-2.5-flash-preview-tts"
+  }
+ ],
+ "frases": [
+  "Roger Deakins estuvo nominado al Óscar trece veces sin ganarlo.",
+  "La decimocuarta fue con Blade Runner 2049.",
+  "Para teñir Las Vegas de naranja, se inspiró en fotografías de tormentas de polvo.",
+  "¿La viste en pantalla grande?"
+ ]
+}
