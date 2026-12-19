@@ -44,7 +44,7 @@ jobs:
                   subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw,
                                   "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
                                   "-ar", "48000", f"{out}/{i:02d}.wav"], check=True)
-                  os.remove(raw); print("frase", i, "OK"); time.sleep(21)
+                  os.remove(raw); print("frase", i, "OK"); time.sleep(32)
           PY
       - name: Guardar
         run: |
