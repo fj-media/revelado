@@ -90,5 +90,54 @@ def esta_o_esta(s):
     d.text(((SW-f.getlength(q))/2,cy-44),q,font=f,fill=C)
     iso_story(im); im.save(s['out']+'.png')
 
+def cabecera(d,tt):
+    f=mono(28); track(d,(SW-twidth(tt,f,3))/2,SAFE_T+10,tt,f,A,3)
+def respuesta(s,tt,out):
+    im=photo(s['img'],SW,SH,s.get('fx',.5),.45,bottom=.9,start=.4); shade_top(im,620,.9); d=ImageDraw.Draw(im); cabecera(d,tt)
+    TL=balanced(s['respuesta'],inter(84),SW-200); y=centered(d,SH-SAFE_B-56-80-len(TL)*96-60,TL,inter(84),C,96)
+    centered(d,y+6,[s['datos']],ital(46),G,56); iso_story(im); im.save(out)
+
+def ficha(s):
+    """Juego rotativo «La ficha»: ficha técnica sin título + respuesta."""
+    im=Image.new('RGB',(SW,SH),K); d=ImageDraw.Draw(im); cabecera(d,'LA FICHA')
+    centered(d,SAFE_T+70,['¿Qué película es?'],inter(76),C,90)
+    fv=inter(60,500); bl=[(k,balanced(v,fv,SW-212)) for k,v in s['campos']]
+    alto=sum(52+len(L)*74+56 for k,L in bl); top=SAFE_T+220; bot=SH-SAFE_B-56-80
+    y=top+(bot-top-alto)//2
+    for k,L in bl:
+        d.text((106,y),k.upper(),font=mono(30),fill=A); y+=52
+        for l in L: d.text((106,y),l,font=fv,fill=C); y+=74
+        y+=56; d.line([106,y-28,SW-106,y-28],fill=(60,58,54),width=2)
+    iso_story(im); im.save(s['out']+'-1.png'); respuesta(s,'LA FICHA · RESPUESTA',s['out']+'-2.png')
+
+def mas_o_menos(s):
+    """Juego rotativo «¿Más o menos?»: dos películas y un dato verificado. Cifras solo de fuente comprobada."""
+    for paso in (1,2):
+        im=Image.new('RGB',(SW,SH),K); GAP=180; hh=(SH-SAFE_T-SAFE_B-56-60-GAP)//2
+        for k,o in enumerate(s['opciones']):
+            y=SAFE_T+k*(hh+GAP); im.paste(photo(o['img'],SW,hh,o.get('fx',.5),.4,bottom=.85,start=.35,seed=k+5),(0,y)); d=ImageDraw.Draw(im)
+            d.text((106,y+hh-150),o['titulo'],font=inter(54),fill=C)
+            val=o['valor'] if (k==0 or paso==2) else '?'
+            d.text((106,y+hh-86),val,font=mono(44),fill=A)
+        d=ImageDraw.Draw(im); q=s['pregunta']; f=serif(58,600); cy=SAFE_T+hh+GAP//2
+        L=balanced(q,f,SW-160); centered(d,cy-len(L)*34,L,f,C,68)
+        iso_story(im); im.save(f"{s['out']}-{paso}.png")
+
+def tres_pistas(s):
+    """Juego rotativo «Tres pistas»: las pistas van apareciendo en 3 stories + respuesta."""
+    fp=inter(62,500); PL=[balanced(p,fp,SW-330) for p in s['pistas']]
+    alto=sum(max(150,len(L)*78)+70 for L in PL); top=SAFE_T+220; bot=SH-SAFE_B-56-80; y0=top+(bot-top-alto)//2
+    for n in (1,2,3):
+        im=Image.new('RGB',(SW,SH),K); d=ImageDraw.Draw(im); cabecera(d,f'TRES PISTAS · {n} DE 3')
+        centered(d,SAFE_T+70,['¿Qué película es?'],inter(76),C,90); y=y0
+        for k,L in enumerate(PL,1):
+            if k<=n:
+                d.text((106,y-6),str(k),font=inter(120,700),fill=A if k==n else (110,80,30))
+                yy=y+18
+                for l in L: d.text((230,yy),l,font=fp,fill=C if k==n else G); yy+=78
+            y+=max(150,len(L)*78)+70
+        iso_story(im); im.save(f"{s['out']}-{n}.png")
+    respuesta(s,'TRES PISTAS · RESPUESTA',s['out']+'-4.png')
+
 if __name__=='__main__':
-    s=json.load(open(sys.argv[1])); {'noticia':noticia,'revelado':revelado,'paleta':paleta,'esta_o_esta':esta_o_esta}[s['tipo']](s)
+    s=json.load(open(sys.argv[1])); {'ficha':ficha,'mas_o_menos':mas_o_menos,'tres_pistas':tres_pistas,'noticia':noticia,'revelado':revelado,'paleta':paleta,'esta_o_esta':esta_o_esta}[s['tipo']](s)
