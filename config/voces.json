@@ -1,0 +1,11 @@
+{
+ "modelo": "gemini-2.5-flash-preview-tts",
+ "pausa": " Haz una pausa clara, de casi un segundo, al final de cada frase.",
+ "locutores": {
+  "narrador": {
+   "voz": "Charon",
+   "direccion": "Lee el siguiente texto en español de España (acento castellano peninsular, nada latinoamericano), con naturalidad total, sin sobreactuar, como el narrador de un vídeo divulgativo de cine para redes sociales: voz masculina adulta, grave y cercana, con un punto de misterio, ritmo pausado pero ágil, cierres de frase descendentes.",
+   "uso": "voz única de Revelado en reels, Shorts y vídeos largos"
+  }
+ }
+}

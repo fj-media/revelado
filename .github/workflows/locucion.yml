@@ -21,7 +21,7 @@ jobs:
           python3 - <<'PY'
           import json, glob, os, base64, urllib.request, urllib.error, subprocess, time
           key = os.environ["GEMINI_API_KEY"]
-          cfg = json.load(open("sistema/voces.json", encoding="utf-8"))
+          cfg = json.load(open("config/voces.json", encoding="utf-8"))
           def tts(texto, voz, modelo):
               body = {"contents": [{"parts": [{"text": texto}]}],
                       "generationConfig": {"responseModalities": ["AUDIO"],
