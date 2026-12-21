@@ -1,0 +1,23 @@
+{"tendencias":true,"titulos":[
+{"id":"jumanji","buscar":"Jumanji: Open World","anio":2026,"tipo":"movie"},
+{"id":"anocero","buscar":"Zero A.D.","anio":2026,"tipo":"movie"},
+{"id":"sucedera","buscar":"Sucederá esta noche","tipo":"movie"},
+{"id":"verlotodo","buscar":"You Can See Everything","anio":2026,"tipo":"movie"},
+{"id":"oca","buscar":"Oca","anio":2025,"tipo":"movie"},
+{"id":"conan","buscar":"Detective Conan: El caso especial número 30","tipo":"movie"},
+{"id":"bolanegra","buscar":"La bola negra","anio":2026,"tipo":"movie"},
+{"id":"doomsday","buscar":"Avengers: Doomsday","anio":2026,"tipo":"movie"},
+{"id":"spiderman","buscar":"Spider-Man: Brand New Day","anio":2026,"tipo":"movie"},
+{"id":"solo","buscar":"Home Alone","anio":1990,"tipo":"movie"},
+{"id":"hijos","buscar":"Children of Men","anio":2006,"tipo":"movie"},
+{"id":"arbol","buscar":"The Tree of Life","anio":2011,"tipo":"movie"},
+{"id":"gravity","buscar":"Gravity","anio":2013,"tipo":"movie"},
+{"id":"birdman","buscar":"Birdman","anio":2014,"tipo":"movie"},
+{"id":"renacido","buscar":"The Revenant","anio":2015,"tipo":"movie"},
+{"id":"nuevomundo","buscar":"The New World","anio":2005,"tipo":"movie"},
+{"id":"parasitos","buscar":"Parasite","anio":2019,"tipo":"movie"},
+{"id":"truman","buscar":"The Truman Show","anio":1998,"tipo":"movie"},
+{"id":"severance","buscar":"Severance","anio":2022,"tipo":"tv"},
+{"id":"chernobyl","buscar":"Chernobyl","anio":2019,"tipo":"tv"},
+{"id":"fargo","buscar":"Fargo","anio":1996,"tipo":"movie"}
+]}
