@@ -25,6 +25,6 @@ for i in range(int(3.5*FPS)):
     TL=balanced(s['respuesta'],inter(96),SW-200); a=int(255*t)
     y=centered(d,SH-SAFE_B-56-80-len(TL)*108-60,TL,inter(96),C,108); centered(d,y+6,[s['datos']],ital(50),G,60)
     im.paste(iso,((SW-56)//2,SH-SAFE_B-56-28),iso); p.stdin.write(im.tobytes())
-im=fin.copy(); d=ImageDraw.Draw(im); centered(d,SH//2-60,['¿Cuántos segundos','has tardado?'],inter(80),C,96); im.paste(iso,((SW-56)//2,SH-SAFE_B-56-28),iso)
+im=fin.copy(); d=ImageDraw.Draw(im); centered(d,SH-SAFE_B-56-80-2*96-60,['¿Cuántos segundos','has tardado?'],inter(80),C,96); im.paste(iso,((SW-56)//2,SH-SAFE_B-56-28),iso)
 for i in range(int(2.5*FPS)): p.stdin.write(im.tobytes())
 p.stdin.close(); p.wait()

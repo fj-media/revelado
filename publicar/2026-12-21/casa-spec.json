@@ -1,0 +1,76 @@
+{
+ "out": "salida/casa",
+ "ficha": "QUÉ VER EN CASA",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg",
+  "fx": 0.5,
+  "etiqueta": "QUÉ VER EN CASA · 21-25 DIC",
+  "titulo": [
+   "Navidad en el sofá"
+  ],
+  "frase": "Seis estrenos en cinco plataformas, de hoy al viernes."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "Lisbon Noir",
+   "datos": "Prime Video · 21 dic · Temporada 2",
+   "img": "https://image.tmdb.org/t/p/original/sYttzTuFqEdwjZqpUS9Ku5ijFVO.jpg",
+   "fx": 0.391,
+   "texto": "El asesino que imita a Diogo Alves, el del acueducto de Lisboa, vuelve con una cómplice. Cuatro episodios: te la acabas en una noche."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Ann Droid",
+   "datos": "Filmin · 22 dic · 6 episodios",
+   "img": "https://image.tmdb.org/t/p/original/cJBLZUD3Dw1tuMydpC8bEDT69G2.jpg",
+   "fx": 0.591,
+   "texto": "Diane Morgan, la inolvidable Philomena Cunk, es una robot cuidadora de segunda mano. Sue Johnston, la viuda que no la quiere en casa."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Las nuevas desventuras de Cliff Booth",
+   "datos": "Netflix · 23 dic · Película",
+   "img": "https://image.tmdb.org/t/p/original/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
+   "fx": 0.336,
+   "texto": "Brad Pitt recupera al doble de acción de Érase una vez en… Hollywood, ahora en 1977. Escribe Tarantino, pero dirige David Fincher."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Emily en París",
+   "datos": "Netflix · 24 dic · Temporada final",
+   "img": "https://image.tmdb.org/t/p/original/W7dL4oV1S5faQ3ml6NmFgYuw1Q.jpg",
+   "fx": 0.936,
+   "texto": "Diez episodios para despedirse, con parada en Grecia y Mónaco. Queda por saber si gana la carrera, el amor o París."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Harry Potter",
+   "datos": "HBO Max · 25 dic · 8 episodios",
+   "img": "https://image.tmdb.org/t/p/original/yRCRhe11HrwV2FnW0ehGm74Lai2.jpg",
+   "fx": 0.5,
+   "texto": "La piedra filosofal, ahora en serie. El día 25 llegan dos capítulos; el tercero no se ve hasta el 4 de enero."
+  },
+  {
+   "tipo": "numerada",
+   "n": 6,
+   "nombre": "Misión: Imposible. Sentencia final",
+   "datos": "Movistar Plus+ · 25 dic · Película",
+   "img": "https://image.tmdb.org/t/p/original/zjRGMFGm7yP4vLnTGRjrmO28hW4.jpg",
+   "fx": 0.718,
+   "texto": "Tom Cruise colgado de un biplano en pleno vuelo, y sin doble. La sobremesa del día de Navidad ya tiene plan."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/xg5vstoelrfX0MYt9VCY1JMk3JR.jpg",
+  "fx": 0.682,
+  "titulo": "Seis planes y un solo mando.",
+  "pregunta": "¿Por cuál empiezas?"
+ }
+}

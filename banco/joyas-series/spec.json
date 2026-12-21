@@ -1,0 +1,68 @@
+{
+ "out": "salida/series",
+ "ficha": "JOYAS ESCONDIDAS",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/dWZ8EbnXNT61wOINnCF5SYeNqwa.jpg",
+  "fx": 0.518,
+  "etiqueta": "JOYAS ESCONDIDAS · SERIES",
+  "titulo": [
+   "Pasaron de",
+   "puntillas"
+  ],
+  "frase": "Cinco series enormes que casi nadie te recomendó."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "The Leftovers",
+   "datos": "2014-2017 · 3 temporadas",
+   "img": "https://image.tmdb.org/t/p/original/uZKa7NDKbnuB2zfxNP4wvMHxUtU.jpg",
+   "fx": 0.536,
+   "texto": "Desaparece el 2 % de la humanidad y la serie decide no explicarlo. Va de los que se quedan. Pocas han hablado mejor del duelo."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Halt and Catch Fire",
+   "datos": "2014-2017 · 4 temporadas",
+   "img": "https://image.tmdb.org/t/p/original/hRPFHmCwuwzrUmMSOJ3nY6P3kVG.jpg",
+   "fx": 0.5,
+   "texto": "Empieza como una carrera por clonar un ordenador en los ochenta y acaba siendo una historia sobre fracasar juntos. Mejora cada año."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Estación Once",
+   "datos": "2021 · 10 episodios",
+   "img": "https://image.tmdb.org/t/p/original/wJLDeUl7QT6Gs3YnIGQQ5K380r3.jpg",
+   "fx": 0.9,
+   "texto": "Una pandemia arrasa el mundo y, veinte años después, una compañía sigue de gira con Shakespeare. Un apocalipsis lleno de esperanza."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Arde Madrid",
+   "datos": "2018 · 8 episodios",
+   "img": "https://image.tmdb.org/t/p/original/fWfUTFVX0QZGIZTb40BHWzNa33m.jpg",
+   "fx": 0.0,
+   "texto": "Madrid, 1961. Una instructora de la Sección Femenina espía a Ava Gardner haciéndose pasar por su criada. Paco León la rodó en blanco y negro."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Rectify",
+   "datos": "2013-2016 · 4 temporadas",
+   "img": "https://image.tmdb.org/t/p/original/10Nnkp0XuRfPwV1wQessAIj4Ivc.jpg",
+   "fx": 0.536,
+   "texto": "Un hombre vuelve a casa tras 19 años en el corredor de la muerte. No importa tanto si lo hizo como aprender a vivir otra vez."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/9xbooYhpHcHaWkRInpRgb5AVvZT.jpg",
+  "fx": 0.409,
+  "titulo": "Ninguna hizo ruido. Todas se quedan contigo.",
+  "pregunta": "¿Qué joya añadirías tú?"
+ }
+}

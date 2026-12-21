@@ -139,5 +139,13 @@ def tres_pistas(s):
         iso_story(im); im.save(f"{s['out']}-{n}.png")
     respuesta(s,'TRES PISTAS · RESPUESTA',s['out']+'-4.png')
 
+def aviso(s):
+    """Aviso de post nuevo: la portada del carrusel enmarcada sobre negro."""
+    im=Image.new('RGB',(SW,SH),K); d=ImageDraw.Draw(im); cabecera(d,s.get('ficha','NUEVO EN EL PERFIL'))
+    TL=balanced(s['titular'],inter(68),SW-200); y=centered(d,SAFE_T+70,TL,inter(68),C,82)
+    fin=SH-SAFE_B-56-50; nota=ital(46); alto=fin-90-(y+50); w=int(alto*4/5)
+    im.paste(Image.open(s['img']).convert('RGB').resize((w,alto),Image.LANCZOS),((SW-w)//2,y+50))
+    centered(d,fin-68,[s['nota']],nota,G,56); iso_story(im); im.save(s['out']+'.png')
+
 if __name__=='__main__':
-    s=json.load(open(sys.argv[1])); {'ficha':ficha,'mas_o_menos':mas_o_menos,'tres_pistas':tres_pistas,'noticia':noticia,'revelado':revelado,'paleta':paleta,'esta_o_esta':esta_o_esta}[s['tipo']](s)
+    s=json.load(open(sys.argv[1])); {'aviso':aviso,'ficha':ficha,'mas_o_menos':mas_o_menos,'tres_pistas':tres_pistas,'noticia':noticia,'revelado':revelado,'paleta':paleta,'esta_o_esta':esta_o_esta}[s['tipo']](s)

@@ -1,0 +1,76 @@
+{
+ "out": "salida/navidad",
+ "ficha": "NAVIDAD SIN VILLANCICOS",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/4YR7ZrykyU4fIaq5bpax6NAkJK7.jpg",
+  "fx": 0.758,
+  "etiqueta": "LISTAS · NAVIDAD",
+  "titulo": [
+   "Sin villancicos"
+  ],
+  "frase": "Seis películas que pasan en Navidad y no van de la Navidad."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "El día de la bestia",
+   "datos": "1995 · Álex de la Iglesia",
+   "img": "https://image.tmdb.org/t/p/original/pfi28eZ7Ebw5bW5LtjWJ0PlDoEg.jpg",
+   "fx": 0.445,
+   "texto": "Un cura cree que el Anticristo nacerá en Madrid en Nochebuena y se pone a pecar para encontrarlo. La Gran Vía nunca dio tanto miedo."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Plácido",
+   "datos": "1961 · Luis García Berlanga",
+   "img": "https://image.tmdb.org/t/p/original/tmqRK8UblrJ24nkItT9uWXrc6do.jpg",
+   "fx": 0.318,
+   "texto": "«Siente un pobre a su mesa», y mientras, a Plácido le vence la letra del motocarro. Berlanga retrata la caridad de escaparate sin dejar títere con cabeza."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "El apartamento",
+   "datos": "1960 · Billy Wilder",
+   "img": "https://image.tmdb.org/t/p/original/gLSBEKcLFl0i4wGupEyHZe3zZbN.jpg",
+   "fx": 0.355,
+   "texto": "La fiesta de Navidad de la oficina es donde todo se rompe. Una comedia sobre gente muy sola que ganó el Óscar a mejor película."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Jungla de cristal",
+   "datos": "1988 · John McTiernan",
+   "img": "https://image.tmdb.org/t/p/original/2xugnbEpfSAll5MZque8H9hr7VE.jpg",
+   "fx": 0.245,
+   "texto": "McClane solo quería llegar a la fiesta de su mujer. Se estrenó en pleno verano y, desde entonces, el debate vuelve cada diciembre."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Eyes Wide Shut",
+   "datos": "1999 · Stanley Kubrick",
+   "img": "https://image.tmdb.org/t/p/original/rRmkhq8Y6EGy5AxYGMklMkjs3ep.jpg",
+   "fx": 0.5,
+   "texto": "Kubrick llena de árboles y bombillas de colores casi cada casa por la que pasa Tom Cruise. Luz cálida para una noche helada."
+  },
+  {
+   "tipo": "numerada",
+   "n": 6,
+   "nombre": "Carol",
+   "datos": "2015 · Todd Haynes",
+   "img": "https://image.tmdb.org/t/p/original/qw8VxM1IrtB3zArAPKboNGWzvaf.jpg",
+   "fx": 0.5,
+   "texto": "Todo empieza en unos grandes almacenes, con un tren de juguete y unos guantes olvidados. Rodada en 16 mm para que parezca un recuerdo."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/vzun4j8dMBdi9mB6eabBwEQbkDf.jpg",
+  "fx": 0.318,
+  "titulo": "La Navidad también tiene su lado oscuro.",
+  "pregunta": "¿Cuál pones en Nochebuena?"
+ }
+}
