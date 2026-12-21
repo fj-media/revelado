@@ -1,1 +1,66 @@
-{"out": "/tmp/vil/villeneuve", "ficha": "UN DIRECTOR EN CINCO PELÍCULAS", "portada": {"estilo": "marco", "img": "/tmp/vil/329865.jpg", "fx": 0.5, "etiqueta": "UN DIRECTOR EN CINCO PELÍCULAS", "titulo": ["Denis Villeneuve"], "frase": "Antes del desierto, ya sabía mirar."}, "laminas": [{"tipo": "numerada", "n": 1, "nombre": "Incendies", "datos": "2010", "img": "/tmp/vil/46738.jpg", "fx": 0.4, "texto": "La que le dio a conocer fuera de Canadá. Un drama durísimo sobre una herencia familiar, nominado al Óscar a mejor película de habla no inglesa."}, {"tipo": "numerada", "n": 2, "nombre": "Prisioneros", "datos": "2013", "img": "/tmp/vil/146233.jpg", "fx": 0.85, "texto": "Su primera película en Estados Unidos y el primer trabajo con Roger Deakins. Un thriller frío y gris que no te suelta."}, {"tipo": "numerada", "n": 3, "nombre": "Sicario", "datos": "2015", "img": "/tmp/vil/273481.jpg", "fx": 0.6, "texto": "Emily Blunt y Benicio del Toro en la frontera. Tensión pura, y una de las mejores secuencias de tráfico jamás rodadas."}, {"tipo": "numerada", "n": 4, "nombre": "La llegada", "datos": "2016", "img": "/tmp/vil/arr2.jpg", "fx": 0.62, "texto": "Ciencia ficción que se escucha más que se ve. Ocho nominaciones al Óscar y una estatuilla, la de montaje de sonido."}, {"tipo": "numerada", "n": 5, "nombre": "Blade Runner 2049", "datos": "2017", "img": "/tmp/st/br_orange.jpg", "fx": 0.5, "texto": "La secuela que nadie se atrevía a hacer. Con ella, Roger Deakins ganó por fin el Óscar a la fotografía, a la decimocuarta nominación."}], "cierre": {"img": "/tmp/bt/693134_11.jpg", "titulo": "Y después llegó Arrakis.", "pregunta": "¿Con cuál de las cinco te quedas?"}}
+{
+ "out": "/tmp/vil/villeneuve",
+ "ficha": "UN DIRECTOR EN CINCO PELÍCULAS",
+ "portada": {
+  "estilo": "marco",
+  "img": "/tmp/vil/329865.jpg",
+  "fx": 0.5,
+  "etiqueta": "UN DIRECTOR EN CINCO PELÍCULAS",
+  "titulo": [
+   "Denis Villeneuve"
+  ],
+  "frase": "Antes del desierto, ya sabía mirar."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "Incendies",
+   "datos": "2010",
+   "img": "/tmp/vil/46738.jpg",
+   "fx": 0.4,
+   "texto": "La que le dio a conocer fuera de Canadá. Un drama durísimo sobre una herencia familiar, nominado al Óscar a mejor película de habla no inglesa."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Prisioneros",
+   "datos": "2013",
+   "img": "/tmp/vil/146233.jpg",
+   "fx": 0.85,
+   "texto": "Su primera película en Estados Unidos y el primer trabajo con Roger Deakins. Un thriller frío y gris que no te suelta."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Sicario",
+   "datos": "2015",
+   "img": "/tmp/vil/273481.jpg",
+   "fx": 0.6,
+   "texto": "Emily Blunt y Benicio del Toro en la frontera. Tensión pura, y una de las mejores secuencias de tráfico jamás rodadas."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "La llegada",
+   "datos": "2016",
+   "img": "/tmp/vil/arr2.jpg",
+   "fx": 0.62,
+   "texto": "Ciencia ficción que se escucha más que se ve. Ocho nominaciones al Óscar y una estatuilla, la de montaje de sonido."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Blade Runner 2049",
+   "datos": "2017",
+   "img": "https://image.tmdb.org/t/p/original/uAB92wfh19oBxwRePGxzCDk5LfL.jpg",
+   "fx": 0.5,
+   "texto": "La secuela que nadie se atrevía a hacer. Con ella, Roger Deakins ganó por fin el Óscar a la fotografía, a la decimocuarta nominación."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/h7DKstNedRrnJn1CVGQID7WEZKy.jpg",
+  "titulo": "Y después llegó Arrakis.",
+  "pregunta": "¿Con cuál de las cinco te quedas?"
+ }
+}
