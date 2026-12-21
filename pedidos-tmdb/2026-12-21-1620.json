@@ -1,0 +1,9 @@
+{"tendencias": true, "titulos": [
+ {"id":"calle","buscar":"Calle Málaga","tipo":"movie"},
+ {"id":"volver","buscar":"Volver","anio":2006,"tipo":"movie"},
+ {"id":"mujeres","buscar":"Mujeres al borde de un ataque de nervios","anio":1988,"tipo":"movie"},
+ {"id":"comunidad","buscar":"La comunidad","anio":2000,"tipo":"movie"},
+ {"id":"aycarmela","buscar":"¡Ay, Carmela!","anio":1990,"tipo":"movie"},
+ {"id":"onepiece","buscar":"One Piece Film: God Valley","tipo":"movie"},
+ {"id":"aliens","buscar":"Aliens","anio":1986,"tipo":"movie"}
+]}
