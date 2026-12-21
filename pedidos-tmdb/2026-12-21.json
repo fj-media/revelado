@@ -1,0 +1,200 @@
+{
+ "tendencias": true,
+ "titulos": [
+  {
+   "id": "cliff",
+   "buscar": "The Adventures of Cliff Booth",
+   "anio": 2026,
+   "tipo": "movie"
+  },
+  {
+   "id": "emily",
+   "buscar": "Emily in Paris",
+   "anio": 2020,
+   "tipo": "tv"
+  },
+  {
+   "id": "hp",
+   "buscar": "Harry Potter",
+   "tipo": "tv"
+  },
+  {
+   "id": "lisbon",
+   "buscar": "Lisbon Noir",
+   "tipo": "tv"
+  },
+  {
+   "id": "mi8",
+   "buscar": "Mission: Impossible - The Final Reckoning",
+   "anio": 2025,
+   "tipo": "movie"
+  },
+  {
+   "id": "ann",
+   "buscar": "Ann Droid",
+   "tipo": "tv"
+  },
+  {
+   "id": "verdades",
+   "buscar": "The Lowdown",
+   "tipo": "tv",
+   "anio": 2025
+  },
+  {
+   "id": "bestia",
+   "buscar": "El día de la bestia",
+   "anio": 1995,
+   "tipo": "movie"
+  },
+  {
+   "id": "placido",
+   "buscar": "Plácido",
+   "anio": 1961,
+   "tipo": "movie"
+  },
+  {
+   "id": "ews",
+   "buscar": "Eyes Wide Shut",
+   "anio": 1999,
+   "tipo": "movie"
+  },
+  {
+   "id": "carol",
+   "buscar": "Carol",
+   "anio": 2015,
+   "tipo": "movie"
+  },
+  {
+   "id": "jungla",
+   "buscar": "Die Hard",
+   "anio": 1988,
+   "tipo": "movie"
+  },
+  {
+   "id": "apartamento",
+   "buscar": "The Apartment",
+   "anio": 1960,
+   "tipo": "movie"
+  },
+  {
+   "id": "brujas",
+   "buscar": "In Bruges",
+   "anio": 2008,
+   "tipo": "movie"
+  },
+  {
+   "id": "batman2",
+   "buscar": "Batman Returns",
+   "anio": 1992,
+   "tipo": "movie"
+  },
+  {
+   "id": "eduardo",
+   "buscar": "Edward Scissorhands",
+   "anio": 1990,
+   "tipo": "movie"
+  },
+  {
+   "id": "gremlins",
+   "buscar": "Gremlins",
+   "anio": 1984,
+   "tipo": "movie"
+  },
+  {
+   "id": "solo",
+   "buscar": "Home Alone",
+   "anio": 1990,
+   "tipo": "movie"
+  },
+  {
+   "id": "klaus",
+   "buscar": "Klaus",
+   "anio": 2019,
+   "tipo": "movie"
+  },
+  {
+   "id": "pesadilla",
+   "buscar": "The Nightmare Before Christmas",
+   "anio": 1993,
+   "tipo": "movie"
+  },
+  {
+   "id": "amelie",
+   "buscar": "Amélie",
+   "anio": 2001,
+   "tipo": "movie"
+  },
+  {
+   "id": "budapest",
+   "buscar": "The Grand Budapest Hotel",
+   "anio": 2014,
+   "tipo": "movie"
+  },
+  {
+   "id": "lalaland",
+   "buscar": "La La Land",
+   "anio": 2016,
+   "tipo": "movie"
+  },
+  {
+   "id": "her",
+   "buscar": "Her",
+   "anio": 2013,
+   "tipo": "movie"
+  },
+  {
+   "id": "leftovers",
+   "buscar": "The Leftovers",
+   "anio": 2014,
+   "tipo": "tv"
+  },
+  {
+   "id": "halt",
+   "buscar": "Halt and Catch Fire",
+   "anio": 2014,
+   "tipo": "tv"
+  },
+  {
+   "id": "once",
+   "buscar": "Station Eleven",
+   "anio": 2021,
+   "tipo": "tv"
+  },
+  {
+   "id": "arde",
+   "buscar": "Arde Madrid",
+   "anio": 2018,
+   "tipo": "tv"
+  },
+  {
+   "id": "rectify",
+   "buscar": "Rectify",
+   "anio": 2013,
+   "tipo": "tv"
+  },
+  {
+   "id": "patria",
+   "buscar": "Patria",
+   "anio": 2020,
+   "tipo": "tv"
+  },
+  {
+   "id": "br2049",
+   "buscar": "Blade Runner 2049",
+   "anio": 2017,
+   "tipo": "movie"
+  },
+  {
+   "id": "jumanji",
+   "buscar": "Jumanji: Open World",
+   "anio": 2026,
+   "tipo": "movie"
+  },
+  {
+   "id": "doomsday",
+   "buscar": "Avengers: Doomsday",
+   "anio": 2026,
+   "tipo": "movie"
+  }
+ ]
+}

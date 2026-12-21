@@ -1,0 +1,24 @@
+name: TMDB
+on:
+  push:
+    paths: ["pedidos-tmdb/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: tmdb, cancel-in-progress: false }
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN }}
+        run: python3 herramientas/tmdb.py
+      - name: Guardar
+        run: |
+          git config user.name "Revelado"
+          git config user.email "revelado.cine.es@gmail.com"
+          git add datos-tmdb
+          git commit -m "Datos TMDB" || exit 0
+          git pull --rebase -q && git push
