@@ -147,5 +147,20 @@ def aviso(s):
     im.paste(Image.open(s['img']).convert('RGB').resize((w,alto),Image.LANCZOS),((SW-w)//2,y+50))
     centered(d,fin-68,[s['nota']],nota,G,56); iso_story(im); im.save(s['out']+'.png')
 
+def pin_paleta(s):
+    """Pin de Pinterest 2:3: fotograma, cinco colores con su código y título."""
+    W,H,M=1000,1500,64; ph=720
+    im=Image.new('RGB',(W,H),K); im.paste(photo(s['img'],W,ph,s.get('fx',.5),.4,bottom=0,start=.95,seed=5),(0,0)); d=ImageDraw.Draw(im)
+    px=cv2.resize(cv2.imread(s['img']),(240,135),interpolation=cv2.INTER_AREA).reshape(-1,3).astype(np.float32)
+    _,_,cen=cv2.kmeans(px,5,None,(cv2.TERM_CRITERIA_EPS+cv2.TERM_CRITERIA_MAX_ITER,30,1),6,cv2.KMEANS_PP_CENTERS)
+    sw=W/5
+    for i,c in enumerate(sorted(cen,key=lambda c:c.sum())):
+        b,g,r=[int(v) for v in c]; d.rectangle([round(i*sw),ph,round((i+1)*sw),ph+360],fill=(r,g,b))
+        hx='#%02X%02X%02X'%(r,g,b); f=mono(24); d.text((round(i*sw+sw/2-f.getlength(hx)/2),ph+310),hx,font=f,fill=K if r+g+b>380 else C)
+    track(d,M,ph+410,'LA PALETA',mono(26),A,3); y=ph+450
+    for l in balanced(s['titulo'],inter(76),W-2*M): d.text((M-3,y),l,font=inter(76),fill=C); y+=88
+    d.text((M,y+8),s['datos'],font=ital(44),fill=G)
+    iso=logo('imagotipo-crema.svg',24); im.paste(iso,(M,H-M-24),iso); im.save(s['out']+'.png')
+
 if __name__=='__main__':
-    s=json.load(open(sys.argv[1])); {'aviso':aviso,'ficha':ficha,'mas_o_menos':mas_o_menos,'tres_pistas':tres_pistas,'noticia':noticia,'revelado':revelado,'paleta':paleta,'esta_o_esta':esta_o_esta}[s['tipo']](s)
+    s=json.load(open(sys.argv[1])); {'pin_paleta':pin_paleta,'aviso':aviso,'ficha':ficha,'mas_o_menos':mas_o_menos,'tres_pistas':tres_pistas,'noticia':noticia,'revelado':revelado,'paleta':paleta,'esta_o_esta':esta_o_esta}[s['tipo']](s)
