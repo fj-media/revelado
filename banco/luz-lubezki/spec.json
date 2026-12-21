@@ -1,0 +1,68 @@
+{
+ "ficha": "LA LUZ DE LUBEZKI",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/krDjqWqLAewVYiU8fDQLHO7gPmf.jpg",
+  "etiqueta": "LA LUZ DE… · EMMANUEL LUBEZKI",
+  "titulo": [
+   "El hombre que",
+   "esperaba al sol"
+  ],
+  "frase": "Tres Óscar seguidos y muy pocas bombillas.",
+  "fx": 0.5
+ },
+ "laminas": [
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "Hijos de los hombres",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/g15votvMvXxer173lVrhSlRLogZ.jpg",
+   "texto": "Cinco minutos dentro de un coche sin que se note un corte. Abrieron el techo, montaron la cámara en un raíl y los asientos se abatían para dejarla pasar.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "El árbol de la vida",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/1yw0INyiSKT0Ab88wGPRUjlssom.jpg",
+   "texto": "El director artístico abrió ventanas nuevas en la casa para que hicieran de focos. A los veinte días de rodaje, Lubezki devolvió todas las luces a la empresa de alquiler.",
+   "fx": 0.591
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "Gravity",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/8qKzVwxGz49B5YVbXG7efbWreVW.jpg",
+   "texto": "El espacio era una caja: un cubo forrado por dentro de LED, con los actores suspendidos en el centro. La luz giraba para que ellos no tuvieran que hacerlo. Primer Óscar.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "Birdman",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/6LOOcEf9rKVFqaXRqqs6Mgm8p3P.jpg",
+   "texto": "Treinta días de rodaje en un teatro de Nueva York y tomas de entre siete y diez minutos, cosidas para que parezcan una sola. Segundo Óscar.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "El renacido",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/tg2munh9vzWB0LpdNrhbZ2XYFc8.jpg",
+   "texto": "Casi todo con luz natural, y había días con solo hora y media de luz buena. Se ensayaba durante horas para rodar en minutos. Tercer Óscar, y tercero seguido.",
+   "fx": 0.809
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/m1ZcLPMSsvr8O1aYm0jEfuEGXvG.jpg",
+  "titulo": "No ilumina la escena. Espera a que ocurra.",
+  "pregunta": "¿Cuál de las cinco te dejó sin palabras?",
+  "fx": 1.0
+ },
+ "out": "salida/lubezki"
+}

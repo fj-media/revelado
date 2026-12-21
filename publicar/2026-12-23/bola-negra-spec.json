@@ -1,0 +1,70 @@
+{
+ "ficha": "LA BOLA NEGRA EN CIFRAS",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/hVn6r7Fvm43v2QRnLbuqD8mIPML.jpg",
+  "etiqueta": "CINE ESPAÑOL · EN CIFRAS",
+  "titulo": [
+   "La bola negra"
+  ],
+  "frase": "El año en que Lorca pudo con Spider-Man.",
+  "fx": 0.5
+ },
+ "laminas": [
+  {
+   "tipo": "cifra",
+   "cifra": "3",
+   "nombre": "épocas",
+   "img": "https://image.tmdb.org/t/p/original/8TzXngI47d60TFnM5i91PAlXdKo.jpg",
+   "texto": "1932, 1937 y 2017. Los Javis parten de una obra que Lorca dejó sin terminar y la completan con tres historias que se buscan entre sí.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "6,2 M",
+   "nombre": "de espectadores",
+   "img": "https://image.tmdb.org/t/p/original/3pU1CGpgpiez1S1xVFEoxUBW52T.jpg",
+   "texto": "Hasta el 20 de diciembre. Ya es la tercera película española más vista en España: solo tiene por delante Los otros y Ocho apellidos vascos.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "42,1 M€",
+   "nombre": "la más taquillera del año",
+   "img": "https://image.tmdb.org/t/p/original/t9Ya9subBogh06YljjfJyY0RAY4.jpg",
+   "texto": "Spider-Man: Brand New Day se quedó en 40,7 millones. Ninguna película de 2026, ni española ni de fuera, ha recaudado más en España.",
+   "fx": 0.536
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "20",
+   "nombre": "nominaciones a los Goya",
+   "img": "https://image.tmdb.org/t/p/original/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+   "texto": "Iguala el récord de El buen patrón. Como compite contra sí misma en tres categorías de interpretación, lo máximo que puede ganar son 17.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "5",
+   "nombre": "pasos hacia el Óscar",
+   "img": "https://image.tmdb.org/t/p/original/xceDhTL3Swle7k7Z8f6cXOpHEVT.jpg",
+   "texto": "Está preseleccionada en película internacional, fotografía, casting, banda sonora y canción. Las nominaciones salen el 21 de enero.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "1 ene",
+   "nombre": "llega a Movistar Plus+",
+   "img": "https://image.tmdb.org/t/p/original/2U9hGpu1eoHTPXlsc3KMZ97qLIf.jpg",
+   "texto": "Catorce semanas después de su estreno en cines. Si la quieres ver en pantalla grande, estas fiestas son el momento.",
+   "fx": 0.718
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg",
+  "titulo": "159 minutos, tres épocas y las salas llenas.",
+  "pregunta": "¿Tú ya la has visto?",
+  "fx": 0.682
+ },
+ "out": "salida/bolanegra"
+}

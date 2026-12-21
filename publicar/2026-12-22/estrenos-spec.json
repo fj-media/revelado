@@ -1,0 +1,76 @@
+{
+ "ficha": "ESTRENOS DE LA SEMANA",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/5gZ5454MwG4XevkZovpfRCeJHhK.jpg",
+  "etiqueta": "ESTRENOS · VIERNES 25 DIC",
+  "titulo": [
+   "Navidad en el cine"
+  ],
+  "frase": "Seis películas que llegan el mismo día que Papá Noel.",
+  "fx": 0.551
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "Jumanji: Mundo abierto",
+   "datos": "Jake Kasdan · Aventura",
+   "img": "https://image.tmdb.org/t/p/original/2hzWUd8yrUYFq5I1YuVnERSCFsZ.jpg",
+   "texto": "El juego se escapa de la consola y los avatares andan sueltos por la ciudad. Tercera con este equipo y, según Dwayne Johnson, la última.",
+   "fx": 0.427
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Sucederá esta noche",
+   "datos": "Nanni Moretti · 103 min",
+   "img": "https://image.tmdb.org/t/p/original/tNDCZxSvfSlst71Gz03OxS3fCaW.jpg",
+   "texto": "Se cruzan de jóvenes y la vida los vuelve a juntar pasados los cuarenta. Una historia de amor sin cinismo, rodada en parte en San Sebastián.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Año cero: El nacimiento de Cristo",
+   "datos": "Alejandro Monteverde · 115 min",
+   "img": "https://image.tmdb.org/t/p/original/nU4VCaIljWCCIX1sIje1fHiw7ME.jpg",
+   "texto": "La Navidad contada como un thriller de persecución. Jim Caviezel, el Jesús de Mel Gibson, cambia de bando: ahora es Herodes.",
+   "fx": 0.409
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Puedes verlo todo",
+   "datos": "N. Fielder y L. Oppenheim · Documental",
+   "img": "https://image.tmdb.org/t/p/original/j4be5aJxpRDkWOfF88K4kldaudG.jpg",
+   "texto": "A 34 días de entrar en prisión, Elizabeth Holmes, la de Theranos, mete a un equipo de rodaje en su casa. Se quedaron tres años.",
+   "fx": 0.5
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Detective Conan: El caso especial número 30",
+   "datos": "Nobuharu Kamanaka · 93 min",
+   "img": "https://image.tmdb.org/t/p/original/zJRDpK1GmbCqrhxkPFl7cFn3VhY.jpg",
+   "texto": "Un billete falso ligado a un asesinato lleva a Conan y a Heiji hasta Osaka. La más corta del viernes, y con dos detectives.",
+   "fx": 0.536
+  },
+  {
+   "tipo": "numerada",
+   "n": 6,
+   "nombre": "Oca",
+   "datos": "Karla Badillo · 109 min",
+   "img": "https://image.tmdb.org/t/p/original/qRacZRiOxAsMicGR9YTPoH0DyOt.jpg",
+   "texto": "Una monja joven sale al camino para salvar su convento. Primera película de Badillo, premiada en la sección Zonazine de Málaga.",
+   "fx": 0.355
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/oh9u5MOj3ijQ1RqpyQtqr5vaSK4.jpg",
+  "titulo": "Un tablero, un pesebre y una estafa.",
+  "pregunta": "¿Cuál cae el día 25?",
+  "fx": 0.536
+ },
+ "out": "salida/estrenos"
+}
