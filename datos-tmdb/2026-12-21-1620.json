@@ -1,0 +1,1128 @@
+{
+ "titulos": {
+  "calle": {
+   "tmdb": 1399462,
+   "titulo": "Calle Málaga",
+   "original": "Calle Málaga",
+   "fecha": "2025-10-31",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-04-01T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Malaga Film Festival",
+       "release_date": "2026-03-06T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 116,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "María Ángeles, una mujer de 79 años, vive sola en Tánger disfrutando de su rutina y la ciudad que la vio crecer. Cuando su hija llega desde Madrid para vender el apartamento familiar, ella se resiste a perder su hogar y lucha por recuperar sus pertenencias y recuerdos.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Maryam Touzani",
+    "Virginie Surdej"
+   ],
+   "reparto": [
+    "Carmen Maura",
+    "Marta Etura",
+    "Ahmed Boulane",
+    "Miguel Garcés",
+    "María Alfonsa Rosso",
+    "La Imèn",
+    "Tarik Rmili",
+    "Mohamed Naimane"
+   ],
+   "fondos": [
+    [
+     "/7ftWLrXsdOPMQGOFlMplaBJbsqA.jpg",
+     3840,
+     2
+    ],
+    [
+     "/yIn5dnwQXInfzvdcAUiLRKq0X3T.jpg",
+     3840,
+     2
+    ],
+    [
+     "/81jteI5xIztDCFPhMXBTmT5MdW9.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2hy0wlH0iimNPQLHNBKmPbfVI5i.jpg",
+     3840,
+     0
+    ],
+    [
+     "/bS2Mau9AN9cfof5lOO1sgc6jBN.jpg",
+     3840,
+     0
+    ],
+    [
+     "/oGETph3yNndkBWiiWvwltaPeqeR.jpg",
+     3840,
+     0
+    ],
+    [
+     "/sRjXe7Lecd4wlVFvD3QhCj2eGCN.jpg",
+     1540,
+     0
+    ],
+    [
+     "/pxiXFTsPhWe3BUaB3WWLpsVUbhN.jpg",
+     1778,
+     0
+    ],
+    [
+     "/p6cPev8adeOcoLKSUc8mdGgWy8Y.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "volver": {
+   "tmdb": 219,
+   "titulo": "Volver",
+   "original": "Volver",
+   "fecha": "2006-03-17",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2006-03-17T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "Puertollano (Premiere)",
+       "release_date": "2006-03-10T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "San Sebastián Film Festival",
+       "release_date": "2006-09-21T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 110,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "El fantasma de la abuela Irene (Carmen Maura) se aparece a sus hijas Raimunda (Penélope Cruz) y Sole (Lola Dueñas), a su nieta Paula (Yohana Cobo), a la tía de las hijas (Chus Lampreave) e incluso a una vecina (Blanca Portillo) en el pueblecito de La Mancha donde viven. La abuela ha vuelto para atar los cabos que le quedaron sueltos en vida.",
+   "presupuesto": 9400000,
+   "taquilla": 85605851,
+   "direccion": [
+    "Pedro Almodóvar",
+    "José Luis Alcaine"
+   ],
+   "reparto": [
+    "Penélope Cruz",
+    "Carmen Maura",
+    "Lola Dueñas",
+    "Blanca Portillo",
+    "Yohana Cobo",
+    "Chus Lampreave",
+    "Antonio de la Torre",
+    "Carlos Blanco"
+   ],
+   "fondos": [
+    [
+     "/rfIPTn4LJPZzqcLJqvQBtKd6y9J.jpg",
+     1280,
+     3
+    ],
+    [
+     "/6hA8eN37Ky8C6X6uJwKsBNTuj4t.jpg",
+     1920,
+     3
+    ],
+    [
+     "/cLvcOx8RbSUPCbkynKzNIg1zc2g.jpg",
+     1920,
+     1
+    ],
+    [
+     "/bwyE6Htr6BFZPaz1uLrZY5oKnm0.jpg",
+     3840,
+     1
+    ],
+    [
+     "/q3HIgXhqM6qi48ArQGphuxxM7UY.jpg",
+     1920,
+     1
+    ],
+    [
+     "/6uG13BtEcrusw5LKRBGm0GnancD.jpg",
+     1696,
+     0
+    ],
+    [
+     "/pkOgkzCojXn2ayuy23liRJRxGb7.jpg",
+     1920,
+     0
+    ],
+    [
+     "/6VBHfGtFzlYfhh80WuN9BQjAF7Y.jpg",
+     2048,
+     0
+    ],
+    [
+     "/678hb5A78XNpHQmYsLgyTS31R9e.jpg",
+     3840,
+     0
+    ],
+    [
+     "/a3hFjpCaN8HvjrCGzOYdtoYmIHG.jpg",
+     1454,
+     0
+    ],
+    [
+     "/AdSQWyZuW6mJu9jgGRYllCV4Hkf.jpg",
+     1454,
+     0
+    ],
+    [
+     "/bs9ZRUKAxOieVGD4wGmTb6Q7tiQ.jpg",
+     1454,
+     0
+    ],
+    [
+     "/msHwhOgWwxs6IxboHpWKIwgL07l.jpg",
+     1454,
+     0
+    ],
+    [
+     "/r8XqidUZekOIQQhsz2RMArrHcxq.jpg",
+     1600,
+     0
+    ],
+    [
+     "/uhg2fl9Wn4JkPKOGRHIZKAPmrt3.jpg",
+     2055,
+     0
+    ],
+    [
+     "/etCCXYrszIr5diHaHOMWoG0y9OE.jpg",
+     2055,
+     0
+    ],
+    [
+     "/fz8br8umzU2SOaxkgr3Jgb8Q5cu.jpg",
+     1643,
+     0
+    ],
+    [
+     "/sRRYIzCwgiDEFfcLGhxRzMN2FV2.jpg",
+     1643,
+     0
+    ],
+    [
+     "/x2JyXoPhD0DC2wpaUh1nI9nSKmZ.jpg",
+     1643,
+     0
+    ],
+    [
+     "/axt4G9UPDK3TvKrQOhHVuLLBr9k.jpg",
+     3840,
+     0
+    ],
+    [
+     "/vBbNEPGOEJ9HA7qdEC7jZJWuND3.jpg",
+     3648,
+     0
+    ],
+    [
+     "/tGzWF2n9OOU6BIJ4RiAwpoacCwh.jpg",
+     1280,
+     0
+    ],
+    [
+     "/qg4JCBLQSAeoL9QepaDzaAPF6Tt.jpg",
+     1280,
+     0
+    ],
+    [
+     "/qSD9TcniC2vyF7KrU6onEBeaixg.jpg",
+     1280,
+     0
+    ],
+    [
+     "/trFXnJozvUNhlc6DmgzqXMfxQ.jpg",
+     1280,
+     0
+    ],
+    [
+     "/l1N1uAgCnx4cHDIzvhMldY3m9yH.jpg",
+     1280,
+     0
+    ],
+    [
+     "/pc9JLqVMOyOl60JAns5YRZ7WCrF.jpg",
+     1280,
+     0
+    ],
+    [
+     "/jx1NIgHNaikqE4s79a2tkTpadLs.jpg",
+     2275,
+     0
+    ],
+    [
+     "/wKhSQAmjWQZWDAViS6JjxVwEBQK.jpg",
+     2266,
+     0
+    ],
+    [
+     "/eBWLOFrQp6BcL37ZYySjdG98XA5.jpg",
+     2284,
+     0
+    ],
+    [
+     "/zPSyq2kgYUatgQzs9fixo7w138d.jpg",
+     2275,
+     0
+    ],
+    [
+     "/j3Jwssz7Nox8zWVrgsJA3a621aq.jpg",
+     2283,
+     0
+    ],
+    [
+     "/36jcaKwtwG9wabtKOO3SurN9mFf.jpg",
+     2275,
+     0
+    ],
+    [
+     "/rvTxYdNBLJFHKsKoqwqCf14dfia.jpg",
+     2281,
+     0
+    ],
+    [
+     "/z0G8Djh6pmH3sOFaAm6d3jwumM3.jpg",
+     2269,
+     0
+    ],
+    [
+     "/2wzA9mC2tWknLKRI90PCTioncch.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "mujeres": {
+   "tmdb": 4203,
+   "titulo": "Mujeres al borde de un ataque de nervios",
+   "original": "Mujeres al borde de un ataque de nervios",
+   "fecha": "1988-03-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Murcia",
+       "release_date": "1988-03-14T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1988-03-25T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1988-03-23T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 88,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "sinopsis": "Pepa e Iván son actores de doblaje. Él es un mujeriego empedernido y, después de una larga relación, rompe con Pepa: le deja un mensaje en el contestador pidiéndole que le prepare una maleta con sus cosas. Al quedarse sola, Pepa no soporta vivir en una casa llena de recuerdos y decide alquilarla. Mientras espera que Iván vaya a recoger la maleta, la casa se le va llenando de gente extravagante de la que aprenderá muchas cosas sobre la soledad y la locura.",
+   "presupuesto": 700000,
+   "taquilla": 14979298,
+   "direccion": [
+    "Pedro Almodóvar",
+    "José Luis Alcaine"
+   ],
+   "reparto": [
+    "Carmen Maura",
+    "Antonio Banderas",
+    "Julieta Serrano",
+    "María Barranco",
+    "Rossy de Palma",
+    "Kiti Mánver",
+    "Guillermo Montesinos",
+    "Chus Lampreave"
+   ],
+   "fondos": [
+    [
+     "/eRzwmzyz4sSq2QqjXWehWNkU0Us.jpg",
+     1814,
+     4
+    ],
+    [
+     "/mR96bAZpoyaez87HWGgZqH4A8VQ.jpg",
+     2409,
+     3
+    ],
+    [
+     "/ebTjxejFXMIjl2UjoFn0I1RDXJx.jpg",
+     1920,
+     3
+    ],
+    [
+     "/1BVxSB6N7u50laLSp1jC5ZKmXBN.jpg",
+     1280,
+     0
+    ],
+    [
+     "/rU36UnvOgtOsFj3UvZF3T0HPhn4.jpg",
+     1920,
+     0
+    ],
+    [
+     "/iClSsLXlPI1QZ3eeJaaBTVZeE3c.jpg",
+     3200,
+     0
+    ],
+    [
+     "/2UTc0F7VbHy7fuhQgtrvoyhKMVX.jpg",
+     3840,
+     0
+    ],
+    [
+     "/xWWvWk2OBg2rBP0UhG1HyJoe9xH.jpg",
+     3840,
+     0
+    ],
+    [
+     "/rExwgsLrHuPaKqTuRDxTWXYXBwm.jpg",
+     1600,
+     0
+    ],
+    [
+     "/zneuFH4q0Rtpy8kVXhGZUfWlBtr.jpg",
+     2142,
+     0
+    ],
+    [
+     "/aQlfXLq5DFNqv6kAyzuHm978nam.jpg",
+     2146,
+     0
+    ],
+    [
+     "/hY6q3tD4jwwhfH9JnU66iSgh5hB.jpg",
+     2142,
+     0
+    ],
+    [
+     "/mh35yBjI6AFHRZJO4t2YjU7tp4i.jpg",
+     2135,
+     0
+    ],
+    [
+     "/wlY1wwFqSpl1JWlZ4MIOPtSQIRO.jpg",
+     2133,
+     0
+    ],
+    [
+     "/bbqLtzZdsOUsgJQ9IkxYfjHTpwE.jpg",
+     1905,
+     0
+    ],
+    [
+     "/kuGINulJOtZdPQPvcQMQivlThzu.jpg",
+     2084,
+     0
+    ],
+    [
+     "/vgmr0MOrgmIwpQCBL6LwUlEmHdN.jpg",
+     2162,
+     0
+    ],
+    [
+     "/fhl3UryughaCBWMv6yzuxHKxuw6.jpg",
+     2158,
+     0
+    ],
+    [
+     "/iY9sr1XgEaod2qsZUvINQnwDqEq.jpg",
+     2121,
+     0
+    ],
+    [
+     "/xR16oQPMqoGBYcL2gqr73c8sdnw.jpg",
+     2146,
+     0
+    ],
+    [
+     "/5m2K89Fw120z5dAcrvwPM0pkDJ.jpg",
+     2133,
+     0
+    ],
+    [
+     "/uX0GH0pvDQ9c1XOFLmwApH4XKzM.jpg",
+     3840,
+     0
+    ],
+    [
+     "/4FBWl1k4R7V02LfgNX2vSO9C3rp.jpg",
+     1843,
+     0
+    ],
+    [
+     "/n3mSVd5X33bahQzHnRtpGschCe3.jpg",
+     1843,
+     0
+    ],
+    [
+     "/ns1XGkAV2X9St1y41YZXoBlyubS.jpg",
+     1843,
+     0
+    ],
+    [
+     "/pq5mq8TSnUJc3pXnjw6ffRZqN2a.jpg",
+     3000,
+     0
+    ]
+   ]
+  },
+  "comunidad": {
+   "tmdb": 11477,
+   "titulo": "La comunidad",
+   "original": "La comunidad",
+   "fecha": "2000-09-29",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "13",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2000-09-29T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 107,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Suspense",
+    "Crimen"
+   ],
+   "sinopsis": "En un viejo edificio del centro de Madrid, Julia, una avispada vendedora de pisos, encuentra 300 millones de pesetas bajo una baldosa en la casa de un vecino fallecido. Sin embargo a Julia no le quedará más remedio que sortear la ira de toda una comunidad de vecinos dispuestos a repartirse el codiciado botín.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Kiko de la Rica",
+    "Álex de la Iglesia"
+   ],
+   "reparto": [
+    "Carmen Maura",
+    "Eduardo Antuña",
+    "María Asquerino",
+    "Jesús Bonilla",
+    "Marta Fernández Muro",
+    "Paca Gabaldón",
+    "Ane Gabarain",
+    "Sancho Gracia"
+   ],
+   "fondos": [
+    [
+     "/lTjyjtr1NLNfeglWKzLS3gPW94v.jpg",
+     1600,
+     2
+    ],
+    [
+     "/qAhvFpO0di8WoSeKtAF7uxHmXeT.jpg",
+     1280,
+     1
+    ],
+    [
+     "/dx5iohp5mAVLt8L94s8wTz8G0hY.jpg",
+     1600,
+     1
+    ],
+    [
+     "/teLrTl6N2ePatLKsRZYCOpzIN25.jpg",
+     1280,
+     0
+    ],
+    [
+     "/trjYFETrknhWSmra1i1ZB6GLyXf.jpg",
+     1280,
+     0
+    ],
+    [
+     "/qR18ya5v7XutFsARvSLu6n4VOwk.jpg",
+     1920,
+     0
+    ],
+    [
+     "/f0vyah2U5d7d1Q7vnwBoIZWFgwM.jpg",
+     1280,
+     0
+    ],
+    [
+     "/xzKJM5p4ncDiScQiotdFRUW0DW8.jpg",
+     1600,
+     0
+    ],
+    [
+     "/qhK4dpkTVZFsvO0wzmj9EqengNB.jpg",
+     1600,
+     0
+    ]
+   ]
+  },
+  "aycarmela": {
+   "tmdb": 41806,
+   "titulo": "¡Ay, Carmela!",
+   "original": "¡Ay, Carmela!",
+   "fecha": "1990-03-16",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1990-03-16T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 102,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Bélica"
+   ],
+   "sinopsis": "Durante la Guerra Civil española (1936-1939), un grupo de cómicos ameniza como puede la vida de los soldados republicanos. Cansados de pasar penalidades en el frente, se dirigen a Valencia pero, por error, van a parar a la zona nacional. Allí son hechos prisioneros, y la única manera de salvar sus vidas es ofreciendo una espectáculo para un grupo de militares nacionales que choca de lleno con la ideología de los cómicos.",
+   "presupuesto": 0,
+   "taquilla": 2000000,
+   "direccion": [
+    "Carlos Saura",
+    "José Luis Alcaine"
+   ],
+   "reparto": [
+    "Carmen Maura",
+    "Andrés Pajares",
+    "Gabino Diego",
+    "Armando De Razza",
+    "José Sancho",
+    "Mario De Candia",
+    "Miguel Rellán",
+    "Edward Żentara"
+   ],
+   "fondos": [
+    [
+     "/rrtP938krWZXswyAslgITgWIYp5.jpg",
+     1919,
+     2
+    ],
+    [
+     "/bPoIMNJVRSrjsE0bDcl1Vlg6Sli.jpg",
+     1920,
+     1
+    ],
+    [
+     "/iOOvPgUuAqboLpSXZIYOaIli88a.jpg",
+     1920,
+     0
+    ],
+    [
+     "/kd5gayFpgoXUZ1BjXOjd9AecJA1.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "onepiece": {
+   "tmdb": 1754789,
+   "titulo": "ONE PIECE FILM GOD VALLEY",
+   "original": "ONE PIECE FILM GOD VALLEY",
+   "fecha": "2027-08-06",
+   "es": [],
+   "min": 0,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Comedia",
+    "Acción",
+    "Animación"
+   ],
+   "sinopsis": "",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "小山保徳"
+   ],
+   "reparto": [],
+   "fondos": [
+    [
+     "/uq1JRSuisAnZrnkHmHIKBvan2gi.jpg",
+     2508,
+     1
+    ],
+    [
+     "/rqUTReetczemvN1HMv4rvxKcPV8.jpg",
+     1920,
+     0
+    ],
+    [
+     "/smgwMJLdR2kHiiWss2gTYNSi6Ts.jpg",
+     1365,
+     0
+    ]
+   ]
+  },
+  "aliens": {
+   "tmdb": 679,
+   "titulo": "Aliens: El regreso",
+   "original": "Aliens",
+   "fecha": "1986-07-18",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "1986-10-29T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 150,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Ciencia ficción"
+   ],
+   "sinopsis": "Alien es un organismo perfecto, una máquina de matar cuya superioridad física sólo puede competir con su agresividad. La oficial Ripley y la tripulación de la nave «Nostromo» se habían enfrentado, en el pasado, a esa monstruosa criatura. Y sólo Ripley sobrevivió a la masacre. Después de vagar por el espacio durante varios años, Ripley fue rescatada. Durante ese tiempo, el planeta de Alien ha sido colonizado. Pero, de repente, se pierde la comunicación con la colonia y, para investigar los motivos, se envía una expedición de marines espaciales, capitaneados por Ripley. Allí les esperan miles de espeluznantes criaturas. Alien se ha reproducido y esta vez la lucha es por la supervivencia de la Humanidad.",
+   "presupuesto": 18500000,
+   "taquilla": 183316455,
+   "direccion": [
+    "Adrian Biddle",
+    "James Cameron"
+   ],
+   "reparto": [
+    "Sigourney Weaver",
+    "Carrie Henn",
+    "Michael Biehn",
+    "Paul Reiser",
+    "Lance Henriksen",
+    "Bill Paxton",
+    "William Hope",
+    "Jenette Goldstein"
+   ],
+   "fondos": [
+    [
+     "/3NZ5y4oLwvm1KF99m0DPQoqpEAP.jpg",
+     3686,
+     14
+    ],
+    [
+     "/zFKPAMN9kWr1hJF4owR83DrwjK6.jpg",
+     3840,
+     10
+    ],
+    [
+     "/a1m0OVUMaGrQAfLVJya2HTRp3SE.jpg",
+     1920,
+     9
+    ],
+    [
+     "/gXUdQLbo6eqaTby2cEjFQW1jyVV.jpg",
+     1920,
+     9
+    ],
+    [
+     "/tMnJEVCOn8wuD95afeBSdeZqWfg.jpg",
+     1845,
+     8
+    ],
+    [
+     "/4kix6fAblJIH6eMs0Ku2loyZJXK.jpg",
+     1920,
+     7
+    ],
+    [
+     "/3AmpITDuCHqmBdbFkKMsFv6yMzB.jpg",
+     1920,
+     6
+    ],
+    [
+     "/zA5qGOQAgKhn3PLazgFmyMI4esc.jpg",
+     3840,
+     6
+    ],
+    [
+     "/4NuKXwivH4Kct6qz33Xl0EFCdcd.jpg",
+     3840,
+     6
+    ],
+    [
+     "/v1Y0arzRV2zqEn9nswNkZI8F13X.jpg",
+     1920,
+     5
+    ],
+    [
+     "/19cmIasGcwhrInvNf2ZOn6fEIHN.jpg",
+     1280,
+     5
+    ],
+    [
+     "/dx7ckQcaccZQrHCgUb12texhHpW.jpg",
+     3840,
+     5
+    ],
+    [
+     "/qCubWWtqJPzROsTXZ0rRZHDqiFB.jpg",
+     3840,
+     5
+    ],
+    [
+     "/kHNo0SqPPNXlsCzV4AuTZlqRtJC.jpg",
+     3840,
+     5
+    ],
+    [
+     "/cagbmGmcKgChQrDhHK8qOsz2Ujh.jpg",
+     3840,
+     5
+    ],
+    [
+     "/kS2gNcd9hgiZMGPr0iWhQG8najA.jpg",
+     1920,
+     5
+    ],
+    [
+     "/sJfDC6aPHO8xAHJ8FDvte9TQxbG.jpg",
+     1920,
+     4
+    ],
+    [
+     "/nDOmDGobwhQzLHXye5Ko6DJLd3y.jpg",
+     1920,
+     4
+    ],
+    [
+     "/bOP0wK02pFhyJMc3D4FCHCOsAed.jpg",
+     1920,
+     3
+    ],
+    [
+     "/x7iOrNOKnLAiGdT9Ffhfkei54Ye.jpg",
+     1920,
+     3
+    ],
+    [
+     "/9iMchZfwLkVQDQsEwp9kmxnMFrZ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/6vdSLP8tyvS99hpnQ6MeajbgGXC.jpg",
+     1920,
+     3
+    ],
+    [
+     "/qcz6ICew7OQEUXgAEsrGpCSj3Oa.jpg",
+     1845,
+     3
+    ],
+    [
+     "/yu7nv4mGnAPo1XZonToLth5pmcA.jpg",
+     1280,
+     3
+    ],
+    [
+     "/9MqPEbtjmrqfbUjQMXRy3qaHy3F.jpg",
+     2000,
+     2
+    ],
+    [
+     "/dpBz8QgB0HqaNiuJlegTYK81YDH.jpg",
+     1280,
+     2
+    ],
+    [
+     "/dcK1K28gLZR07jPX95NFAoiG4hp.jpg",
+     1920,
+     2
+    ],
+    [
+     "/pn6EsHFXFdo1QftfZWkPm68Vs57.jpg",
+     1845,
+     2
+    ],
+    [
+     "/oWm0xHGK71sUmfaAbKKPtlXASb6.jpg",
+     1845,
+     2
+    ],
+    [
+     "/7rRwm8d2gM0JTZCvMj487nUBZtg.jpg",
+     1845,
+     2
+    ],
+    [
+     "/za6CgguSOPQpNLWYIGTdiFgMn8B.jpg",
+     1920,
+     2
+    ],
+    [
+     "/vfqaisnCAWLe5WvGtgVf5NlkErb.jpg",
+     1920,
+     1
+    ],
+    [
+     "/qE0qfhpDF03JGcCZKFeJWiQGPFj.jpg",
+     2000,
+     1
+    ],
+    [
+     "/9wxGbzRzgMOZvGlYMBYGf6cMDUR.jpg",
+     1690,
+     1
+    ],
+    [
+     "/4qxY6Lv66IXdu9turiH3oFRdG8o.jpg",
+     1920,
+     1
+    ],
+    [
+     "/hYIzGYc9RVvX3YA4tRrWFbkpZhv.jpg",
+     1920,
+     1
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "El gato con sombrero",
+    1117898
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "En nombre de otro",
+    1623160
+   ],
+   [
+    "Yo soy Rocky",
+    1286656
+   ],
+   [
+    "Ramayana: El Nacimiento de una Leyenda",
+    656908
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "Hope",
+    1058424
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Felicidades",
+    1619544
+   ],
+   [
+    "Clayface",
+    1400940
+   ],
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Paper Tiger. Negocios de familia",
+    1381273
+   ],
+   [
+    "Angry Birds 3: La Pelicula",
+    1300926
+   ]
+  ],
+  "tv": [
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "Tulsa King",
+    153312
+   ],
+   [
+    "El instituto",
+    253372
+   ],
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "La edad dorada",
+    81723
+   ],
+   [
+    "Las brujas de Mayfair",
+    207863
+   ],
+   [
+    "Joya sagrada",
+    258862
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "新聊斋",
+    284200
+   ],
+   [
+    "Los diarios de la boticaria",
+    220542
+   ],
+   [
+    "A paso lento e intenso",
+    256726
+   ],
+   [
+    "Eşref Tek",
+    337372
+   ],
+   [
+    "心诉",
+    279405
+   ],
+   [
+    "Los Simpson",
+    456
+   ],
+   [
+    "ted: the animated series",
+    291074
+   ],
+   [
+    "Ranma1/2",
+    259140
+   ],
+   [
+    "Dragon Ball Super: Beerus",
+    312359
+   ],
+   [
+    "El rastro del estafador",
+    346145
+   ]
+  ]
+ }
+}
