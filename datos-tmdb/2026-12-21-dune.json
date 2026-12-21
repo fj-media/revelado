@@ -1,0 +1,932 @@
+{
+ "titulos": {
+  "dune3": {
+   "tmdb": 1170608,
+   "titulo": "Dune: Parte tres",
+   "original": "Dune: Part Three",
+   "fecha": "2026-12-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-12-18T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 150,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Drama"
+   ],
+   "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+   "presupuesto": 270000000,
+   "taquilla": 181000000,
+   "direccion": [
+    "Denis Villeneuve",
+    "Linus Sandgren"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson",
+    "Isaach de Bankolé",
+    "Charlotte Rampling",
+    "Anya Taylor-Joy"
+   ],
+   "fondos": [
+    [
+     "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+     3840,
+     26
+    ],
+    [
+     "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+     3840,
+     8
+    ],
+    [
+     "/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
+     3840,
+     7
+    ],
+    [
+     "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+     3840,
+     6
+    ],
+    [
+     "/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+     3840,
+     6
+    ],
+    [
+     "/5poP982Y3huFTkjJsJAq6MBQs5k.jpg",
+     3840,
+     6
+    ],
+    [
+     "/whWksgptfe5RkPhPRf0n9v3U5ES.jpg",
+     3840,
+     4
+    ],
+    [
+     "/8WPS8nJ2W87NbDnmZSQzZq2mP9d.jpg",
+     3079,
+     4
+    ],
+    [
+     "/pYSYw1r4WiwHa0IDol5MwpiKX1M.jpg",
+     3840,
+     4
+    ],
+    [
+     "/5BwQuI2RAXYZnwRrPlEjJbfuBr8.jpg",
+     3840,
+     3
+    ],
+    [
+     "/vpJamXTiH3KE5wMkTkHPYeNNq31.jpg",
+     3100,
+     2
+    ],
+    [
+     "/bb4L5l8eAs6LMkaGweACg7w9on3.jpg",
+     3840,
+     2
+    ],
+    [
+     "/5jnVGQXsc0oXLlWD9q6KuwacWQ2.jpg",
+     3840,
+     2
+    ],
+    [
+     "/eH7ZI19sXrzvHogSvjJF1YTAl89.jpg",
+     2427,
+     2
+    ],
+    [
+     "/66nzK1y2yYTfV2NF5XaUiswZaGI.jpg",
+     3840,
+     2
+    ],
+    [
+     "/2Z2ABI0vlE678xu8B8g0h81AK5x.jpg",
+     3840,
+     2
+    ],
+    [
+     "/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
+     3840,
+     1
+    ],
+    [
+     "/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
+     3100,
+     1
+    ],
+    [
+     "/9z70zz43UCvP7QpCt7IfexKJwuv.jpg",
+     3090,
+     1
+    ],
+    [
+     "/h7DKstNedRrnJn1CVGQID7WEZKy.jpg",
+     2700,
+     1
+    ],
+    [
+     "/2zpKCcqC0oBsxPK8CxmIgyB7Hcw.jpg",
+     1782,
+     1
+    ],
+    [
+     "/v9jKFPvKM9Rr8iUXqjst8Jbi0Vm.jpg",
+     3840,
+     1
+    ],
+    [
+     "/8kJh7hKaFZ5wuGo35aaztBgtFev.jpg",
+     3079,
+     1
+    ],
+    [
+     "/v6RwEjN4KjGnXSXlYDdwQkdZQY5.jpg",
+     3840,
+     1
+    ],
+    [
+     "/yUym88FmphljafwahOgpXmJ1D1y.jpg",
+     3100,
+     1
+    ],
+    [
+     "/kCIBKrDkUGvGql8GmPVL6jsih0d.jpg",
+     3089,
+     0
+    ],
+    [
+     "/xa3KtJhfb77GqKS7EtA0LAzImRr.jpg",
+     1280,
+     0
+    ],
+    [
+     "/eeNmse5QtwvN7wd63cVvlpde3OI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/u4OGE3bhFMI9UzFgCf4OtOwwx3A.jpg",
+     3840,
+     0
+    ],
+    [
+     "/gk7cvLhjY0H5cIDmY4jDw8UaRo9.jpg",
+     3840,
+     0
+    ],
+    [
+     "/4hMaJ3TIj0VVn66sAKQTnzu1J1.jpg",
+     3840,
+     0
+    ],
+    [
+     "/f8T9vDVv73fquHYqzHKO3xqUPt8.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7F86es12jMv8JIl89TUOWZz7Bde.jpg",
+     3840,
+     0
+    ],
+    [
+     "/lZqpgtvObTeY2P3SvZ1fKNLhmra.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tm0EoowyCmoaE3zqapFakwvAIl1.jpg",
+     3100,
+     0
+    ],
+    [
+     "/2AJsJFefJ7ES0pW3mzhSvf3uezP.jpg",
+     3100,
+     0
+    ]
+   ]
+  },
+  "dune1": {
+   "tmdb": 438631,
+   "titulo": "Dune",
+   "original": "Dune",
+   "fecha": "2021-09-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2021-09-17T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "HBO Max",
+       "release_date": "2022-02-17T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 155,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "sinopsis": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+   "presupuesto": 165000000,
+   "taquilla": 410668500,
+   "direccion": [
+    "Denis Villeneuve",
+    "Greig Fraser"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Rebecca Ferguson",
+    "Oscar Isaac",
+    "Jason Momoa",
+    "Stellan Skarsgård",
+    "Stephen McKinley Henderson",
+    "Josh Brolin",
+    "Javier Bardem"
+   ],
+   "fondos": [
+    [
+     "/jYEW5xZkZk2WTrdbMGAPFuBqbDc.jpg",
+     3840,
+     75
+    ],
+    [
+     "/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+     3840,
+     62
+    ],
+    [
+     "/lzWHmYdfeFiMIY4JaMmtR7GEli3.jpg",
+     1920,
+     61
+    ],
+    [
+     "/h3HsfV8Kn9Sz2QWUYYdP5ya23hx.jpg",
+     3840,
+     46
+    ],
+    [
+     "/qVgZu5BTx6pu4owCvVOm4zjTfOi.jpg",
+     3840,
+     35
+    ],
+    [
+     "/wYMbnrdRCREjNLwFlG5SLWzBjui.jpg",
+     3840,
+     34
+    ],
+    [
+     "/1am1E69hz5UbbnQaXl7KTD50dzW.jpg",
+     3840,
+     26
+    ],
+    [
+     "/eeijXm3553xvuFbkPFkDG6CLCbQ.jpg",
+     3840,
+     23
+    ],
+    [
+     "/sfjqJDmNqMIImO5khiddb9TARvO.jpg",
+     3840,
+     23
+    ],
+    [
+     "/guB0jTCIlMB5gJUILzZrxXVMuyJ.jpg",
+     3840,
+     22
+    ],
+    [
+     "/bD7yuL5TCCVUS00bShHo6mEk4ma.jpg",
+     3840,
+     16
+    ],
+    [
+     "/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+     3840,
+     15
+    ],
+    [
+     "/jKhsC3yguywiKF1XA6OlslFhlwT.jpg",
+     3840,
+     11
+    ],
+    [
+     "/aHFgoGZ2VQNY45nJWGcBvszaMXz.jpg",
+     3572,
+     11
+    ],
+    [
+     "/tHRo2pQDnbHCKsL3KABEnJX9ioz.jpg",
+     1920,
+     11
+    ],
+    [
+     "/1httqnYN5eMIkuxibCkRzInUvoS.jpg",
+     2000,
+     10
+    ],
+    [
+     "/8Qk3kIZj9s7mZaQGRBL6g82OThe.jpg",
+     2000,
+     10
+    ],
+    [
+     "/8xNrXo8qmAeW3thE0pbvEnoHJYj.jpg",
+     3840,
+     9
+    ],
+    [
+     "/54WPXVAHisiOAMirvz5abyktL.jpg",
+     2134,
+     9
+    ],
+    [
+     "/lRYFxyjGCLduLbgZQDRsxt9DY49.jpg",
+     2837,
+     9
+    ],
+    [
+     "/tMfVxjefWwV0vsi9fWzr4zQ2HOu.jpg",
+     3840,
+     8
+    ],
+    [
+     "/kByx0kTIq0qDJkf582fEJ3j3p7S.jpg",
+     2000,
+     8
+    ],
+    [
+     "/oSlbNTQ3lbHepzRDN8VqfFjA2Sx.jpg",
+     1920,
+     8
+    ],
+    [
+     "/lyXVFbRrD494IdDDC7yp11GlbSa.jpg",
+     3840,
+     7
+    ],
+    [
+     "/uyrmdtutT4H4cxJhf2hcamNvGc5.jpg",
+     3840,
+     7
+    ],
+    [
+     "/eJCg36k2A865Kz9IfY597qM8UWz.jpg",
+     3840,
+     7
+    ],
+    [
+     "/o7lucqEKSCcGqFkRdlm7bRxkdFB.jpg",
+     3840,
+     6
+    ],
+    [
+     "/2Cnf499JjyL6EsjPe9GqgmMWRLZ.jpg",
+     3840,
+     6
+    ],
+    [
+     "/dhroRryMGr6V2JPAPQSvoVYVeG8.jpg",
+     3840,
+     6
+    ],
+    [
+     "/3zXXyeFFRJW30JmhTZLd1P0rn4P.jpg",
+     3840,
+     6
+    ],
+    [
+     "/jQLSk0jQmXayagKNVs1BMz6pwul.jpg",
+     3840,
+     5
+    ],
+    [
+     "/zkK9nViYapY85pXspUtlwVBckwq.jpg",
+     3840,
+     5
+    ],
+    [
+     "/5737nHYFVoyZBuslK6OkwzsOVo3.jpg",
+     3840,
+     5
+    ],
+    [
+     "/j1hFl2Svq0TMPELNBldISaTetL7.jpg",
+     3840,
+     5
+    ],
+    [
+     "/6ttJT01fXHOa8MwNqoJjAyx6ie6.jpg",
+     3840,
+     5
+    ],
+    [
+     "/9uJIpdTJYlHS1MwdjdhRFymyOhf.jpg",
+     3840,
+     5
+    ]
+   ]
+  },
+  "dune2": {
+   "tmdb": 693134,
+   "titulo": "Dune: Parte dos",
+   "original": "Dune: Part Two",
+   "fecha": "2024-02-27",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2024-03-01T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "HBO Max",
+       "release_date": "2024-05-21T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 167,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
+   "presupuesto": 190000000,
+   "taquilla": 714844358,
+   "direccion": [
+    "Greig Fraser",
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Rebecca Ferguson",
+    "Javier Bardem",
+    "Josh Brolin",
+    "Austin Butler",
+    "Florence Pugh",
+    "Dave Bautista"
+   ],
+   "fondos": [
+    [
+     "/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+     3840,
+     71
+    ],
+    [
+     "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+     3840,
+     43
+    ],
+    [
+     "/87IVlclAfWL6mdicU1DDuxdwXwe.jpg",
+     3840,
+     33
+    ],
+    [
+     "/8uVKfOJUhmybNsVh089EqLHUYEG.jpg",
+     2560,
+     32
+    ],
+    [
+     "/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
+     3840,
+     32
+    ],
+    [
+     "/o869RihWTdTyBcEZBjz0izvEsVf.jpg",
+     2808,
+     31
+    ],
+    [
+     "/wauiyiVXpdvTvt2CzdSWbYlbaE3.jpg",
+     3840,
+     25
+    ],
+    [
+     "/uhUO7vQQKvCTfQWubOt5MAKokbL.jpg",
+     3840,
+     24
+    ],
+    [
+     "/rRBD8ORo9y34tYkAQJVbn4Ml6tu.jpg",
+     3598,
+     23
+    ],
+    [
+     "/qBQV4i2sjIydDJUKm7pwvpyfy5p.jpg",
+     3840,
+     22
+    ],
+    [
+     "/uUVQCwBsWdQDMssXv1TRvYKnXgS.jpg",
+     3840,
+     19
+    ],
+    [
+     "/f6ahdeUZPwUVirr86gcZ1QmiasQ.jpg",
+     3840,
+     18
+    ],
+    [
+     "/vtTl849UKBVQ0Lr796Krjr90y0J.jpg",
+     3840,
+     17
+    ],
+    [
+     "/azNWPA0WvlGH1o5dhXJWB5ChJS.jpg",
+     3840,
+     17
+    ],
+    [
+     "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+     3598,
+     15
+    ],
+    [
+     "/lDrlJzuLdg2bKcvek4ZpmN3Lo47.jpg",
+     3588,
+     14
+    ],
+    [
+     "/WZCfWFlKnGKZy9Bdf1rdEQDGkc.jpg",
+     3840,
+     12
+    ],
+    [
+     "/DZ5KkiZmBbnzHnCRouh2P0s9b3.jpg",
+     3840,
+     8
+    ],
+    [
+     "/8L3u9DhzJUpGA65mrnBxxGyTudt.jpg",
+     3840,
+     8
+    ],
+    [
+     "/4wtuXhDpvJRWDk03g8YLqtTUzRo.jpg",
+     3840,
+     8
+    ],
+    [
+     "/lhKD4tQrt3XXezWJJq1uryBDA1a.jpg",
+     3840,
+     7
+    ],
+    [
+     "/f2GKTP0VbN96qTzz3o6qvAuMTeh.jpg",
+     3840,
+     6
+    ],
+    [
+     "/z1AR7CJC80k4pw00URV9AVVgfjf.jpg",
+     3840,
+     6
+    ],
+    [
+     "/aUPWBGuNUDGKwHRqlojhd3Gk6Ic.jpg",
+     3840,
+     5
+    ],
+    [
+     "/3jAmIiF931QuBAZ93OOgjaucNa7.jpg",
+     3200,
+     5
+    ],
+    [
+     "/irsdBEZxSgrs7YPDDCW9cB133VW.jpg",
+     3840,
+     5
+    ],
+    [
+     "/beJK9Fpw9XZh2uaUmBnQT0zGH1l.jpg",
+     3840,
+     5
+    ],
+    [
+     "/oJAIozGRYt8htcvqix6c5Ghv5Ck.jpg",
+     3200,
+     5
+    ],
+    [
+     "/8R07VhsX2P6ZcncX9UpXlRHNte.jpg",
+     3000,
+     5
+    ],
+    [
+     "/oE8mGiWsP9UY9p5gj6tP1WOlbV0.jpg",
+     1920,
+     5
+    ],
+    [
+     "/t4kGpjNVfEOHfipICznA5Y10QKI.jpg",
+     3840,
+     5
+    ],
+    [
+     "/1Vbs1O9UCHG8BjUYppo4DSmHwNC.jpg",
+     3822,
+     5
+    ],
+    [
+     "/imuQ2yxiwgmBLCfqjLuqoqI2Tq8.jpg",
+     1423,
+     4
+    ],
+    [
+     "/7Ka1gozTtbqph71EAmCoZzp0IeV.jpg",
+     3840,
+     4
+    ],
+    [
+     "/t1Fiqc3jlEuyMkheU49EoqCPKG7.jpg",
+     3840,
+     4
+    ],
+    [
+     "/e5DbpCYx5wtoEJKOoXBbSsOOy6f.jpg",
+     2027,
+     3
+    ]
+   ]
+  },
+  "br2049": {
+   "tmdb": 335984,
+   "titulo": "Blade Runner 2049",
+   "original": "Blade Runner 2049",
+   "fecha": "2017-10-04",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2017-10-06T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "2017-10-05T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 164,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Drama"
+   ],
+   "sinopsis": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
+   "presupuesto": 150000000,
+   "taquilla": 259239658,
+   "direccion": [
+    "Roger Deakins",
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Ryan Gosling",
+    "Harrison Ford",
+    "Ana de Armas",
+    "Dave Bautista",
+    "Robin Wright",
+    "Sylvia Hoeks",
+    "Mackenzie Davis",
+    "Jared Leto"
+   ],
+   "fondos": [
+    [
+     "/mVr0UiqyltcfqxbAUcLl9zWL8ah.jpg",
+     3840,
+     60
+    ],
+    [
+     "/ilRyazdMJwN05exqhwK4tMKBYZs.jpg",
+     2047,
+     41
+    ],
+    [
+     "/m7ynwXIvSnhxQPR6pOICrC0L2sO.jpg",
+     3840,
+     35
+    ],
+    [
+     "/AdYJMNhcXVeqjRenSHP88oaLCaC.jpg",
+     1920,
+     29
+    ],
+    [
+     "/sAtoMqDVhNDQBc3QJL3RF6hlhGq.jpg",
+     3840,
+     27
+    ],
+    [
+     "/3bWUP9kyf9BxVc0hmZdqXB2w4UP.jpg",
+     3840,
+     22
+    ],
+    [
+     "/h4eHTlkEF6e1oIzhIOhxHhITrz7.jpg",
+     2133,
+     18
+    ],
+    [
+     "/bMdSmfI0qwpAkvhAL7sqpjmwgf4.jpg",
+     3840,
+     15
+    ],
+    [
+     "/9AU3kxNMM6AGofeC1uOtm4etsNj.jpg",
+     1920,
+     14
+    ],
+    [
+     "/askFH4GSk2u9z3ZE5ypdKIMeqLJ.jpg",
+     1920,
+     13
+    ],
+    [
+     "/vsLSG7O4np40Bt6p91b3jGxO9wI.jpg",
+     1920,
+     11
+    ],
+    [
+     "/AplZ6nnfHQCfRpT1M9aQLi5QorZ.jpg",
+     3840,
+     11
+    ],
+    [
+     "/veYXeKpIPx1KDFaJau5eYV7VLSx.jpg",
+     3840,
+     9
+    ],
+    [
+     "/tbH1Zvo2Reg0xnrh0PQC9cJxuZ0.jpg",
+     1920,
+     9
+    ],
+    [
+     "/bfdMaY3aCJd8wOR5AhmDsBfmwKt.jpg",
+     1920,
+     8
+    ],
+    [
+     "/oNbraywlvb4SXHs6TQd9N57vspZ.jpg",
+     1396,
+     6
+    ],
+    [
+     "/q8KSI4NymkBbe28nyuhfeK51dSm.jpg",
+     2268,
+     6
+    ],
+    [
+     "/7wlKwjIJoYSlwCClOr91EycJTw5.jpg",
+     2354,
+     6
+    ],
+    [
+     "/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+     3840,
+     5
+    ],
+    [
+     "/yvc4P8ig7UOYs2Y0DOxCAWfk9kq.jpg",
+     1920,
+     5
+    ],
+    [
+     "/mWKEmxKiYwj0hEcYV9q4OgtAv48.jpg",
+     1920,
+     5
+    ],
+    [
+     "/uAB92wfh19oBxwRePGxzCDk5LfL.jpg",
+     1920,
+     4
+    ],
+    [
+     "/8MvBQgoM30OEjbUNLJZoHtTLjBa.jpg",
+     1920,
+     4
+    ],
+    [
+     "/1DPPsKEOMqzqECuhezJuvzEnk9S.jpg",
+     2048,
+     4
+    ],
+    [
+     "/d9YZ1jDJCJZYG7pvT0L7r2bjsP5.jpg",
+     2560,
+     4
+    ],
+    [
+     "/ax4Vsu1nWIVOQnQW5CBEWhMiyzr.jpg",
+     1920,
+     4
+    ],
+    [
+     "/4eU36qkOYZwgv0qL911jhlsOBZU.jpg",
+     1920,
+     3
+    ],
+    [
+     "/DjvYXh8I1XBFjv68C74jT5WkGm.jpg",
+     1920,
+     3
+    ],
+    [
+     "/fIgWr9QKVANIFq8RZpVCMDjpvUw.jpg",
+     1920,
+     3
+    ],
+    [
+     "/y4wxXBt54xmsVFGpbhkdSky87xc.jpg",
+     3840,
+     3
+    ],
+    [
+     "/43vT4UDskVlOMqI4xNVOeq4O7pn.jpg",
+     1920,
+     3
+    ],
+    [
+     "/dE7GUZECkDsFi8OnjZsXh11tqD0.jpg",
+     3840,
+     2
+    ],
+    [
+     "/fzETAOYLW6aiEcbGG18BSd2Owh0.jpg",
+     3840,
+     2
+    ],
+    [
+     "/5bK9Nywtvtk6vnl6CANjUQbjsN5.jpg",
+     3840,
+     2
+    ],
+    [
+     "/z1FI2fAjrdSNDWQrxdHiN6O0SQU.jpg",
+     2048,
+     2
+    ],
+    [
+     "/nKDhB9tt6HM8vvQcdOwQtfcFoZw.jpg",
+     2048,
+     2
+    ]
+   ]
+  }
+ }
+}
