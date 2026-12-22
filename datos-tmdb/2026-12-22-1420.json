@@ -1,0 +1,237 @@
+{
+ "titulos": {
+  "zelda": {
+   "tmdb": 1177369,
+   "titulo": "La Leyenda de Zelda",
+   "original": "The Legend of Zelda",
+   "fecha": "2027-04-28",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2027-04-30T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 0,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Fantasía"
+   ],
+   "sinopsis": "Una adaptación en acción real de la serie de videojuegos The Legend of Zelda, de Nintendo.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Wes Ball",
+    "Pados Gyula"
+   ],
+   "reparto": [
+    "Benjamin Evan Ainsworth",
+    "Bo Bragason",
+    "Uli Latukefu",
+    "Dichen Lachman",
+    "Sam Neill",
+    "Yvonne Strahovski",
+    "Lydia Peckham",
+    "Samara Weaving"
+   ],
+   "fondos": [
+    [
+     "/7iHZruybsGB7g9vrm9eeypzmpV1.jpg",
+     1515,
+     0
+    ],
+    [
+     "/oFUHehTS11hTmKWnSkCods0piwZ.jpg",
+     1970,
+     0
+    ],
+    [
+     "/biI4khY90m09opWzEmkdEwAo5FS.jpg",
+     1961,
+     0
+    ],
+    [
+     "/kI3JAUYyRhbVdST6mX1di0CZIhr.jpg",
+     1280,
+     0
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "El gato con sombrero",
+    1117898
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "En nombre de otro",
+    1623160
+   ],
+   [
+    "Yo soy Rocky",
+    1286656
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Clayface",
+    1400940
+   ],
+   [
+    "Angry Birds 3: La Pelicula",
+    1300926
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Puedes verlo todo",
+    1765072
+   ],
+   [
+    "El debut",
+    1391239
+   ]
+  ],
+  "tv": [
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "Eşref Tek",
+    337372
+   ],
+   [
+    "Tulsa King",
+    153312
+   ],
+   [
+    "Las brujas de Mayfair",
+    207863
+   ],
+   [
+    "La edad dorada",
+    81723
+   ],
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "Solo asesinatos en el edificio",
+    107113
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "The Pitt",
+    250307
+   ],
+   [
+    "El instituto",
+    253372
+   ],
+   [
+    "现在就出发",
+    231620
+   ],
+   [
+    "新聊斋",
+    284200
+   ],
+   [
+    "대리수능",
+    303552
+   ],
+   [
+    "Los diarios de la boticaria",
+    220542
+   ],
+   [
+    "VisionQuest",
+    213375
+   ],
+   [
+    "Joya sagrada",
+    258862
+   ],
+   [
+    "Los Simpson",
+    456
+   ],
+   [
+    "From",
+    124364
+   ]
+  ]
+ }
+}
