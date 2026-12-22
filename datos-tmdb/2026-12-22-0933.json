@@ -1,0 +1,2568 @@
+{
+ "titulos": {
+  "klaus": {
+   "tmdb": 508965,
+   "titulo": "Klaus",
+   "original": "Klaus",
+   "fecha": "2019-11-08",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2019-11-08T00:00:00.000Z",
+       "type": 2
+      },
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Netflix",
+       "release_date": "2019-11-15T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 97,
+   "temporadas": [],
+   "generos": [
+    "Animación",
+    "Familia",
+    "Comedia"
+   ],
+   "sinopsis": "Un cartero egoísta y un juguetero huraño forjan una amistad muy especial, que sembrará la alegría en un pueblo frío y oscuro.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Sergio Pablos"
+   ],
+   "reparto": [
+    "Jason Schwartzman",
+    "J.K. Simmons",
+    "Rashida Jones",
+    "Joan Cusack",
+    "Norm Macdonald",
+    "Will Sasso",
+    "Sergio Pablos",
+    "Mila Brener"
+   ],
+   "fondos": [
+    [
+     "/mlxKite1x1PgmIhJgAxNS9eHmH8.jpg",
+     2560,
+     9
+    ],
+    [
+     "/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+     1920,
+     5
+    ],
+    [
+     "/pW1Oz1qegZmlG5T7InyS0zJi8Rf.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2u1YG0pgm5bIOXO2OVWLNdMl23f.jpg",
+     2048,
+     3
+    ],
+    [
+     "/adnCqiAhNjIF9pUwMMB5EJCsBn2.jpg",
+     1920,
+     3
+    ],
+    [
+     "/rkM6fq0JUEgpZKr4SOzvzOq8O6u.jpg",
+     1920,
+     2
+    ],
+    [
+     "/MYqKIO9fWThfqWK7bcDxvSbzn8.jpg",
+     1920,
+     2
+    ],
+    [
+     "/3w3RMhNoTMHYuHdQatoxwPRZgVi.jpg",
+     1280,
+     0
+    ],
+    [
+     "/enna6PAbw2Ek5AUU1SmxxkPzc36.jpg",
+     1280,
+     0
+    ],
+    [
+     "/o6pFuOL4p7tPEkuBMyXphXkV4fE.jpg",
+     1280,
+     0
+    ],
+    [
+     "/s19qnAcAZZvKulkbJOATrsf5EtE.jpg",
+     1280,
+     0
+    ],
+    [
+     "/hksn7FXvFX6m39Jd4Uiiu1JbJvz.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mTRmJ5lcbo9qJRIyXpblBc2QIj2.jpg",
+     1920,
+     0
+    ],
+    [
+     "/1PCSrlLLrLS40n7yoEAzbzQCtN5.jpg",
+     1282,
+     0
+    ],
+    [
+     "/hpHLfs8tS3V7lflQVH5mCxl0Eyz.jpg",
+     1282,
+     0
+    ],
+    [
+     "/82VM4cq2ZGuasLRwgQuXJkDv8ZZ.jpg",
+     1282,
+     0
+    ],
+    [
+     "/dOhu79IDbxF7itYulv7S6VtfIQv.jpg",
+     1282,
+     0
+    ],
+    [
+     "/fU5IcqMq5cI5NbjdtpJUYUAbgNq.jpg",
+     1282,
+     0
+    ],
+    [
+     "/er5CAep4LvJNqAqd96zBjb71itY.jpg",
+     1282,
+     0
+    ],
+    [
+     "/2MsTz62hwlVwPMv0slukjQfALpH.jpg",
+     1282,
+     0
+    ],
+    [
+     "/qZGqXnD9dAFpvRKi8PiWg9HsCl4.jpg",
+     1282,
+     0
+    ],
+    [
+     "/dJ6s2Mfjw8l6Fh4sFvZBUENfIb.jpg",
+     1282,
+     0
+    ],
+    [
+     "/tRv5prSISxwVDgNQVK8mY5dniNH.jpg",
+     1282,
+     0
+    ],
+    [
+     "/y5is22XvGJMTLFT0zZ7L7wMXBOu.jpg",
+     1282,
+     0
+    ],
+    [
+     "/rV7tfJ2N0j87zYxhYkMPcQhGlcP.jpg",
+     1282,
+     0
+    ],
+    [
+     "/eZTizeHulrJUIWt6mg5lyF2aEC0.jpg",
+     1282,
+     0
+    ],
+    [
+     "/c83lWnhp63cWfYs2jgWFE2gNKyN.jpg",
+     1282,
+     0
+    ],
+    [
+     "/kLrTyJT1cjEEk7vgdEc93L841fu.jpg",
+     1282,
+     0
+    ],
+    [
+     "/6vIzOvg4m8zIkPxClYgH8bnW1uG.jpg",
+     1282,
+     0
+    ],
+    [
+     "/tfqf3umZ6UOFmiPPnh7cd2BWmLU.jpg",
+     1282,
+     0
+    ],
+    [
+     "/jDSsfe7y3YTC8YDFUU1KBCxvBiq.jpg",
+     1282,
+     0
+    ],
+    [
+     "/4C2cYJCZtUuY5AxGAAtxNvrrGJC.jpg",
+     1282,
+     0
+    ],
+    [
+     "/3giaciLE89o3cLpzSh6756t4BBV.jpg",
+     1282,
+     0
+    ],
+    [
+     "/18e1vbRZEGLnErN4jZ9cUVOQx0a.jpg",
+     1282,
+     0
+    ],
+    [
+     "/7f5PaFAOLSfRqC67ZCvKG3GV4Df.jpg",
+     1282,
+     0
+    ],
+    [
+     "/sx5ECV0F75LKdLbnAwo6sXeDEK1.jpg",
+     1282,
+     0
+    ]
+   ]
+  },
+  "bellovivir": {
+   "tmdb": 1585,
+   "titulo": "¡Qué bello es vivir!",
+   "original": "It's a Wonderful Life",
+   "fecha": "1946-12-20",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1948-03-27T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 129,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Familia",
+    "Fantasía"
+   ],
+   "sinopsis": "George Bailey es un honrado y modesto ciudadano que dirige y mantiene a flote un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. El dia de Nochebuena de 1945, abrumado por la repentina desaparición de una importante suma de dinero, que supondría no solo la quiebra de su banco sino también un gran escándalo, decide suicidarse, pero cuando está a punto de hacerlo ocurre algo extraordinario.",
+   "presupuesto": 3180000,
+   "taquilla": 9644124,
+   "direccion": [
+    "Joseph F. Biroc",
+    "Joseph Walker",
+    "Frank Capra",
+    "Victor Milner"
+   ],
+   "reparto": [
+    "James Stewart",
+    "Donna Reed",
+    "Lionel Barrymore",
+    "Thomas Mitchell",
+    "Henry Travers",
+    "Beulah Bondi",
+    "Frank Faylen",
+    "Ward Bond"
+   ],
+   "fondos": [
+    [
+     "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+     1589,
+     24
+    ],
+    [
+     "/3q35nBLCIdEbxYfsr7D5ocYQXKz.jpg",
+     3840,
+     15
+    ],
+    [
+     "/rqmE0aFFerz8E8PkGOKPAoIY5Ax.jpg",
+     1920,
+     12
+    ],
+    [
+     "/rUITLSnNLW0JAIkZ99bS8wyCfVb.jpg",
+     3840,
+     12
+    ],
+    [
+     "/mxd1UbyWvlmILEdpT09lk81uDmn.jpg",
+     3380,
+     11
+    ],
+    [
+     "/qm7RAo13T7S8uGjkqTaJ59RgDuL.jpg",
+     3840,
+     7
+    ],
+    [
+     "/rHUafSSt9v15LfufOO7ZSzbVHvQ.jpg",
+     1558,
+     4
+    ],
+    [
+     "/7YTCP5La16kEdVRwn6GBHrMcR1V.jpg",
+     1777,
+     4
+    ],
+    [
+     "/3u30JNV6XNkBC9XILwRqHNZow1q.jpg",
+     2667,
+     4
+    ],
+    [
+     "/whxy3UQrbHswzXH6jfH7IGAIjLa.jpg",
+     2703,
+     4
+    ],
+    [
+     "/opqBFpEf5eVeyZzIdUOxinzcMhD.jpg",
+     1920,
+     4
+    ],
+    [
+     "/wmxL033EHt1JYfudwSXH03HByW3.jpg",
+     1920,
+     3
+    ],
+    [
+     "/tEdDkbsU2M901rZA6ochhRpt47f.jpg",
+     3000,
+     3
+    ],
+    [
+     "/2vvEz4v1OaXiqOW3VmUNvfKfA3W.jpg",
+     1960,
+     2
+    ],
+    [
+     "/aWoUym4FZKFYJ4Racq7O2oxpaxu.jpg",
+     1920,
+     2
+    ],
+    [
+     "/9t2bJvY75Gm4arrdN57Jnwyhvi3.jpg",
+     1920,
+     2
+    ],
+    [
+     "/9ibFWeQ1cMVA1IK65kk31GFArih.jpg",
+     1584,
+     2
+    ],
+    [
+     "/uAHu3l3BXsv78MrzcFTwNCjIyZT.jpg",
+     1280,
+     2
+    ],
+    [
+     "/yRaix5on9cirDgHkdnJcrdp0bgY.jpg",
+     1280,
+     2
+    ],
+    [
+     "/gCTlIdMomxryGh1KGDCdeDy5qvQ.jpg",
+     1280,
+     2
+    ],
+    [
+     "/goniKZITkD5ho7G2cI3FunGaWvp.jpg",
+     1565,
+     2
+    ],
+    [
+     "/z79IoYhLVSEpLRbVxeVxHRgdMw0.jpg",
+     1585,
+     2
+    ],
+    [
+     "/8rw3PLhbPiauQlYQQm0vjGKOROs.jpg",
+     1408,
+     2
+    ],
+    [
+     "/mkHzAUYWafgmHJbkjRiAyneLuxA.jpg",
+     2622,
+     2
+    ],
+    [
+     "/f6ZRmxG3fAZ1owc9mKTSixinuc6.jpg",
+     1280,
+     2
+    ],
+    [
+     "/j4ThWGY9WLbVpApjjRBy4bm4guZ.jpg",
+     1920,
+     1
+    ],
+    [
+     "/oYGqjzfWVPIxFZYmfd7u5WKigeI.jpg",
+     1452,
+     1
+    ],
+    [
+     "/9p3tmX7EhQ7VoFiZS38xKKHbMb2.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ev8DymNy5kAyi2JhbkIQZNubbPZ.jpg",
+     3840,
+     1
+    ],
+    [
+     "/iosxAFxJMxN88SWAKhIouICdNjv.jpg",
+     3840,
+     1
+    ],
+    [
+     "/fM4HfCBdPHqLwuR4TcLtz0OvLeO.jpg",
+     3840,
+     1
+    ],
+    [
+     "/7GhCzcy6sH4WOPg6if2Uc24TzAw.jpg",
+     1920,
+     1
+    ],
+    [
+     "/55GbcZnQU3Y1lPp41I60BXJvtog.jpg",
+     1920,
+     1
+    ],
+    [
+     "/8xfolnjssIopZeT83B6jjsqZy0D.jpg",
+     1436,
+     1
+    ],
+    [
+     "/pcGZKkmg7ZTyEQwfo1Cqkj48JbZ.jpg",
+     1436,
+     1
+    ],
+    [
+     "/y55biBXFNBdXPPKrBaU7uE3NPWf.jpg",
+     1436,
+     1
+    ]
+   ]
+  },
+  "pesadilla": {
+   "tmdb": 9479,
+   "titulo": "Pesadilla antes de Navidad",
+   "original": "The Nightmare Before Christmas",
+   "fecha": "1993-10-09",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1994-12-02T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 75,
+   "temporadas": [],
+   "generos": [
+    "Fantasía",
+    "Animación",
+    "Familia"
+   ],
+   "sinopsis": "Cuando Jack Skellington, el Señor de Halloween, descubre la Navidad, se queda fascinado y decide mejorarla. Sin embargo, su visión de la festividad es totalmente contraria al espíritu navideño. Sus planes incluyen el secuestro de Santa Claus y la introducción de cambios bastante macabros. Sólo su novia Sally es consciente del error que está cometiendo.",
+   "presupuesto": 18000000,
+   "taquilla": 75634409,
+   "direccion": [
+    "Pete Kozachik",
+    "Henry Selick"
+   ],
+   "reparto": [
+    "Danny Elfman",
+    "Chris Sarandon",
+    "Catherine O'Hara",
+    "William Hickey",
+    "Glenn Shadix",
+    "Paul Reubens",
+    "Ken Page",
+    "Edward Ivory"
+   ],
+   "fondos": [
+    [
+     "/xWT5F1DNxciNLEMXRl49iq8zvN7.jpg",
+     1920,
+     13
+    ],
+    [
+     "/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+     3840,
+     6
+    ],
+    [
+     "/16lk65YfrDFIr6evkWRjSeOOSws.jpg",
+     1920,
+     6
+    ],
+    [
+     "/fhsuN8x2EQpF2wygTKhcaxuayr7.jpg",
+     3840,
+     5
+    ],
+    [
+     "/nJT0QZIB7e9af31JM6sOzMeTOgD.jpg",
+     1920,
+     5
+    ],
+    [
+     "/va8pptilM7jU4E4Qr1XFfLFvnra.jpg",
+     1920,
+     5
+    ],
+    [
+     "/8cCCjUP10TiGmPsrWl7wkbDHj5D.jpg",
+     1920,
+     4
+    ],
+    [
+     "/b1Rfr2zHXoHlFlDrGUNfkmKwSsb.jpg",
+     3840,
+     4
+    ],
+    [
+     "/nVyYGxlL1UUXTDFtmtJ3fsVHaXU.jpg",
+     3840,
+     4
+    ],
+    [
+     "/9A6gzq94W5ojnSihahA5cSvFmYH.jpg",
+     3840,
+     4
+    ],
+    [
+     "/5k05ePiqmmhQrLJxBFhmfSbWoG8.jpg",
+     3840,
+     4
+    ],
+    [
+     "/fcYu52ESKpvszWTCPuIJzPnmGL1.jpg",
+     1920,
+     4
+    ],
+    [
+     "/6KpVGfJW1fdGaYAnY8gtvkj4uIQ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/yjJlS0gxWJ7gDe9lX8iL3tMhXN8.jpg",
+     1920,
+     3
+    ],
+    [
+     "/kWIII7hRxKEms2MZuqLMe3DnTAW.jpg",
+     3840,
+     3
+    ],
+    [
+     "/ts7bGreoFKxbYpXv2LCygTdXI5H.jpg",
+     1920,
+     3
+    ],
+    [
+     "/hPk2lTjnfNeCcRkowFa0TzGtyNs.jpg",
+     3840,
+     3
+    ],
+    [
+     "/3BOyU7H74AmoeGbsPhdZdrwW7By.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2zrfvXB2VLnruMeaJv4ARP4HPp0.jpg",
+     1920,
+     3
+    ],
+    [
+     "/3ppew0HxarZ5DQpG7wP5EkMT3zE.jpg",
+     3840,
+     2
+    ],
+    [
+     "/wbYQ3sa5Hv1SbM3JvrtE0tGIfvu.jpg",
+     3600,
+     2
+    ],
+    [
+     "/fScULHMPnZDAzC03JKKhonaM9GU.jpg",
+     3235,
+     2
+    ],
+    [
+     "/hHdyCGU5wfaWq8rb3ZBBzz3f6tS.jpg",
+     3840,
+     2
+    ],
+    [
+     "/xih7JC2XOfU7jdfBpm12czmuH1O.jpg",
+     2250,
+     2
+    ],
+    [
+     "/b3Keje6jeNqFoMiEloM4Lws7q9Z.jpg",
+     1920,
+     2
+    ],
+    [
+     "/nYeEUtNAuhod8WDV0Lg32qrVekk.jpg",
+     1792,
+     1
+    ],
+    [
+     "/4fkuZ1MS2E6tM4vq73cFdp4QBmA.jpg",
+     1800,
+     1
+    ],
+    [
+     "/yilxuNhxnxnxLvbVyJYzGT8ySso.jpg",
+     1800,
+     1
+    ],
+    [
+     "/pVkMZ6sbznu5il69u0WVFpYzunH.jpg",
+     1800,
+     1
+    ],
+    [
+     "/eGGOMUfSB9wORBImZ7lk27JQROe.jpg",
+     1800,
+     1
+    ],
+    [
+     "/rHlD2qjczhTEo38ldJAnD4RC1xy.jpg",
+     1800,
+     1
+    ],
+    [
+     "/z6oGSWAY7mm0Y0csuvv0oBZGGnH.jpg",
+     1800,
+     1
+    ],
+    [
+     "/4nwqYXC914PBibZaINJdso9GC2K.jpg",
+     1800,
+     1
+    ],
+    [
+     "/xHCJ11YgFgqy3NEogOpjqhrbIGf.jpg",
+     1800,
+     1
+    ],
+    [
+     "/eRaaiX157RScK9ue8qpe2KaCmhw.jpg",
+     3600,
+     1
+    ],
+    [
+     "/g5UhhPFcY9GE6vEVylDqhP72Gdw.jpg",
+     3600,
+     1
+    ]
+   ]
+  },
+  "loveactually": {
+   "tmdb": 508,
+   "titulo": "Love Actually",
+   "original": "Love Actually",
+   "fecha": "2003-09-07",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2003-11-19T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 135,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Romance",
+    "Drama"
+   ],
+   "sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+   "presupuesto": 40000000,
+   "taquilla": 252591708,
+   "direccion": [
+    "Michael Coulter",
+    "Richard Curtis"
+   ],
+   "reparto": [
+    "Hugh Grant",
+    "Alan Rickman",
+    "Emma Thompson",
+    "Liam Neeson",
+    "Martine McCutcheon",
+    "Colin Firth",
+    "Bill Nighy",
+    "Laura Linney"
+   ],
+   "fondos": [
+    [
+     "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+     1920,
+     11
+    ],
+    [
+     "/uMZNQNKDVfvzw77TGc9brbZ8LiS.jpg",
+     1920,
+     6
+    ],
+    [
+     "/m6vwJF7rAhSgdvsPH5vGjrkxuHE.jpg",
+     1920,
+     5
+    ],
+    [
+     "/erq91NG71GT1SWG2uzuxrEBgP5K.jpg",
+     1920,
+     4
+    ],
+    [
+     "/H3Wlzpv26KtEfpi0yVfaVm5jMZ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/dgUJHy2EUBGjWAH6XSl5QHqLXT0.jpg",
+     1280,
+     3
+    ],
+    [
+     "/4Sn0M0Dv0iL5Tkl2dWko9oilcFL.jpg",
+     3840,
+     2
+    ],
+    [
+     "/tDyhkdZPDp2LnEK0BA0eZD7uiaE.jpg",
+     1920,
+     2
+    ],
+    [
+     "/wM8RxOB07nxtUe9wNjizKQtOLEp.jpg",
+     1920,
+     2
+    ],
+    [
+     "/c2OxsWSc9aUOLYJjzSj49aChxQh.jpg",
+     2560,
+     2
+    ],
+    [
+     "/3s9x7V8SrUiKe8g35DXUgUsWpqa.jpg",
+     3840,
+     1
+    ],
+    [
+     "/e3SvwuaXg9ZJi4HX5p9kFDBCrs7.jpg",
+     1440,
+     1
+    ],
+    [
+     "/7N4YGW93gpkgt1o5xrhdaCOfouA.jpg",
+     1440,
+     1
+    ],
+    [
+     "/4rols69taYhDeRaWF2ly9JHcSqv.jpg",
+     1440,
+     1
+    ],
+    [
+     "/eStWXMp1eWD2Oj2MjPQ5EDoT4Zp.jpg",
+     1280,
+     1
+    ],
+    [
+     "/m6nu8zSTAXm0iVbbgSx4rCpGf4s.jpg",
+     1280,
+     0
+    ],
+    [
+     "/c9HtnVGff61gsGdSnHBqJxQrW2g.jpg",
+     3840,
+     0
+    ],
+    [
+     "/eRAn2fv2342PzqdzsrGxJKXXnEN.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mqF0tTMBERNEcMdnFxs05r5kJh.jpg",
+     1280,
+     0
+    ],
+    [
+     "/qTkSaHROLIviH4H6BsfCKqHo4PW.jpg",
+     1280,
+     0
+    ],
+    [
+     "/oNA9i05uBb97TrajsBNTBtq7Fan.jpg",
+     1280,
+     0
+    ],
+    [
+     "/7XXz87VbD5Dk7BdZgD4uyJ8lBkI.jpg",
+     1991,
+     0
+    ],
+    [
+     "/y3ae3UjPtzFoOLVunVIyuvF4HLC.jpg",
+     1451,
+     0
+    ],
+    [
+     "/kcUkG1q2DKPiPIJ299Iz1oiTSq8.jpg",
+     1280,
+     0
+    ],
+    [
+     "/rROTh6bIsLFbL0Fu1gMQVisKRmT.jpg",
+     2048,
+     0
+    ],
+    [
+     "/A3CfQR2CcoAoP4PHpRIgbXwASba.jpg",
+     3840,
+     0
+    ],
+    [
+     "/3FRu3OvGHl8wR6gfMPiXK5NzBqn.jpg",
+     3840,
+     0
+    ],
+    [
+     "/p8rYRFzohcjp5V0hSz52RrSe6XP.jpg",
+     3840,
+     0
+    ],
+    [
+     "/b4zKXTmHxRnr7ahlf77OgfJF2k2.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "holiday": {
+   "tmdb": 1581,
+   "titulo": "The Holiday (Vacaciones)",
+   "original": "The Holiday",
+   "fecha": "2006-12-05",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2006-12-05T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 135,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Romance"
+   ],
+   "sinopsis": "Amanda Woods, una chica americana que posee una próspera agencia de publicidad especializada en trailers de películas, vive en el sur de California y acaba de romper con su novio. Por su parte, Iris Simpkins, redactora de la popular columna de bodas para el London Daily Telegraph, vive en una encantadora casa de campo en Inglaterra y sus relaciones con los hombres tampoco son fáciles. A través de internet llegan a un acuerdo para intercambiarse sus respectivas viviendas durante las Navidades.",
+   "presupuesto": 85000000,
+   "taquilla": 206322240,
+   "direccion": [
+    "Nancy Meyers",
+    "Dean Cundey"
+   ],
+   "reparto": [
+    "Cameron Diaz",
+    "Kate Winslet",
+    "Jude Law",
+    "Jack Black",
+    "Eli Wallach",
+    "Edward Burns",
+    "Rufus Sewell",
+    "Miffy Englefield"
+   ],
+   "fondos": [
+    [
+     "/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+     1920,
+     13
+    ],
+    [
+     "/eEJmoNST0d9Htn7D2eku2DZazzL.jpg",
+     3840,
+     7
+    ],
+    [
+     "/9TP7FGdo9ppnuXX3DbB9RtzYKkh.jpg",
+     1920,
+     6
+    ],
+    [
+     "/pvVpR8lPRAPbeVU6hqJwD4r9roo.jpg",
+     3840,
+     5
+    ],
+    [
+     "/nhiuJ3jalLJ2n4rEKpGCXLrXCx1.jpg",
+     3072,
+     5
+    ],
+    [
+     "/x1bxL87uvmdcZxGkKPjn0c7wjWM.jpg",
+     1280,
+     4
+    ],
+    [
+     "/pHlVQuHWZ8LzNe4fH6TyTob2HCi.jpg",
+     1778,
+     4
+    ],
+    [
+     "/5LMUfOxQJCY1i0wGX8fsfe1kXqu.jpg",
+     1920,
+     4
+    ],
+    [
+     "/3DW0vLXq0qtKKS7FrKaEOLWYMrB.jpg",
+     1280,
+     3
+    ],
+    [
+     "/6FQJ0SQEAri7R7ag6sGVFiTC2YA.jpg",
+     3840,
+     3
+    ],
+    [
+     "/inqkIcPv7ktVpI8DTLl9PClIsa0.jpg",
+     3840,
+     2
+    ],
+    [
+     "/rMFr6zj6Whgfk5sUv3z99JN79bL.jpg",
+     3840,
+     2
+    ],
+    [
+     "/j7iQDEYXbT0l8hu5cIk2WwQyNq7.jpg",
+     2400,
+     2
+    ],
+    [
+     "/7dQWLrhsAfmqedt6smA9hlKTYUo.jpg",
+     1920,
+     2
+    ],
+    [
+     "/xYXvxqIz7I805PahIZTEzZVxsoo.jpg",
+     1280,
+     2
+    ],
+    [
+     "/lgvaHLxoH3misd4u35VgKMJ2tmW.jpg",
+     3072,
+     2
+    ],
+    [
+     "/bQhprwCpp9NcmFORLVFP0dOSuHe.jpg",
+     3072,
+     2
+    ],
+    [
+     "/qJE03JNImfS0jsx1WYUlFj5ZhCF.jpg",
+     3072,
+     2
+    ],
+    [
+     "/iPIpI9pK3qhkQb1ysGqbX1nSaCp.jpg",
+     3072,
+     2
+    ],
+    [
+     "/21XirPDxumRORqlCFmamwUNrPLV.jpg",
+     3648,
+     1
+    ],
+    [
+     "/2fGBiVAkqMGWOrrWpkinBANeqyC.jpg",
+     2142,
+     1
+    ],
+    [
+     "/6JsSj8Km9Nj9m20YiAT8QqXK6cH.jpg",
+     3840,
+     1
+    ],
+    [
+     "/nC9TOfu1huHSexh2Xxz2nGnjngp.jpg",
+     1920,
+     1
+    ],
+    [
+     "/upJTbEIR0kkiXcysWMOPbfLoI8H.jpg",
+     2500,
+     1
+    ],
+    [
+     "/eFxs0R0DDm7IhSS5dKfhRj1gmXm.jpg",
+     1920,
+     1
+    ],
+    [
+     "/hiDTRqI6V8GhY992dtVXEmazJm2.jpg",
+     3840,
+     1
+    ],
+    [
+     "/qLE2R7XklCnKQeiSEJq9j65RHSR.jpg",
+     3072,
+     1
+    ],
+    [
+     "/5EZbfYrukxqDMQjOe50Jcv3h7Uo.jpg",
+     3840,
+     1
+    ],
+    [
+     "/vfYuIO2xlfK1lqj5gVLZhDRKnjp.jpg",
+     1920,
+     0
+    ],
+    [
+     "/4dmzVCm05gIroSZIgU85BAKp5kC.jpg",
+     1280,
+     0
+    ],
+    [
+     "/zzpr02CZzzX9Jz1vnTF9g7Noooa.jpg",
+     2048,
+     0
+    ],
+    [
+     "/nGBji323SJYL4hg77UVI3Ez7Rav.jpg",
+     2048,
+     0
+    ],
+    [
+     "/9ERVPVgE7xnPgqx0fyd6LD7Z3ni.jpg",
+     1920,
+     0
+    ],
+    [
+     "/eyPJPzoX4DBVoLv20aEItfajJ4.jpg",
+     1600,
+     0
+    ],
+    [
+     "/5wHWT9AC8GsQE2WMwzydo5L8zWK.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7zpkdY5sRo9ISb0yuDUBIvBxjW5.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "moodlove": {
+   "tmdb": 843,
+   "titulo": "Deseando amar",
+   "original": "花樣年華",
+   "fecha": "2000-09-29",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián Film Festival",
+       "release_date": "2000-09-26T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "ICAA: 124000",
+       "release_date": "2001-02-16T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 95,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "Hong Kong, 1962. Chow, redactor jefe de un diario local, se muda con su mujer a un edificio habitado principalmente por gentes de Shanghai. Allí conoce a Li-zhen, una joven que acaba de instalarse en el mismo edificio con su esposo. Ella es secretaria de una empresa de exportación y su marido está continuamente de viaje de negocios. Como la mujer de Chow también está casi siempre fuera de casa, Li-zhen y Chow pasan cada vez más tiempo juntos y se hacen muy amigos. Un día, ambos descubrirán que sus respectivos cónyuges los están traicionando.",
+   "presupuesto": 3000000,
+   "taquilla": 15867968,
+   "direccion": [
+    "Wong Kar-wai",
+    "Christopher Doyle",
+    "李屏賓"
+   ],
+   "reparto": [
+    "張曼玉",
+    "Tony Leung Chiu-Wai",
+    "萧炳林",
+    "潘迪华",
+    "雷震",
+    "張同祖",
+    "陳萬雷",
+    "顧錦華"
+   ],
+   "fondos": [
+    [
+     "/n4GJFGzsc7NinI1VeGDXIcQjtU2.jpg",
+     1408,
+     20
+    ],
+    [
+     "/2USUGY484L6sUkjeD1Y0rG8uRC9.jpg",
+     1280,
+     19
+    ],
+    [
+     "/4JevqhhdW38aOUjCvSUDx568Ty2.jpg",
+     1920,
+     16
+    ],
+    [
+     "/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+     3840,
+     8
+    ],
+    [
+     "/gx3Iat10dc39XbDwbmdfKPsow3U.jpg",
+     1920,
+     8
+    ],
+    [
+     "/9JZKUOQdQPTJ4OdYKttYOQCREdw.jpg",
+     3840,
+     6
+    ],
+    [
+     "/w66GrSjSuETNqEikgWxkj7hB65t.jpg",
+     1280,
+     6
+    ],
+    [
+     "/xmyEE9X057s4eNYktFjaEFNaILM.jpg",
+     3840,
+     6
+    ],
+    [
+     "/dDF17wqzT1mwyWVsYeIZIUygExP.jpg",
+     1920,
+     5
+    ],
+    [
+     "/ukfVkWkV9mSM15ZTZ3ysT7aZZlO.jpg",
+     1920,
+     5
+    ],
+    [
+     "/ek3uOFtrCYry0UzFaCTc9TB6QpG.jpg",
+     3840,
+     4
+    ],
+    [
+     "/jjgwML07WRtKYI6430W9B10JGPX.jpg",
+     1920,
+     3
+    ],
+    [
+     "/i47cBY5dHLhyGxh9TzFLL6unxw5.jpg",
+     1920,
+     3
+    ],
+    [
+     "/i2HBwiXZA4XX7PhIn2jmCy4fsZI.jpg",
+     1920,
+     3
+    ],
+    [
+     "/wx7faoF7wE38db8zC8NLhRz164A.jpg",
+     1920,
+     3
+    ],
+    [
+     "/xA3xf35w1uglXEfzU12bHal8Jfl.jpg",
+     3584,
+     3
+    ],
+    [
+     "/xmNC34xoTNckaOOyWH9NNriLKSV.jpg",
+     3584,
+     3
+    ],
+    [
+     "/ukyQKjEPeF87lWwxehiaPC8ESH9.jpg",
+     3584,
+     3
+    ],
+    [
+     "/oVkkwAGg2N9ucZL8KPC7kfikWaF.jpg",
+     1920,
+     2
+    ],
+    [
+     "/5NhOWf1IipYbvoRplD1mRzi6swG.jpg",
+     3840,
+     2
+    ],
+    [
+     "/dgn9HsOu1s0Z6YinKiaTSNkBegD.jpg",
+     1995,
+     2
+    ],
+    [
+     "/kSDCXiUnnbBMNl4UksHHgGYei7s.jpg",
+     3840,
+     2
+    ],
+    [
+     "/v8H2nAJnqUnmPJRrQInNYpXMzOL.jpg",
+     3552,
+     2
+    ],
+    [
+     "/u1NWh5e8LFnNbLIB0Ce8sLyTiGH.jpg",
+     3840,
+     2
+    ],
+    [
+     "/yFpUMKMac9bpJzkcVYObXDijXas.jpg",
+     3584,
+     2
+    ],
+    [
+     "/vVNnRUHCE6wWr8AUcp0O8LN3awP.jpg",
+     3584,
+     2
+    ],
+    [
+     "/zdlNofQ8SIc5rhX3RfuxDPYhT0m.jpg",
+     3584,
+     2
+    ],
+    [
+     "/yvJnmMHYqOoLflX5ZyNgMzKLlaF.jpg",
+     3584,
+     2
+    ],
+    [
+     "/1nGJ6KCDqpG41uu8pb2btuzNffQ.jpg",
+     3584,
+     2
+    ],
+    [
+     "/2fkdxTMw60GpZbJYGaHWbtgulXg.jpg",
+     3584,
+     2
+    ],
+    [
+     "/tFpFenGNWYC2qoUVUo1WzE8FBwx.jpg",
+     3584,
+     2
+    ],
+    [
+     "/dw9sQtnwXeGQFoyMTKx3vKmkyRw.jpg",
+     1984,
+     2
+    ],
+    [
+     "/qPX1KSa11UuAk0qrJAQ3yUZvjOs.jpg",
+     1280,
+     1
+    ],
+    [
+     "/7nNaxLx9C9BP2L1JV0BaqhE7NdE.jpg",
+     1800,
+     1
+    ],
+    [
+     "/oj03XQoSaik2Bj7wR4m5PsNN3Yr.jpg",
+     1788,
+     1
+    ],
+    [
+     "/5wqygZCOL8b4RYACeOOSrthB5Hz.jpg",
+     2048,
+     1
+    ]
+   ]
+  },
+  "chungking": {
+   "tmdb": 11104,
+   "titulo": "Chungking Express",
+   "original": "重慶森林",
+   "fecha": "1994-07-14",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1996-07-01T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 98,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Comedia",
+    "Romance"
+   ],
+   "sinopsis": "Dos historias de amor independientes que se desarrollan en el popular barrio turístico de Tsimhatsui, en Hong Kong. La primera describe el fugaz encuentro entre un joven policía en plena crisis amorosa y una misteriosa mujer fatal traficante de drogas. La segunda se centra en el singular romance entre un solitario y sencillo agente de policia y la joven camarera del pobre bar donde aquél suele comer.",
+   "presupuesto": 160000,
+   "taquilla": 1000000,
+   "direccion": [
+    "Wong Kar-wai",
+    "Christopher Doyle",
+    "劉偉強"
+   ],
+   "reparto": [
+    "林青霞",
+    "金城武",
+    "Tony Leung Chiu-Wai",
+    "Faye Wong",
+    "周嘉玲",
+    "陳錦泉",
+    "Kwan Lee-na",
+    "Leung San"
+   ],
+   "fondos": [
+    [
+     "/hqyA3dCWdc0cCH2Ba8ZhZTjDA8y.jpg",
+     3840,
+     11
+    ],
+    [
+     "/u76U7t1v5pulSr8XOEZ4W41xN1x.jpg",
+     1797,
+     11
+    ],
+    [
+     "/i4m14DMv0JG4AOH6sP7Pes87A9x.jpg",
+     1920,
+     10
+    ],
+    [
+     "/vuglA60RqvpHK9rIcG8sXaiWw1L.jpg",
+     2560,
+     9
+    ],
+    [
+     "/8e6avmXiqurj5LHkmdHBq6rc5jm.jpg",
+     2560,
+     5
+    ],
+    [
+     "/iRLk2OgQdKY2u8rjgZ96wI9imLT.jpg",
+     3840,
+     5
+    ],
+    [
+     "/7K0ZGkQjb7OTKHjcODgKGTGR4OX.jpg",
+     2828,
+     4
+    ],
+    [
+     "/ySzCY24n0wgyd8EzQu07YTHaBhx.jpg",
+     1800,
+     3
+    ],
+    [
+     "/b6crKTJoVF2F9Mhkx31tT6LgqCN.jpg",
+     2400,
+     2
+    ],
+    [
+     "/vdFdiPD9sWJwbEt6UaRtRlheiyP.jpg",
+     3840,
+     2
+    ],
+    [
+     "/ipHyMOPzd3dznC6iyhHB8qlm3LS.jpg",
+     3840,
+     2
+    ],
+    [
+     "/bXqUBMIjzFlTkSC5CjL4po8xMcH.jpg",
+     2828,
+     2
+    ],
+    [
+     "/haWEsYJDbCY21By90JCZ2HnHcqo.jpg",
+     1796,
+     2
+    ],
+    [
+     "/ceVuKWdM6h7icxaQ8A1sgPMc7qC.jpg",
+     2560,
+     2
+    ],
+    [
+     "/y4qIAnLmFmyE9qjhPSbc9o1UaMD.jpg",
+     2828,
+     2
+    ],
+    [
+     "/lUE8crxXJliBQFT7ZsvQtAMkum.jpg",
+     3840,
+     2
+    ],
+    [
+     "/6maYdQxUcW4DqvSzJIjz66O50ft.jpg",
+     1920,
+     2
+    ],
+    [
+     "/4w42ojj37gZKZlaUBhzZ2xAf5r2.jpg",
+     1920,
+     2
+    ],
+    [
+     "/o45YcrzLOuPmKS0hA3BuECFeATz.jpg",
+     1920,
+     1
+    ],
+    [
+     "/zToFuGe2hV3XuTDQLCAsQqmWoWk.jpg",
+     3840,
+     1
+    ],
+    [
+     "/nQmoG46u65MeJtbAZU3yvFVdo3x.jpg",
+     3840,
+     1
+    ],
+    [
+     "/iFhbIDcYY3E8Do3PI84keH77Svk.jpg",
+     3840,
+     1
+    ],
+    [
+     "/vxZWhlK48brPCo0jKlyAn0Ww5Fp.jpg",
+     2790,
+     1
+    ],
+    [
+     "/eWGXXD9JeC7rf9EY9XO2wYymo5P.jpg",
+     3620,
+     1
+    ],
+    [
+     "/qC7ce5pJp3GNYf2R3vBzJ76T4dy.jpg",
+     1280,
+     1
+    ],
+    [
+     "/fgJhOyq8BqR9ocQh7joIa2EYs3g.jpg",
+     3800,
+     1
+    ],
+    [
+     "/5DYL0WJd6G990JS7Uw4GyjkmEX9.jpg",
+     1796,
+     1
+    ],
+    [
+     "/1LWFCBtyQFGu7jE5zFtXmhM96Ih.jpg",
+     2048,
+     1
+    ],
+    [
+     "/1JHaw9f3c5NEIq33N3M6Zs20VZD.jpg",
+     2820,
+     1
+    ],
+    [
+     "/3G5cNeS6coDxontgM15TDjmFB0C.jpg",
+     2000,
+     1
+    ],
+    [
+     "/2RvRErdoYG7MYRdt3NB2ODC0KYz.jpg",
+     3840,
+     1
+    ],
+    [
+     "/3pK2hHpqY6WFoNhLccZNMKDejv7.jpg",
+     3840,
+     1
+    ],
+    [
+     "/fD7Fbo173zrKLMNowAVJ6ukwg8V.jpg",
+     3840,
+     1
+    ],
+    [
+     "/5gHFHYeRIAfCoJpzoim4ljozNGz.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jBkuPM0zaTARkQdQBQ4hrpH5hNj.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mVK26zsLCDSGDk1V4WCcu5EPxS.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "happytogether": {
+   "tmdb": 18329,
+   "titulo": "Happy Together",
+   "original": "春光乍洩",
+   "fecha": "1997-05-30",
+   "es": [],
+   "min": 96,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "Lai Yiu-Kai y Ho Po-Wing viven una apasionada relación. Viajan desde Hong Kong a Argentina, pero la llegada al nuevo país parece transformar las cosas y Ho, de repente, abandona a Lai. Éste comienza a trabajar como portero de un bar, con el único afán de reunir el dinero suficiente para volver a su país. Un día Ho reaparece, pero las cosas ya no son iguales...",
+   "presupuesto": 125000,
+   "taquilla": 5000000,
+   "direccion": [
+    "Christopher Doyle",
+    "Wong Kar-wai"
+   ],
+   "reparto": [
+    "張國榮",
+    "Tony Leung Chiu-Wai",
+    "張震",
+    "Gregory Dayton"
+   ],
+   "fondos": [
+    [
+     "/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
+     3840,
+     9
+    ],
+    [
+     "/oIj0OoGhJEDPwQm5GmZkmvMRyHc.jpg",
+     3840,
+     5
+    ],
+    [
+     "/7DlBcw1zBhr1cHGJzB9i0n1V3i6.jpg",
+     1920,
+     4
+    ],
+    [
+     "/rzrF5AloLY1ccet2KwwvS6pLIbt.jpg",
+     2400,
+     3
+    ],
+    [
+     "/41OfdMPk7u5m5DHPD10BZI74bo5.jpg",
+     3840,
+     3
+    ],
+    [
+     "/uRjXeBb862YCI51GyZfbvWTv46r.jpg",
+     2736,
+     3
+    ],
+    [
+     "/lInq0GSBdXNE9FSdapLKGvH9Uzt.jpg",
+     1280,
+     2
+    ],
+    [
+     "/vQWgzoRnI6hiitvxCdxcVp9jVUY.jpg",
+     1280,
+     2
+    ],
+    [
+     "/gc9OPiFg8UIBAgWMiSJou5avJHi.jpg",
+     3840,
+     2
+    ],
+    [
+     "/fTeaaAXt4hzmud7CLYPTwqWvqsb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/8wdCkGKLxIulbnBuE9cCLZ70DMA.jpg",
+     3840,
+     1
+    ],
+    [
+     "/eksdcZ9tqjspmr6HGGzExVmCHwD.jpg",
+     1600,
+     1
+    ],
+    [
+     "/h6mZvpTmnp4hm3GuQJDJ7SVMLHp.jpg",
+     3840,
+     1
+    ],
+    [
+     "/xpSPuNMitProzZg2eSCLI1KmDTc.jpg",
+     3840,
+     1
+    ],
+    [
+     "/tmO7OQK8lbm1bdh1upM7bCHDBId.jpg",
+     2048,
+     0
+    ],
+    [
+     "/xYZ8DYCxKYfh4FygBt8HP88VL5j.jpg",
+     1920,
+     0
+    ],
+    [
+     "/f46z4BcWZZVj5uuuunfuD3Du1ax.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mGJghpwjEOBsnzVRGhHnCQsvNqC.jpg",
+     3840,
+     0
+    ],
+    [
+     "/aJpD3MLOpMHeetu0cSUFhOFrJs2.jpg",
+     3840,
+     0
+    ],
+    [
+     "/emEeJr563NRDT2WhuMt6gg6cuZd.jpg",
+     3840,
+     0
+    ],
+    [
+     "/qoogbEVONnyEL75eI7cH7D7fhGm.jpg",
+     1920,
+     0
+    ],
+    [
+     "/c8tuwzhMXtIrl25r0ps0G3Je17X.jpg",
+     1280,
+     0
+    ],
+    [
+     "/nLAKi2yz2iPSdBhvkJqJTVRzdhy.jpg",
+     3840,
+     0
+    ],
+    [
+     "/Aam0nYjlMwztoRaKkGoaOfFaR0F.jpg",
+     1280,
+     0
+    ],
+    [
+     "/s4KYtnouAtt3IULn5didaQGZ2wS.jpg",
+     1280,
+     0
+    ],
+    [
+     "/6infj2jXeemXu4VlQtVwVsfyg7H.jpg",
+     1280,
+     0
+    ],
+    [
+     "/ouZcvdikelvYiDtiEygJgzOaNTb.jpg",
+     1280,
+     0
+    ],
+    [
+     "/ar23gxUfLtLfnmccQC8ScNLP5OG.jpg",
+     1280,
+     0
+    ],
+    [
+     "/86VMGvqlR0F2DIJ3cbhP2nzEQi6.jpg",
+     1280,
+     0
+    ],
+    [
+     "/iKGi6TisiQWTonf1SCsEAWyWnTS.jpg",
+     1849,
+     0
+    ],
+    [
+     "/hUYfPyxpChITNkXc4cV2IgX5S8A.jpg",
+     1280,
+     0
+    ],
+    [
+     "/c4N94eURjjNrfJV9W1EXwbVvAZX.jpg",
+     1280,
+     0
+    ],
+    [
+     "/f9HIQ5jH7HtjcqJfdHTzbwBJCIi.jpg",
+     1280,
+     0
+    ],
+    [
+     "/rGiFbL60tjaL1fqBRoSHhCYL6XZ.jpg",
+     1280,
+     0
+    ],
+    [
+     "/cuqmIfMn024hxOY0J2vk5fw957R.jpg",
+     1842,
+     0
+    ],
+    [
+     "/ijV1pm7iAIXfFfqG2fW2XEsI0C8.jpg",
+     1838,
+     0
+    ]
+   ]
+  },
+  "wkw2046": {
+   "tmdb": 844,
+   "titulo": "2046",
+   "original": "2046",
+   "fecha": "2004-09-29",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2004-11-26T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 120,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Ciencia ficción",
+    "Romance"
+   ],
+   "sinopsis": "Él era escritor. Creía escribir sobre el futuro, pero en realidad era el pasado. En su novela, un misterioso tren salía de cuando en cuando con dirección al año 2046. Todos los que subían a él lo hacían con el mismo propósito: recobrar los recuerdos perdidos. Se decía que en 2046 nada cambiaba. Nadie sabía a ciencia cierta si eso era verdad, porque ninguno de los que viajaron regresó jamás. Con una excepción. Él estuvo allí. Se marchó voluntariamente.",
+   "presupuesto": 12000000,
+   "taquilla": 20205757,
+   "direccion": [
+    "Christopher Doyle",
+    "Kwan Pung-Leung",
+    "Wong Kar-wai"
+   ],
+   "reparto": [
+    "Tony Leung Chiu-Wai",
+    "巩俐",
+    "Faye Wong",
+    "木村拓哉",
+    "Zhang Ziyi",
+    "董潔",
+    "劉嘉玲",
+    "張震"
+   ],
+   "fondos": [
+    [
+     "/tvvPg5H5AtWJ6FYcsA4qYnO3R9N.jpg",
+     1600,
+     9
+    ],
+    [
+     "/h3JAMIeywbzobkhu2rt3mQAwRR1.jpg",
+     3840,
+     6
+    ],
+    [
+     "/5TekXYqvqQOxt9y3RvAykddDo8i.jpg",
+     1920,
+     6
+    ],
+    [
+     "/uUsatXPThHrUSvdB6fg4782p0Cd.jpg",
+     1600,
+     5
+    ],
+    [
+     "/8ASGDbVRdK0UX71fV7oknkquS7k.jpg",
+     3840,
+     4
+    ],
+    [
+     "/bpveJQCyjNJtMFilQAxzTmJfrz6.jpg",
+     3840,
+     3
+    ],
+    [
+     "/yu81JgyhfrilG6Ax0ajnh8utuPc.jpg",
+     3840,
+     3
+    ],
+    [
+     "/ml9xX0UydKrRDYnXXIz0qWsDySs.jpg",
+     1920,
+     3
+    ],
+    [
+     "/yiVdaK9792grYsIweC2W4P2zkWS.jpg",
+     1600,
+     3
+    ],
+    [
+     "/2cBMuMbxOdbjAmxJbzj7ySKhDRb.jpg",
+     1280,
+     2
+    ],
+    [
+     "/yPYG4nzW9NvJw59b5CXII5El61W.jpg",
+     1500,
+     2
+    ],
+    [
+     "/aKmhDEGFBd1H93pTpvDkLHTOXA7.jpg",
+     1500,
+     2
+    ],
+    [
+     "/6nEZaVQEZnVoYezKpllACADVDai.jpg",
+     1600,
+     2
+    ],
+    [
+     "/hOjcrHlppqPRWCOSINXEQ34QUMn.jpg",
+     1600,
+     2
+    ],
+    [
+     "/lovIDwculA4EKHJu1P28RVqh8xt.jpg",
+     1600,
+     2
+    ],
+    [
+     "/w7aDy1MKuvX4QC7IWwzKEZKiRgo.jpg",
+     3840,
+     2
+    ],
+    [
+     "/zchnKCTDBliKHOr9Lynw2Su6uJp.jpg",
+     1452,
+     2
+    ],
+    [
+     "/wchh0iwwv2u7pukkBxV0BpckAZB.jpg",
+     1451,
+     2
+    ],
+    [
+     "/hzt9inMNyLK4TAKlwRhLGhoPNMg.jpg",
+     1451,
+     2
+    ],
+    [
+     "/6bbtX2PIqjLvwYa9gMZ9E3Wc6IO.jpg",
+     1451,
+     2
+    ],
+    [
+     "/fkoW6nreH3gY89Q2dZpYcfL0qBU.jpg",
+     1451,
+     2
+    ],
+    [
+     "/43u0pXp6n5OciB6UMbyi8acOIxd.jpg",
+     1451,
+     2
+    ],
+    [
+     "/aaNN64HVcKMBUEoCnG2ASCt4fsL.jpg",
+     1451,
+     2
+    ],
+    [
+     "/goLgGdQp99fv4J7sLnfQQpRRSgM.jpg",
+     1451,
+     2
+    ],
+    [
+     "/ksREojdHlC5X3Tqs1jCFWLfv8t5.jpg",
+     1451,
+     2
+    ],
+    [
+     "/4mkefYU0azXpz0nx2gwB8hMiZOV.jpg",
+     1451,
+     2
+    ],
+    [
+     "/oANrS9qDM5OVJpkkc3RMyAKFh0A.jpg",
+     1451,
+     2
+    ],
+    [
+     "/sBdGIZDipGT9lvbshhjVZYzz9Qw.jpg",
+     1451,
+     2
+    ],
+    [
+     "/x4eqrTWjtfK7ASRpy8RrRSd3P6k.jpg",
+     1920,
+     1
+    ],
+    [
+     "/2IWMqY6cRX1eMDBtLBGPSfukA4Q.jpg",
+     1600,
+     0
+    ],
+    [
+     "/kdaqqo906E1p1Ts1GgWl0IcRs6P.jpg",
+     1600,
+     0
+    ],
+    [
+     "/nE4AagFVdrRMzkuxmb01T14BMiK.jpg",
+     1500,
+     0
+    ],
+    [
+     "/uVikfZ7g1u33qBDKodZExBCA54k.jpg",
+     3840,
+     0
+    ],
+    [
+     "/wLDxHkFv6oTEP6bbbcQOAWsXgBj.jpg",
+     1280,
+     0
+    ],
+    [
+     "/12XRbvyRpjGxZYbB5jh6gUuGOWT.jpg",
+     1338,
+     0
+    ],
+    [
+     "/l0C7qsDgDwgPuL1gFYcLCcorS6X.jpg",
+     1389,
+     0
+    ]
+   ]
+  },
+  "fallenangels": {
+   "tmdb": 11220,
+   "titulo": "Fallen angels (Ángeles caídos)",
+   "original": "墮落天使",
+   "fecha": "1995-09-06",
+   "es": [],
+   "min": 99,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Romance",
+    "Crimen"
+   ],
+   "sinopsis": "Leon Lai es un asesino a sueldo cansado de su trabajo que se plantea dejarlo. Michelle Reis es una prostituta que, además de buscarles los encargos, le hace el trabajo sucio a Leon. Pero ella vive apasionadamente enamorado de él, aunque nunca se hayan conocido en persona. Lai conocerá a una mujer, Karen Mok, con la que comenzará una relación. Ésta, con el tiempo, coincidirá con Reis y les preparará una cita en la que Lai le confesará sus deseos de retirarse. Reis, sintiéndose rechazada, le preparará un ultimo trabajo. Intercalándose con esta historia nos encontramos con un joven mudo, Takeshi Kaneshiro, que viviendo con su padre tiene una difícil existencia debida a su deficiencia física. Sus días transcurren entre los dispares trabajos nocturnos y servir de consuelo a una joven engañada por su novio...",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Christopher Doyle",
+    "Wong Kar-wai"
+   ],
+   "reparto": [
+    "黎明",
+    "李嘉欣",
+    "金城武",
+    "楊采妮",
+    "莫文蔚",
+    "陳萬雷",
+    "Toru Saito",
+    "江道海"
+   ],
+   "fondos": [
+    [
+     "/v4FepSc09TsRy2fQtUg6vvzrTq0.jpg",
+     2880,
+     8
+    ],
+    [
+     "/2j9hKUQMEUDrfNUwLrVmy6DKUEd.jpg",
+     1920,
+     5
+    ],
+    [
+     "/9rAcvGdJgDS1MwAvGa4idsV47Lg.jpg",
+     1600,
+     5
+    ],
+    [
+     "/lInQVVbPjKFGX7GDcxNMXALy2Y4.jpg",
+     1920,
+     4
+    ],
+    [
+     "/uPc5yPNmEZmDg21WOWk4deYzK2L.jpg",
+     1451,
+     4
+    ],
+    [
+     "/caTWaNaPdRv18HCfxVBRYR9uyhJ.jpg",
+     3840,
+     4
+    ],
+    [
+     "/vX784AqjFn9fM6MQ8rl8zT6926q.jpg",
+     2880,
+     3
+    ],
+    [
+     "/51sEOWfbywAvRLNh4GFs1HOVMWy.jpg",
+     1451,
+     3
+    ],
+    [
+     "/9pKwSbMk7W8WR5d4oAVog3dWNg0.jpg",
+     1280,
+     3
+    ],
+    [
+     "/eld3iyH3tdC4DkUGlpNXoLU18cK.jpg",
+     3840,
+     3
+    ],
+    [
+     "/aw44D3PqjO6LCWad2bo6WjWRAMK.jpg",
+     1600,
+     2
+    ],
+    [
+     "/tandpO5Z5r0Y1yyp7wuA5EvXKLj.jpg",
+     2880,
+     2
+    ],
+    [
+     "/qwrdfKQKQaxG0AD6LG5SUTJcwGB.jpg",
+     1920,
+     2
+    ],
+    [
+     "/wfIZxcYCgTvdq6sNBdD33Kqnol7.jpg",
+     1451,
+     2
+    ],
+    [
+     "/8robtY0GfVBEmwLl6H1dUFcSSJB.jpg",
+     1451,
+     2
+    ],
+    [
+     "/81sXDhy6ANb2aB0VuV2x6yjJ4AM.jpg",
+     1451,
+     2
+    ],
+    [
+     "/ygE07KmPDI6kuCPvl2bvFVjG045.jpg",
+     2046,
+     2
+    ],
+    [
+     "/7eNEhSRqhHzP6oSNuyhaXjA2f6N.jpg",
+     2176,
+     2
+    ],
+    [
+     "/4y7GRQI2KH9DW42ITyI5XboU0wb.jpg",
+     2048,
+     2
+    ],
+    [
+     "/i4bbJnECdbgb7o12NyHnJa5MUIu.jpg",
+     1920,
+     1
+    ],
+    [
+     "/vzFATY4L8krPZG7zZ97DF8IYZuW.jpg",
+     2880,
+     0
+    ],
+    [
+     "/oJtzMiLEkcPKJl1QJCeRZPZ9tnj.jpg",
+     2880,
+     0
+    ],
+    [
+     "/qRnHgElKPmirvt2UZm5Qxv6cs3U.jpg",
+     2880,
+     0
+    ],
+    [
+     "/zIE59o7U9ExqP3ZZIE8LYuTBbFJ.jpg",
+     2880,
+     0
+    ],
+    [
+     "/m6UYkNKA64eR6sv5JOSfGqxciCY.jpg",
+     1280,
+     0
+    ],
+    [
+     "/itPFKRYrH8hqN99q4v6rrrAqcSl.jpg",
+     3840,
+     0
+    ],
+    [
+     "/nPMCkJvV1FuAkrPSmqCqOZB0PGC.jpg",
+     1280,
+     0
+    ],
+    [
+     "/259jJjtCZVuZaTtdOXioPYWfEaL.jpg",
+     1920,
+     0
+    ],
+    [
+     "/xq8tpeuqSOV7FRVXDuMZfIvRKao.jpg",
+     1920,
+     0
+    ],
+    [
+     "/k4XvJGvsloWAuM86HXfqO1DeD62.jpg",
+     1920,
+     0
+    ],
+    [
+     "/tq0GyJBa4pQavZxBLrWC9Uwg71d.jpg",
+     1920,
+     0
+    ],
+    [
+     "/rb1gOUwrNbku1HFcJnuY5urMan7.jpg",
+     1920,
+     0
+    ],
+    [
+     "/nHk2bHVDEnUNjsNpfUGZ7XvSxZO.jpg",
+     1920,
+     0
+    ],
+    [
+     "/fCKVP40iNd3mLQH46D0epqtsOTM.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mCphYVXOIqPIeRNqZ2R0Mi3SF2v.jpg",
+     1920,
+     0
+    ],
+    [
+     "/qez2RTWGBb7ilbw5CqnNLKFciHR.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "ashes": {
+   "tmdb": 40751,
+   "titulo": "Cenizas del tiempo",
+   "original": "東邪西毒",
+   "fecha": "1994-09-17",
+   "es": [],
+   "min": 97,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Acción"
+   ],
+   "sinopsis": "En la antigua China, Ouyang Feng es un decaído armador de katanas conducido por la envidia hacia su amigo y adversario. Tiene miedo al amor después de que un equivocado romance le rompiera el corazón. Feng es un solitario a perpetuidad, pero el cazador de recompensas que trabaja para él como “ciego espadachín” y otro de sus mejores guerreros descubren el infatigable secreto de amor verdadero que guarda Feng mientras resguarda su actitud hacia sus guerreros y la valiosa lección que ellos le han enseñado...",
+   "presupuesto": 5096640,
+   "taquilla": 3062239,
+   "direccion": [
+    "Wong Kar-wai",
+    "Christopher Doyle",
+    "Kwan Pung-Leung"
+   ],
+   "reparto": [
+    "張國榮",
+    "林青霞",
+    "梁家輝",
+    "劉嘉玲",
+    "Tony Leung Chiu-Wai",
+    "楊采妮",
+    "張學友",
+    "張曼玉"
+   ],
+   "fondos": [
+    [
+     "/eDaGs1lhUIeo395sd73bDZpu5Ts.jpg",
+     1920,
+     3
+    ],
+    [
+     "/eCVxEk1NM5dCgcgzCXvn3Hv3B6a.jpg",
+     2937,
+     2
+    ],
+    [
+     "/u2ZT6uhwN0qLixZqWssn12O1jFq.jpg",
+     1920,
+     2
+    ],
+    [
+     "/uzecQY63Qkgk5LvMj6e9RVOV3pH.jpg",
+     1920,
+     2
+    ],
+    [
+     "/6U26cT3jYSzvH0wHsVA2VHvfy0u.jpg",
+     1920,
+     2
+    ],
+    [
+     "/zKimBWuDnXHjZug7Y6mbHwxavGh.jpg",
+     1920,
+     2
+    ],
+    [
+     "/smtzZRpE8hQkQNnhQg2TIRfcWcj.jpg",
+     3840,
+     1
+    ],
+    [
+     "/eEaB57TIAsXBj2kWtaJDz7UXBxC.jpg",
+     1920,
+     1
+    ],
+    [
+     "/5FWtDv8YOUMcq4ME4Z7of8NIaaM.jpg",
+     1920,
+     0
+    ],
+    [
+     "/riRGzPHnGR23eJ8Fv3jmAuFVZfZ.jpg",
+     2842,
+     0
+    ],
+    [
+     "/wYLPlHkwNVpfz1005nD6toVFnCQ.jpg",
+     2785,
+     0
+    ],
+    [
+     "/hOM9OfPEo6vKSAFp2koP04gedCy.jpg",
+     1920,
+     0
+    ],
+    [
+     "/kenBrFYq1nvxOhuWykAqITBs5kG.jpg",
+     1280,
+     0
+    ],
+    [
+     "/36LFrNPcRASxD0gjtc8wlpKTpsq.jpg",
+     1280,
+     0
+    ],
+    [
+     "/9Qhvc1V2pVYsQ20rHbDBtQYLyC4.jpg",
+     1280,
+     0
+    ],
+    [
+     "/oVZM6wdEvwiFcADPup9RrbRcEu.jpg",
+     1920,
+     0
+    ],
+    [
+     "/bNiqQqmmeub1MUY16XigivXPU6Q.jpg",
+     1920,
+     0
+    ],
+    [
+     "/knE7GqBVZ7rCVu4CWpDEATElJvP.jpg",
+     1920,
+     0
+    ],
+    [
+     "/4MTNUs5iwuN3BuRF1VwePVfFc8u.jpg",
+     1920,
+     0
+    ],
+    [
+     "/hWjrIQRVbsd7ezvii9QR8OcV6WE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/7WaV1Wys11EL0oVYMV6VGuNwuNo.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zz6hvzkNAa3VxTc0D3ybybjtbCY.jpg",
+     1920,
+     0
+    ],
+    [
+     "/dyycLZ8KuQrx4IWSK8b5jAEQMNh.jpg",
+     1920,
+     0
+    ],
+    [
+     "/5JK6r0zqu36StLZZG6BjDxKRmNu.jpg",
+     3840,
+     0
+    ],
+    [
+     "/qDD6gKzREr2BwUbCETaFe5HF4T2.jpg",
+     2766,
+     0
+    ],
+    [
+     "/5a3IYrpCa9nLkYfRGEUnUDU9U8N.jpg",
+     2774,
+     0
+    ],
+    [
+     "/vRzNTNhvY88eKGUAxXnG0mV9GtV.jpg",
+     2782,
+     0
+    ],
+    [
+     "/ckGXfH7wBb5REFOa8pWpNETZlTC.jpg",
+     2760,
+     0
+    ],
+    [
+     "/wW8uP07kzyGe5KVE85W1GLb2yKl.jpg",
+     2752,
+     0
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "El gato con sombrero",
+    1117898
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "En nombre de otro",
+    1623160
+   ],
+   [
+    "Yo soy Rocky",
+    1286656
+   ],
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Angry Birds 3: La Pelicula",
+    1300926
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "The Chosen - Los tres Reyes",
+    1822888
+   ],
+   [
+    "Paper Tiger. Negocios de familia",
+    1381273
+   ],
+   [
+    "Clayface",
+    1400940
+   ],
+   [
+    "Puedes verlo todo",
+    1765072
+   ],
+   [
+    "Wild Horse Nine",
+    891621
+   ]
+  ],
+  "tv": [
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "Eşref Tek",
+    337372
+   ],
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "Tulsa King",
+    153312
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "Las brujas de Mayfair",
+    207863
+   ],
+   [
+    "La edad dorada",
+    81723
+   ],
+   [
+    "From",
+    124364
+   ],
+   [
+    "El instituto",
+    253372
+   ],
+   [
+    "A paso lento e intenso",
+    256726
+   ],
+   [
+    "Los diarios de la boticaria",
+    220542
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "Los Simpson",
+    456
+   ],
+   [
+    "The Pitt",
+    250307
+   ],
+   [
+    "Sinfonía en azul",
+    209504
+   ],
+   [
+    "Joya sagrada",
+    258862
+   ],
+   [
+    "El cuerpo",
+    291507
+   ],
+   [
+    "ted: the animated series",
+    291074
+   ],
+   [
+    "新聊斋",
+    284200
+   ]
+  ]
+ }
+}
