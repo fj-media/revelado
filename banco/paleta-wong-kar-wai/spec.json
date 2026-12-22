@@ -1,0 +1,58 @@
+{
+ "out": "salida/wong-kar-wai",
+ "ficha": "LA PALETA · WONG KAR-WAI",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/5NhOWf1IipYbvoRplD1mRzi6swG.jpg",
+  "fx": 0.5,
+  "etiqueta": "LA PALETA · WONG KAR-WAI",
+  "titulo": [
+   "El color de",
+   "echar de menos"
+  ],
+  "frase": "Cinco películas de Wong Kar-wai y lo que cuenta cada paleta."
+ },
+ "laminas": [
+  {
+   "tipo": "paleta",
+   "nombre": "Deseando amar",
+   "img": "https://image.tmdb.org/t/p/original/w66GrSjSuETNqEikgWxkj7hB65t.jpg",
+   "fx": 0.5,
+   "texto": "El rojo es todo lo que no se dicen. Maggie Cheung estrena más de veinte vestidos."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Chungking Express",
+   "img": "https://image.tmdb.org/t/p/original/7K0ZGkQjb7OTKHjcODgKGTGR4OX.jpg",
+   "fx": 0.5,
+   "texto": "Amarillo y verde fluorescente. La rodó en un parón del montaje de Cenizas del tiempo."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Ángeles caídos",
+   "img": "https://image.tmdb.org/t/p/original/caTWaNaPdRv18HCfxVBRYR9uyhJ.jpg",
+   "fx": 0.5,
+   "texto": "Verde de túnel a medianoche, con un gran angular que aleja a quien está pegado a la cámara."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Happy Together",
+   "img": "https://image.tmdb.org/t/p/original/vQWgzoRnI6hiitvxCdxcVp9jVUY.jpg",
+   "fx": 0.5,
+   "texto": "De Hong Kong a Buenos Aires: del blanco y negro a amarillos y verdes saturados."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "2046",
+   "img": "https://image.tmdb.org/t/p/original/aKmhDEGFBd1H93pTpvDkLHTOXA7.jpg",
+   "fx": 0.5,
+   "texto": "Rojo de lámpara y naranja de neón. Tardó unos cuatro años en terminarse."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/vdFdiPD9sWJwbEt6UaRtRlheiyP.jpg",
+  "fx": 0.5,
+  "titulo": "Nadie ha filmado la soledad con tanto color.",
+  "pregunta": "¿Con qué paleta te quedas?"
+ }
+}
