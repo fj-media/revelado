@@ -1,0 +1,15 @@
+{"tendencias":true,"titulos":[
+{"id":"sinperdon","buscar":"Unforgiven","anio":1992,"tipo":"movie"},
+{"id":"milliondollar","buscar":"Million Dollar Baby","anio":2004,"tipo":"movie"},
+{"id":"grantorino","buscar":"Gran Torino","anio":2008,"tipo":"movie"},
+{"id":"buenofeo","buscar":"The Good, the Bad and the Ugly","anio":1966,"tipo":"movie"},
+{"id":"origen","buscar":"Inception","anio":2010,"tipo":"movie"},
+{"id":"elf","buscar":"Elf","anio":2003,"tipo":"movie"},
+{"id":"mujercitas","buscar":"Little Women","anio":2019,"tipo":"movie"},
+{"id":"truedetective","buscar":"True Detective","anio":2014,"tipo":"tv"},
+{"id":"thebear","buscar":"The Bear","anio":2022,"tipo":"tv"},
+{"id":"adolescencia","buscar":"Adolescence","anio":2025,"tipo":"tv"},
+{"id":"mrrobot","buscar":"Mr. Robot","anio":2015,"tipo":"tv"},
+{"id":"hillhouse","buscar":"The Haunting of Hill House","anio":2018,"tipo":"tv"},
+{"id":"daredevil","buscar":"Daredevil","anio":2015,"tipo":"tv"}
+]}
