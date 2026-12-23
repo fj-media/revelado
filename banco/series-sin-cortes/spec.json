@@ -1,0 +1,67 @@
+{
+ "out": "salida/sin-cortes",
+ "ficha": "EL PLANO · SERIES",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/ae3EWmfOT1ykM4ZBmK9CWDIjHo7.jpg",
+  "fx": 0.5,
+  "etiqueta": "EL PLANO · SERIES",
+  "titulo": [
+   "Sin cortar"
+  ],
+  "frase": "Cinco series que se atrevieron a rodar sin cortes."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "True Detective",
+   "datos": "T1 · Ep. 4 · 2014",
+   "img": "https://image.tmdb.org/t/p/original/rhU4piSrTbyNCW2VpZyZOQfuukk.jpg",
+   "fx": 0.45,
+   "texto": "Seis minutos de plano secuencia en mitad de un asalto que se descontrola. La cámara sigue a Rust de casa en casa, entre disparos y vallas, sin cortar."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "The Bear",
+   "datos": "T1 · Ep. 7 · 2022",
+   "img": "https://image.tmdb.org/t/p/original/yWoNv7EzrrUSi9cnd9oM2Zo3PEH.jpg",
+   "fx": 0.42,
+   "texto": "Unos 18 minutos en una sola toma, el día en que los pedidos desbordan la cocina. Cuando acaba, entiendes por qué Carmy no duerme."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "La maldición de Hill House",
+   "datos": "Ep. 6 «Dos tormentas» · 2018",
+   "img": "https://image.tmdb.org/t/p/original/dorpQY5WsSvMUa7ebovXtQ78TdI.jpg",
+   "fx": 0.45,
+   "texto": "Cinco tomas largas para casi todo el episodio. La más larga, de 17 minutos, recorre la funeraria con la familia entera discutiendo alrededor de un ataúd."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Mr. Robot",
+   "datos": "T3 · Ep. 5 · 2017",
+   "img": "https://image.tmdb.org/t/p/original/8pnS728pdhmmk4yMShJyTVvYHI2.jpg",
+   "fx": 0.82,
+   "texto": "Un episodio entero pensado para parecer un solo plano. Los cortes están escondidos, y la sensación de no poder respirar mientras el caos toma la oficina es muy real."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Adolescencia",
+   "datos": "Miniserie · 2025 · 4 episodios",
+   "img": "https://image.tmdb.org/t/p/original/eFsS6vnEdR1cIoFFVOfLopqJWrG.jpg",
+   "fx": 0.6,
+   "texto": "Cada uno de sus cuatro episodios es una sola toma real, sin uniones digitales. Ganó el Emmy a la mejor miniserie."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/puKvYsu5YbQwDKnddKB7OSjrrk5.jpg",
+  "fx": 0.5,
+  "titulo": "Cuando la cámara no corta, tú tampoco puedes escapar.",
+  "pregunta": "¿Cuál te dejó sin respirar?"
+ }
+}
