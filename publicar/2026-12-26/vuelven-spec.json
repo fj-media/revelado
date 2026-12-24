@@ -1,0 +1,16 @@
+{
+ "out": "salida/vuelven",
+ "ficha": "VUELVE · SERIES",
+ "portada": {"estilo":"oscura","img":"tmdb:pitt_10.jpg","fx":0.5,"etiqueta":"VUELVE · SERIES","titulo":["Vuelven","en 2027"],"frase":"Cuatro series regresan antes de marzo. Esto es lo que traen."},
+ "laminas": [
+  {"tipo":"numerada","n":1,"nombre":"The Pitt","datos":"HBO MAX · 8 DE ENERO · 15 EPISODIOS","img":"tmdb:pitt_15.jpg","fx":0.119,
+   "texto":"Cada temporada es un solo turno, y esta salta del calor de julio al frío de noviembre. Robby vuelve a urgencias tras un parón que iba a durar tres meses."},
+  {"tipo":"numerada","n":2,"nombre":"El problema de los 3 cuerpos","datos":"NETFLIX · 14 DE ENERO","img":"tmdb:tc_22.jpg","fx":0.665,
+   "texto":"Llega El bosque oscuro, la segunda novela de Liu Cixin. La invasión ya tiene fecha y la humanidad prepara una misión que durará siglos."},
+  {"tipo":"numerada","n":3,"nombre":"Ahsoka","datos":"DISNEY+ · 20 DE ENERO · 8 EPISODIOS","img":"tmdb:ah_11.jpg","fx":0.51,
+   "texto":"Las estatuas gigantes de Peridea no estaban de adorno: son los dioses de Mortis de The Clone Wars. Dave Filoni asegura que pesarán en la historia."},
+  {"tipo":"numerada","n":4,"nombre":"El caballero de los Siete Reinos","datos":"HBO MAX · 22 DE FEBRERO · 6 EPISODIOS","img":"tmdb:sr_7.jpg","fx":0.243,
+   "texto":"Dunk y Egg siguen camino con La espada leal, el segundo relato de George R. R. Martin. Se suman Lucy Boynton y Peter Mullan."}
+ ],
+ "cierre": {"img":"tmdb:sr_23.jpg","fx":0.5,"titulo":"El invierno viene cargado. Apúntalo antes de que te lo cuenten.","pregunta":"¿Cuál esperas más?"}
+}
