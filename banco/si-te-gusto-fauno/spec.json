@@ -1,0 +1,68 @@
+{
+ "out": "salida/sitegusto",
+ "ficha": "SI TE GUSTÓ…",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/hdkNDIcxkedbr0WgZLomwThKNiI.jpg",
+  "fx": 0.409,
+  "etiqueta": "SI TE GUSTÓ…",
+  "titulo": [
+   "El laberinto",
+   "del fauno"
+  ],
+  "frase": "Cinco cuentos oscuros en los que alguien pequeño mira el miedo de frente."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "El espíritu de la colmena",
+   "datos": "1973 · VÍCTOR ERICE",
+   "img": "https://image.tmdb.org/t/p/original/d8hueyDlWjgXVxqHYroI2lK6YSE.jpg",
+   "fx": 0.791,
+   "texto": "Una niña ve Frankenstein en el cine del pueblo y sale a buscar al monstruo. Castilla, 1940: la posguerra contada a la altura de una niña."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "El espinazo del diablo",
+   "datos": "2001 · GUILLERMO DEL TORO",
+   "img": "https://image.tmdb.org/t/p/original/1QS8aPC4xwb0a7tZ0CrfWOOuhlN.jpg",
+   "fx": 0.827,
+   "texto": "La hermana mayor del Laberinto. Un orfanato en plena guerra civil, una bomba sin explotar clavada en el patio y un fantasma al que nadie quiere escuchar."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "El orfanato",
+   "datos": "2007 · J. A. BAYONA",
+   "img": "https://image.tmdb.org/t/p/original/gLFvlEEKuFdJu57VpCvtcP5KkWJ.jpg",
+   "fx": 0.445,
+   "texto": "El primer largo de Bayona, producido por Del Toro. Una mujer vuelve al orfanato donde se crio y el juego de los niños deja de ser un juego. Ganó siete Goya."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "La forma del agua",
+   "datos": "2017 · GUILLERMO DEL TORO",
+   "img": "https://image.tmdb.org/t/p/original/DXaDOm7zhCAjhKBHI0clAdvQ8J.jpg",
+   "fx": 0.5,
+   "texto": "Otra vez el monstruo es lo más humano de la película, ahora en la Guerra Fría. Cuatro Óscar, entre ellos los de mejor película y dirección."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Pinocho de Guillermo del Toro",
+   "datos": "2022 · DEL TORO Y MARK GUSTAFSON",
+   "img": "https://image.tmdb.org/t/p/original/7IutIcpmYfz6jfNC4MNI52Vj44f.jpg",
+   "fx": 0.5,
+   "texto": "Stop-motion en la Italia de Mussolini. Como Ofelia, su Pinocho aprende que desobedecer a veces es lo correcto. Óscar a la mejor película de animación."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/dsRf8y6Qnncpf7zvJibfDMNrw0e.jpg",
+  "fx": 0.245,
+  "titulo": "Aquí los monstruos dan menos miedo que los adultos.",
+  "pregunta": "¿Cuál te falta por ver?"
+ }
+}
