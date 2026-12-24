@@ -1,0 +1,868 @@
+{
+ "titulos": {
+  "espinazo": {
+   "tmdb": 1682479,
+   "titulo": "The Devil's Backbone: Behind the Scenes",
+   "original": "The Devil's Backbone: Behind the Scenes",
+   "fecha": "2001-06-06",
+   "es": [],
+   "min": 19,
+   "temporadas": [],
+   "generos": [
+    "Documental"
+   ],
+   "sinopsis": "",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [],
+   "reparto": [
+    "Guillermo del Toro",
+    "Eduardo Noriega",
+    "Marisa Paredes",
+    "Federico Luppi"
+   ],
+   "fondos": []
+  },
+  "orfanato": {
+   "tmdb": 6537,
+   "titulo": "El orfanato",
+   "original": "El orfanato",
+   "fecha": "2007-10-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2007-10-11T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 102,
+   "temporadas": [],
+   "generos": [
+    "Terror",
+    "Drama",
+    "Suspense"
+   ],
+   "sinopsis": "Laura regresa con su familia al orfanato en el que creció de niña, con la intenció de abrir una residencia para niños discapacitados. El nuevo entorno despierta la imaginació de su hijo, que comienza a dejarse llevar por juegos de fantasía cada vez más intensos. Éstos van inquietando a Laura cada vez más, hasta el punto en el que llega a pensar que hay algo en la casa que está amenazando a su familia. A ella le ocurre algo extraordinario y, a pesar de que es una mujer con unos principios muy claros, su universo se tambalea poniendo en duda todo aquello en lo que creía...",
+   "presupuesto": 3400000,
+   "taquilla": 78638987,
+   "direccion": [
+    "J. A. Bayona",
+    "Óscar Faura"
+   ],
+   "reparto": [
+    "Belén Rueda",
+    "Fernando Cayo",
+    "Roger Príncep",
+    "Mabel Rivera",
+    "Montserrat Carulla",
+    "Andrés Gertrúdix",
+    "Edgar Vivar",
+    "Óscar Casas"
+   ],
+   "fondos": [
+    [
+     "/bEjdGHTjKEHFq3z4g606kldLDk.jpg",
+     2560,
+     3
+    ],
+    [
+     "/g6pNnKmvTkNlEvn0ScwstYvhFE.jpg",
+     3840,
+     2
+    ],
+    [
+     "/2AlVaQDH67RgulE2AqXBSPr2POF.jpg",
+     1920,
+     2
+    ],
+    [
+     "/mNVlXEBp0VS8OSlTgawOWgtcjtC.jpg",
+     1280,
+     0
+    ],
+    [
+     "/xXvCVMKdIYmHgysV8mm9Ini4OWK.jpg",
+     1280,
+     0
+    ],
+    [
+     "/gLFvlEEKuFdJu57VpCvtcP5KkWJ.jpg",
+     1500,
+     0
+    ],
+    [
+     "/587hNfZjXpH14xVVClMXvXXUcnH.jpg",
+     3840,
+     0
+    ],
+    [
+     "/eg0UOUJEheKxqnpzGMzKnk5AGUT.jpg",
+     1280,
+     0
+    ],
+    [
+     "/94bnq8tqQI8O9isFRJlnZXf4Cmh.jpg",
+     1444,
+     0
+    ],
+    [
+     "/3VL3ULQCUgCe76H7AAdTyOyKAS1.jpg",
+     1444,
+     0
+    ],
+    [
+     "/tgR5nMPXM2Bqn9KZx7NmiNh70IM.jpg",
+     1444,
+     0
+    ],
+    [
+     "/kxoRRY3DIGI1ksHka4knsPfi0yW.jpg",
+     1444,
+     0
+    ],
+    [
+     "/zMbhBJEuOpR9UdKzhUmVSWOZu4c.jpg",
+     3200,
+     0
+    ],
+    [
+     "/7BouebMkPF1lKRMl9LplMsiQTRa.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "formaagua": {
+   "tmdb": 399055,
+   "titulo": "La forma del agua",
+   "original": "The Shape of Water",
+   "fecha": "2017-12-01",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2018-02-13T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sitges Film Festival",
+       "release_date": "2017-10-05T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 119,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Fantasía",
+    "Romance"
+   ],
+   "sinopsis": "Elisa es una joven muda que trabaja como conserje en un laboratorio en 1963, en plena Guerra Fría, donde se enamorará de un hombre anfibio que se encuentra ahí recluido.",
+   "presupuesto": 19500000,
+   "taquilla": 195300000,
+   "direccion": [
+    "Guillermo del Toro",
+    "Dan Laustsen"
+   ],
+   "reparto": [
+    "Sally Hawkins",
+    "Michael Shannon",
+    "Richard Jenkins",
+    "Octavia Spencer",
+    "Michael Stuhlbarg",
+    "Doug Jones",
+    "David Hewlett",
+    "Nick Searcy"
+   ],
+   "fondos": [
+    [
+     "/rgyhSn3mINvkuy9iswZK0VLqQO3.jpg",
+     3840,
+     26
+    ],
+    [
+     "/hVYhrKuQNFro6jXHZMn60uYjrIP.jpg",
+     1920,
+     22
+    ],
+    [
+     "/abirSHwWgKajV3hXhaIR5lcCIXe.jpg",
+     3840,
+     20
+    ],
+    [
+     "/bAISaVhsaoyyQMZ55cpTwCdzek4.jpg",
+     1920,
+     11
+    ],
+    [
+     "/DXaDOm7zhCAjhKBHI0clAdvQ8J.jpg",
+     2048,
+     10
+    ],
+    [
+     "/5yGgVqsk3v44jfGVuFWIDxOExIF.jpg",
+     2300,
+     9
+    ],
+    [
+     "/tzUP1wNKYLLyHjUMScFJjrSjGfO.jpg",
+     2048,
+     9
+    ],
+    [
+     "/6rhXCI4I6FRTWMka7hz39dQCiL7.jpg",
+     2044,
+     9
+    ],
+    [
+     "/cos0Xh8dsKp4rjSGhL5gF9TJcFC.jpg",
+     2048,
+     8
+    ],
+    [
+     "/9iwbuxV7S8RFsbhfxZu05RIPKfp.jpg",
+     3840,
+     8
+    ],
+    [
+     "/aPzHNHOqEfW4x44WLdGoW91rfUE.jpg",
+     3840,
+     8
+    ],
+    [
+     "/9fIFL1vI9eljM4ZedB5set0iVvg.jpg",
+     1920,
+     7
+    ],
+    [
+     "/7UaDSzwjhI4Z53mCZFXcosRM3Nj.jpg",
+     1872,
+     7
+    ],
+    [
+     "/82CVGkxgTZGX6WoCsXsAwNE2g6Y.jpg",
+     1920,
+     6
+    ],
+    [
+     "/e0Xh6277vwjrsemJAliEng9yZx7.jpg",
+     1920,
+     6
+    ],
+    [
+     "/l4Y20UxI6OrP8qorkrgWoqN5p9S.jpg",
+     1920,
+     5
+    ],
+    [
+     "/14V52okHeig65E0tg9Z0Itwwtkz.jpg",
+     3840,
+     5
+    ],
+    [
+     "/sYix83ypoIh2lCXgQns2w3WBp5x.jpg",
+     3840,
+     4
+    ],
+    [
+     "/2uNi8709gLNQRlz54zDX3Pk8Jr9.jpg",
+     3840,
+     4
+    ],
+    [
+     "/4JlIIbugWFPFofbqVhqR4QiT8xp.jpg",
+     3840,
+     3
+    ],
+    [
+     "/lsffT1pW244OJ2u8qg8wXi9ruEH.jpg",
+     3840,
+     3
+    ],
+    [
+     "/6LazUKVXYDST7LO0xpDNkj6ORpH.jpg",
+     3840,
+     3
+    ],
+    [
+     "/bdVqfIOknzTAmdAr1dKbwQyJXaW.jpg",
+     1280,
+     3
+    ],
+    [
+     "/A41eJKNFAkNbcBeILHjQxVoEqwU.jpg",
+     3840,
+     2
+    ],
+    [
+     "/rUBWvJVf7sZPdKOh0VlYKYyoaWW.jpg",
+     3840,
+     2
+    ],
+    [
+     "/loJckgzhJDolbYXOpxgCeE9B6we.jpg",
+     3840,
+     2
+    ],
+    [
+     "/zhslctNSE3VVZKGsGYBFXGU5IdT.jpg",
+     3840,
+     2
+    ],
+    [
+     "/fAw6BjKQ74pGW7fORj4hSWZSd9D.jpg",
+     3840,
+     1
+    ],
+    [
+     "/6wpbCmeBl9Z4NppbUYWxRpjZDMw.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rWELQ3wazWAQ1PQ7bqxbBooeiwA.jpg",
+     3689,
+     1
+    ],
+    [
+     "/7qIkKTtFPM4OetC9rPfe1xNTwDR.jpg",
+     3689,
+     1
+    ],
+    [
+     "/a6SQkuCMckAJ71nE1hZyrva72jR.jpg",
+     3434,
+     1
+    ],
+    [
+     "/5NlUC6KjudSne6D8HXgKWSvEymi.jpg",
+     3689,
+     1
+    ],
+    [
+     "/ltSkUb8BI6hIb3vC2w640D6eu5G.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ourfZT666co7a0eRM6oJTcjDMP9.jpg",
+     1920,
+     0
+    ],
+    [
+     "/wsnjmstCGkaggmwz1KpaSGGZZmE.jpg",
+     3243,
+     0
+    ]
+   ]
+  },
+  "pinocho": {
+   "tmdb": 555604,
+   "titulo": "Pinocho de Guillermo del Toro",
+   "original": "Guillermo del Toro's Pinocchio",
+   "fecha": "2022-11-09",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Netflix",
+       "release_date": "2022-12-09T00:00:00.000Z",
+       "type": 4
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2022-11-25T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 117,
+   "temporadas": [],
+   "generos": [
+    "Animación",
+    "Fantasía",
+    "Aventura"
+   ],
+   "sinopsis": "Versión musical en animación stop motion del famoso cuento de 'Pinocho', ambientada en la Italia fascista, durante la década de 1930. Guillermo del Toro y Mark Gustafson dirigen esta película, que en la versión original cuenta con un reparto estelar de voces: Ewan McGregor (Pepito Grillo), David Bradley (Geppetto) y el debutante Gregory Mann (Pinocho). También participan Finn Wolfhard, Cate Blanchett, John Turturro, Ron Perlman, Tim Blake Nelson, Burn Gorman, Christoph Waltz y Tilda Swinton.",
+   "presupuesto": 35000000,
+   "taquilla": 0,
+   "direccion": [
+    "Mark Gustafson",
+    "Guillermo del Toro",
+    "Frank Passingham"
+   ],
+   "reparto": [
+    "Ewan McGregor",
+    "David Bradley",
+    "Gregory Mann",
+    "Burn Gorman",
+    "Ron Perlman",
+    "John Turturro",
+    "Finn Wolfhard",
+    "Cate Blanchett"
+   ],
+   "fondos": [
+    [
+     "/2JeIqOdSM5nC1SQmuhUOfj3iB1U.jpg",
+     3840,
+     12
+    ],
+    [
+     "/e782pDRAlu4BG0ahd777n8zfPzZ.jpg",
+     3840,
+     11
+    ],
+    [
+     "/vIn8jG3KjqDg1EwmWU6JpiojO2e.jpg",
+     2048,
+     10
+    ],
+    [
+     "/qXOxYzPSPY9viZTgs7O6vNBOB7Y.jpg",
+     3840,
+     8
+    ],
+    [
+     "/2ep6M2iWDrJtfT64vFjHWlkFKPI.jpg",
+     3600,
+     8
+    ],
+    [
+     "/9k7FnCP20c6FsXgBNJpQaB19LiU.jpg",
+     3840,
+     6
+    ],
+    [
+     "/b4g8Lpkpja8A7NROwAuaIMyhZqq.jpg",
+     3840,
+     6
+    ],
+    [
+     "/13jnc1s33txOYATAN0RDvf6UZjm.jpg",
+     3840,
+     5
+    ],
+    [
+     "/piWaItrWQZZukmVlvN4vToZoTel.jpg",
+     3840,
+     5
+    ],
+    [
+     "/tyNqJUWqqb0tjhqXYH4uwRwsp6A.jpg",
+     3840,
+     4
+    ],
+    [
+     "/geHDxLD0bvEU9ldg2GaOLh2XL7v.jpg",
+     1280,
+     4
+    ],
+    [
+     "/1luYy8iiTDHvgEZ5h0ZL1Ca6hGC.jpg",
+     3840,
+     4
+    ],
+    [
+     "/kqf1cAPIDNpssmS5LxnwWAECaE8.jpg",
+     1280,
+     3
+    ],
+    [
+     "/twGcVmQk4cUTmrDFS9F48qeHT0z.jpg",
+     3200,
+     3
+    ],
+    [
+     "/uLgWHUCXF75dEctkRRatrmo4dJE.jpg",
+     1280,
+     2
+    ],
+    [
+     "/29UUaeTPJo9sOXsD7dHZqwdrtqi.jpg",
+     1280,
+     2
+    ],
+    [
+     "/88oLQ21trpClY0whYgEH0zzytch.jpg",
+     1422,
+     1
+    ],
+    [
+     "/q43G8a4N8EsjG85q6nrbhHDbgdW.jpg",
+     1664,
+     1
+    ],
+    [
+     "/9W9Ef7qJfF7zu0xb1Zcl3x6tHRt.jpg",
+     1600,
+     1
+    ],
+    [
+     "/5bholsV8u6yMeXKh6nwyfbaexEF.jpg",
+     1536,
+     1
+    ],
+    [
+     "/u5IGVs4VWuYxmnajeKz4DmF5ZHY.jpg",
+     1280,
+     1
+    ],
+    [
+     "/3ZtmcC5cM7IHtGRLYwyFTgBCB7G.jpg",
+     1536,
+     1
+    ],
+    [
+     "/e1uErLlaHYHPhVqG8ujWlZjgsIR.jpg",
+     1574,
+     0
+    ],
+    [
+     "/v65uisH1LYEQwxjns4XIvuMOl3E.jpg",
+     1536,
+     0
+    ],
+    [
+     "/i6nDkdAQ2ECcTeugytAVkVXDDv5.jpg",
+     1844,
+     0
+    ],
+    [
+     "/uYcgZd6kr8TAAxHJAJLXzKLsN8a.jpg",
+     1422,
+     0
+    ],
+    [
+     "/7IutIcpmYfz6jfNC4MNI52Vj44f.jpg",
+     1977,
+     0
+    ],
+    [
+     "/78eRuyiQcfGm41cMclvyHPVspCq.jpg",
+     1966,
+     0
+    ],
+    [
+     "/n8rF1mqNwvUwqQviFc1QhOzjKZE.jpg",
+     1415,
+     0
+    ],
+    [
+     "/AcpGhYwIGCeF63358rYEOIvZLNZ.jpg",
+     1536,
+     0
+    ],
+    [
+     "/mpHPWXmu4oV8IafGJrrgNfZpSXG.jpg",
+     1536,
+     0
+    ],
+    [
+     "/dQRupt4IfQUdGOTwiySqglA1GzF.jpg",
+     3630,
+     0
+    ],
+    [
+     "/eULw58t3GsPWZcwAdC8QRoPbzKU.jpg",
+     1280,
+     0
+    ],
+    [
+     "/jrenFiwvRRXoc38glvEQGNc4AUy.jpg",
+     1280,
+     0
+    ],
+    [
+     "/rcUPLzh6jkaaKwEXwwC8saGzfb3.jpg",
+     1820,
+     0
+    ]
+   ]
+  },
+  "colmena": {
+   "tmdb": 4495,
+   "titulo": "El espíritu de la colmena",
+   "original": "El espíritu de la colmena",
+   "fecha": "1973-10-08",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián International Film Festival",
+       "release_date": "1973-09-18T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1973-10-08T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Re-release",
+       "release_date": "2004-01-23T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1973-11-05T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Re-release",
+       "release_date": "2023-09-01T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 94,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Fantasía"
+   ],
+   "sinopsis": "Ocurrió en un pueblo castellano a mediados de los años cuarenta, es decir, en plena postguerra. Un domingo, Isabel y Ana, dos hermanas de ocho y seis años respectivamente, vieron la película \"El Doctor Frankenstein\". A la pequeña le causó tal impresión que no dejaba de hacer preguntas sobre el monstruo a su hermana mayor. Cierto día, la familia se dio cuenta de que Ana había desaparecido de la casa. Y mientras todo el pueblo la buscaba, ella consiguió ver a Frankenstein reflejado en las aguas del río por la luz de la luna. Y desde entonces lo sigue invocando",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Víctor Erice",
+    "Luis Cuadrado"
+   ],
+   "reparto": [
+    "Ana Torrent",
+    "Fernando Fernán Gómez",
+    "Teresa Gimpera",
+    "Isabel Tellería",
+    "Laly Soldevila",
+    "Miguel Picazo",
+    "José Villasante",
+    "Juan Margallo"
+   ],
+   "fondos": [
+    [
+     "/4vbL72K9uVaMLhnvmdg1So7kqex.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2W8XV6rQvYBn7xG56S6Gm166KZt.jpg",
+     1600,
+     3
+    ],
+    [
+     "/d5y46a9CfrNsNwszKVaLsPy9fHi.jpg",
+     1600,
+     3
+    ],
+    [
+     "/vbfKOX7F1vMl9wwFes0tC4chlpR.jpg",
+     2718,
+     1
+    ],
+    [
+     "/9G99zqR1Ho7GwCXJqyXVHHPLsiH.jpg",
+     1600,
+     1
+    ],
+    [
+     "/s80fOUmVo9MOvWbveOpg3RMz8ZR.jpg",
+     2166,
+     1
+    ],
+    [
+     "/nXkKHWrq9xVPA1VNgwoQePdXuC1.jpg",
+     1920,
+     1
+    ],
+    [
+     "/a9VzIScudEDjFXVSiRw7wHGYD3A.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bN4IhRq84aOaxVJ5LVXBUZ8Sad8.jpg",
+     3762,
+     1
+    ],
+    [
+     "/62HtzTFESa8IXvVCsdLuKKK77NC.jpg",
+     1920,
+     0
+    ],
+    [
+     "/4KE1H56NdjQ1BeJKs7QjeUOz6J9.jpg",
+     1920,
+     0
+    ],
+    [
+     "/d8hueyDlWjgXVxqHYroI2lK6YSE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/r8kVUjIteyH20zPrM1R1aubUHCC.jpg",
+     1600,
+     0
+    ],
+    [
+     "/rUyKJX0leTolAf2zBvi5dw959dp.jpg",
+     1280,
+     0
+    ],
+    [
+     "/dsRf8y6Qnncpf7zvJibfDMNrw0e.jpg",
+     1600,
+     0
+    ],
+    [
+     "/iWO9pfubn2J96HiAIWEFDrVuLEg.jpg",
+     3720,
+     0
+    ],
+    [
+     "/4PMCLgIMJ5uEsq5tjpGq9LC3SbD.jpg",
+     1939,
+     0
+    ],
+    [
+     "/3BJi1uoljvKc13YMNchl3sB0uDE.jpg",
+     2718,
+     0
+    ],
+    [
+     "/zbMvyQzJIp4Gd1ZvLU7vQnuKDwr.jpg",
+     1920,
+     0
+    ],
+    [
+     "/jardXDgYpJYij9EK80P9g0lwsMa.jpg",
+     1916,
+     0
+    ],
+    [
+     "/fjxtfwAs4NqfBmf0pJOj8EUbmbC.jpg",
+     1916,
+     0
+    ],
+    [
+     "/cwBbsM7EP2rqPx52F79bZV0OnNI.jpg",
+     1916,
+     0
+    ],
+    [
+     "/nWS4k34GzpTsCBXmZta7Xl9kp6h.jpg",
+     1916,
+     0
+    ],
+    [
+     "/s8IVXuA0ss9965ZFNUqQsWwEwOa.jpg",
+     1916,
+     0
+    ],
+    [
+     "/u2LbhMAJoPZiqkcLf0meRvHNuo7.jpg",
+     1916,
+     0
+    ],
+    [
+     "/zcJ3Ce7pckH6yYlkR1AWySXhknz.jpg",
+     1916,
+     0
+    ],
+    [
+     "/oe6ncM7bjfsQ61Fm5XE5vZTHfxt.jpg",
+     1916,
+     0
+    ],
+    [
+     "/5Ibjhs1gONw5lkUX5BvPvJRe6p7.jpg",
+     1916,
+     0
+    ],
+    [
+     "/mqbYkJAWxnn39tsRYdcrDZ2Ihyj.jpg",
+     1742,
+     0
+    ],
+    [
+     "/qjlqVPZIZ5kNab3tP6QHVmpfJ6W.jpg",
+     1916,
+     0
+    ],
+    [
+     "/jYK63g9GFHzs8mYIUeVjQmSPPXu.jpg",
+     1916,
+     0
+    ],
+    [
+     "/s5hLkYJo2f6ZXdc3gq3xNW78szp.jpg",
+     1916,
+     0
+    ],
+    [
+     "/hl60Iqo8UHljGkd8mK6swFWL6VR.jpg",
+     1916,
+     0
+    ],
+    [
+     "/l5SBNwfjmlT5OgSzfTLpUc8u06D.jpg",
+     1916,
+     0
+    ],
+    [
+     "/8HT0b9qYv1EZBn1nAoDqHVZvCEl.jpg",
+     1916,
+     0
+    ],
+    [
+     "/21alFdaVXLZ1oWPQq2jadTMqAZM.jpg",
+     1916,
+     0
+    ]
+   ]
+  }
+ }
+}
