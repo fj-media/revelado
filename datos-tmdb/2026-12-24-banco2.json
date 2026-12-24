@@ -1,0 +1,460 @@
+{
+ "titulos": {
+  "espinazo": {
+   "tmdb": 1433,
+   "titulo": "El espinazo del diablo",
+   "original": "El espinazo del diablo",
+   "fecha": "2001-04-20",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2001-04-20T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 108,
+   "temporadas": [],
+   "generos": [
+    "Fantasía",
+    "Drama",
+    "Terror",
+    "Suspense"
+   ],
+   "sinopsis": "España, 1939. En los últimos días de la guerra civil española, el joven Carlos llega al orfanato de Santa Lucía, donde hará amigos y enemigos mientras sigue los quedos pasos de una misteriosa presencia ávida de venganza…",
+   "presupuesto": 4500000,
+   "taquilla": 6582065,
+   "direccion": [
+    "Guillermo del Toro",
+    "Guillermo Navarro"
+   ],
+   "reparto": [
+    "Marisa Paredes",
+    "Eduardo Noriega",
+    "Federico Luppi",
+    "Fernando Tielve",
+    "Íñigo Garcés",
+    "Irene Visedo",
+    "José Manuel Lorenzo",
+    "Francisco Maestre"
+   ],
+   "fondos": [
+    [
+     "/zKxanXli9hZzP0JylAKZP9R6G5.jpg",
+     1920,
+     4
+    ],
+    [
+     "/fZ831hSpFVfsBKKZSgoT7pEjwuL.jpg",
+     1920,
+     4
+    ],
+    [
+     "/5wKzJ7I3aDoNEhl6uOvWiE9ekY0.jpg",
+     1920,
+     4
+    ],
+    [
+     "/h3TgW7jvJNnJqGekv6qfkExi6wL.jpg",
+     3616,
+     3
+    ],
+    [
+     "/9qJm5XhdgFWkHZIAwm7TurLxQIy.jpg",
+     1280,
+     3
+    ],
+    [
+     "/bjF9mcP7IuD4x01T7W70gKzSkxx.jpg",
+     2556,
+     2
+    ],
+    [
+     "/qxHqrbQKtC8opDwtLnMvIY2BsEM.jpg",
+     3840,
+     2
+    ],
+    [
+     "/iUFylO8khUHGiSJanUZQfzZYyXI.jpg",
+     3616,
+     2
+    ],
+    [
+     "/1QS8aPC4xwb0a7tZ0CrfWOOuhlN.jpg",
+     1920,
+     2
+    ],
+    [
+     "/10MWXM5jD0qDSsqgmA5UNanuO0o.jpg",
+     1920,
+     2
+    ],
+    [
+     "/xqIJ3vLow75L8vhzRfX76E0EOSE.jpg",
+     1920,
+     2
+    ],
+    [
+     "/yojxywJLLFP7O5yQPmUVP8KeGdR.jpg",
+     1920,
+     2
+    ],
+    [
+     "/3IT77vQZhcMz7IlvrKIMN75Kbhn.jpg",
+     1920,
+     2
+    ],
+    [
+     "/9KuaNaiLj1BhIhpLfhRrpah9kCO.jpg",
+     1920,
+     2
+    ],
+    [
+     "/iPXc4fu6D4R2fU5tyiijkJo1DtB.jpg",
+     1920,
+     2
+    ],
+    [
+     "/7wLZWVL93MpRtQCTVt1ZYR98my.jpg",
+     1920,
+     2
+    ],
+    [
+     "/uUgJi3IGQ0T8Y2X9p5T3c4x8TCi.jpg",
+     2717,
+     2
+    ],
+    [
+     "/bLMDNq4UFz2vY13jORKIkj1drDp.jpg",
+     3840,
+     1
+    ],
+    [
+     "/tLEAoeCpjonJdIggMpErrp4aZLz.jpg",
+     1920,
+     1
+    ],
+    [
+     "/vfgUpzmWAqRn01cAmnA9OW25nLl.jpg",
+     1600,
+     1
+    ],
+    [
+     "/juFDhyNJ5IRSVAjABPUspCgWxw7.jpg",
+     3840,
+     1
+    ],
+    [
+     "/lmFFoTndFbFcuuf6rGwuJ6PZSej.jpg",
+     1920,
+     0
+    ],
+    [
+     "/pLAL7bD03ZeZZCWblJJJ9fdK2tg.jpg",
+     1920,
+     0
+    ],
+    [
+     "/e3MspkJw3LRng6pcHP5dGbEEGfw.jpg",
+     1280,
+     0
+    ],
+    [
+     "/AvFjhVDlld9EcX8adxZy500AMgR.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zgvJRwyvi8nvdyGofs2QP58NxSC.jpg",
+     1920,
+     0
+    ],
+    [
+     "/sC5PKHToZVdAs3NtAWIQ3V1e9JE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/7TLlo9Y2cDCWox6yZfLIYLsH5Sp.jpg",
+     1920,
+     0
+    ],
+    [
+     "/5Bd0SLBXsYc2yUYgNVo9NfhgVmM.jpg",
+     1920,
+     0
+    ],
+    [
+     "/pp4QNvIFOTrOQTzZM5gZRpWExGI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/dQ4v40L5BiyuxtgfmpiZSWtvlb6.jpg",
+     3840,
+     0
+    ],
+    [
+     "/AbmMkegfX1SbuZsJczJzZ2i88Du.jpg",
+     3840,
+     0
+    ],
+    [
+     "/uO8qjOhumuYbMLgVv0kClw6FdQg.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jrk8jsHUSeTPIfoGWqsYb4HRByd.jpg",
+     3840,
+     0
+    ],
+    [
+     "/2ss1UhaF15O0BHtn4bYd0MG0cAr.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jpcqp9pOiZunA9wlzzGigCK2zBG.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "espinazo2": {
+   "tmdb": 1433,
+   "titulo": "El espinazo del diablo",
+   "original": "El espinazo del diablo",
+   "fecha": "2001-04-20",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2001-04-20T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 108,
+   "temporadas": [],
+   "generos": [
+    "Fantasía",
+    "Drama",
+    "Terror",
+    "Suspense"
+   ],
+   "sinopsis": "España, 1939. En los últimos días de la guerra civil española, el joven Carlos llega al orfanato de Santa Lucía, donde hará amigos y enemigos mientras sigue los quedos pasos de una misteriosa presencia ávida de venganza…",
+   "presupuesto": 4500000,
+   "taquilla": 6582065,
+   "direccion": [
+    "Guillermo del Toro",
+    "Guillermo Navarro"
+   ],
+   "reparto": [
+    "Marisa Paredes",
+    "Eduardo Noriega",
+    "Federico Luppi",
+    "Fernando Tielve",
+    "Íñigo Garcés",
+    "Irene Visedo",
+    "José Manuel Lorenzo",
+    "Francisco Maestre"
+   ],
+   "fondos": [
+    [
+     "/zKxanXli9hZzP0JylAKZP9R6G5.jpg",
+     1920,
+     4
+    ],
+    [
+     "/fZ831hSpFVfsBKKZSgoT7pEjwuL.jpg",
+     1920,
+     4
+    ],
+    [
+     "/5wKzJ7I3aDoNEhl6uOvWiE9ekY0.jpg",
+     1920,
+     4
+    ],
+    [
+     "/h3TgW7jvJNnJqGekv6qfkExi6wL.jpg",
+     3616,
+     3
+    ],
+    [
+     "/9qJm5XhdgFWkHZIAwm7TurLxQIy.jpg",
+     1280,
+     3
+    ],
+    [
+     "/bjF9mcP7IuD4x01T7W70gKzSkxx.jpg",
+     2556,
+     2
+    ],
+    [
+     "/qxHqrbQKtC8opDwtLnMvIY2BsEM.jpg",
+     3840,
+     2
+    ],
+    [
+     "/iUFylO8khUHGiSJanUZQfzZYyXI.jpg",
+     3616,
+     2
+    ],
+    [
+     "/1QS8aPC4xwb0a7tZ0CrfWOOuhlN.jpg",
+     1920,
+     2
+    ],
+    [
+     "/10MWXM5jD0qDSsqgmA5UNanuO0o.jpg",
+     1920,
+     2
+    ],
+    [
+     "/xqIJ3vLow75L8vhzRfX76E0EOSE.jpg",
+     1920,
+     2
+    ],
+    [
+     "/yojxywJLLFP7O5yQPmUVP8KeGdR.jpg",
+     1920,
+     2
+    ],
+    [
+     "/3IT77vQZhcMz7IlvrKIMN75Kbhn.jpg",
+     1920,
+     2
+    ],
+    [
+     "/9KuaNaiLj1BhIhpLfhRrpah9kCO.jpg",
+     1920,
+     2
+    ],
+    [
+     "/iPXc4fu6D4R2fU5tyiijkJo1DtB.jpg",
+     1920,
+     2
+    ],
+    [
+     "/7wLZWVL93MpRtQCTVt1ZYR98my.jpg",
+     1920,
+     2
+    ],
+    [
+     "/uUgJi3IGQ0T8Y2X9p5T3c4x8TCi.jpg",
+     2717,
+     2
+    ],
+    [
+     "/bLMDNq4UFz2vY13jORKIkj1drDp.jpg",
+     3840,
+     1
+    ],
+    [
+     "/tLEAoeCpjonJdIggMpErrp4aZLz.jpg",
+     1920,
+     1
+    ],
+    [
+     "/vfgUpzmWAqRn01cAmnA9OW25nLl.jpg",
+     1600,
+     1
+    ],
+    [
+     "/juFDhyNJ5IRSVAjABPUspCgWxw7.jpg",
+     3840,
+     1
+    ],
+    [
+     "/lmFFoTndFbFcuuf6rGwuJ6PZSej.jpg",
+     1920,
+     0
+    ],
+    [
+     "/pLAL7bD03ZeZZCWblJJJ9fdK2tg.jpg",
+     1920,
+     0
+    ],
+    [
+     "/e3MspkJw3LRng6pcHP5dGbEEGfw.jpg",
+     1280,
+     0
+    ],
+    [
+     "/AvFjhVDlld9EcX8adxZy500AMgR.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zgvJRwyvi8nvdyGofs2QP58NxSC.jpg",
+     1920,
+     0
+    ],
+    [
+     "/sC5PKHToZVdAs3NtAWIQ3V1e9JE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/7TLlo9Y2cDCWox6yZfLIYLsH5Sp.jpg",
+     1920,
+     0
+    ],
+    [
+     "/5Bd0SLBXsYc2yUYgNVo9NfhgVmM.jpg",
+     1920,
+     0
+    ],
+    [
+     "/pp4QNvIFOTrOQTzZM5gZRpWExGI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/dQ4v40L5BiyuxtgfmpiZSWtvlb6.jpg",
+     3840,
+     0
+    ],
+    [
+     "/AbmMkegfX1SbuZsJczJzZ2i88Du.jpg",
+     3840,
+     0
+    ],
+    [
+     "/uO8qjOhumuYbMLgVv0kClw6FdQg.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jrk8jsHUSeTPIfoGWqsYb4HRByd.jpg",
+     3840,
+     0
+    ],
+    [
+     "/2ss1UhaF15O0BHtn4bYd0MG0cAr.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jpcqp9pOiZunA9wlzzGigCK2zBG.jpg",
+     3840,
+     0
+    ]
+   ]
+  }
+ }
+}
