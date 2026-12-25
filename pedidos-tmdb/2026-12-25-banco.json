@@ -1,0 +1,7 @@
+{"titulos":[
+ {"id":"neardark","tipo":"movie","buscar":"Near Dark","anio":1987},
+ {"id":"pointbreak","tipo":"movie","buscar":"Point Break","anio":1991},
+ {"id":"hurtlocker","tipo":"movie","buscar":"The Hurt Locker","anio":2008},
+ {"id":"zerodark","tipo":"movie","buscar":"Zero Dark Thirty","anio":2012},
+ {"id":"dynamite","tipo":"movie","buscar":"A House of Dynamite","anio":2025}
+]}
