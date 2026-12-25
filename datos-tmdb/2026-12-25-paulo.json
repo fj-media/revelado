@@ -1,0 +1,527 @@
+{
+ "titulos": {
+  "cuerpo": {
+   "tmdb": 111083,
+   "titulo": "El cuerpo",
+   "original": "El cuerpo",
+   "fecha": "2012-12-21",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sitges Film Festival",
+       "release_date": "2012-10-04T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "ICAA: 232411",
+       "release_date": "2012-12-21T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 107,
+   "temporadas": [],
+   "generos": [
+    "Suspense",
+    "Misterio"
+   ],
+   "sinopsis": "El cadáver de una mujer ha desaparecido misteriosamente de una morgue de Barcelona. Nadie sabe quién se lo ha llevado, ni por qué, ni qué quiere hacer con él. El inspector Jaime Peña (José Coronado) se pone manos a la obra para intentar resolver el misterio. Es un hombre temperamental, con muchos años de experiencia, pero también de hastío. Contará con la ayuda del viudo de la mujer, Álex Ulloa (Hugo Silva), un hombre que ahora parece estar bajo la influencia de la ricachona Mayka Villaverde (Belén Rueda).",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Oriol Paulo",
+    "Óscar Faura"
+   ],
+   "reparto": [
+    "Jose Coronado",
+    "Hugo Silva",
+    "Belén Rueda",
+    "Aura Garrido",
+    "Cristina Plazas",
+    "Montse Guallar",
+    "Nausicaa Bonnín",
+    "Miquel Gelabert"
+   ],
+   "fondos": [
+    [
+     "/z3gZRm7ZnWVyKpZHJ4vho7wRZW3.jpg",
+     1920,
+     1
+    ],
+    [
+     "/8tf1xLcZHcSxmXK0rSZNo2WAdRb.jpg",
+     1333,
+     1
+    ],
+    [
+     "/uvBY9feUi9GYoYynQUXRpg0eThM.jpg",
+     2000,
+     0
+    ],
+    [
+     "/eP1rVuE9DeT4gLYyDZSWeGdKt3z.jpg",
+     1800,
+     0
+    ],
+    [
+     "/2VHBl83SO974rs9pfw7MO1TZPGz.jpg",
+     1800,
+     0
+    ],
+    [
+     "/v6u36hBKG7Inv7CbY1gWyzNXLgv.jpg",
+     1800,
+     0
+    ]
+   ]
+  },
+  "contratiempo": {
+   "tmdb": 411088,
+   "titulo": "Contratiempo",
+   "original": "Contratiempo",
+   "fecha": "2017-01-06",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Netflix",
+       "release_date": "2017-07-01T00:00:00.000Z",
+       "type": 4
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2017-01-06T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 107,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Misterio",
+    "Suspense"
+   ],
+   "sinopsis": "Barcelona, España. Adrián Doria, un joven y exitoso empresario acusado de homicidio, se reúne una noche con Virginia Goodman, una abogada experta en interrogatorios, con el propósito de urdir una estrategia de defensa.",
+   "presupuesto": 4000000,
+   "taquilla": 30000000,
+   "direccion": [
+    "Oriol Paulo",
+    "Xavi Giménez"
+   ],
+   "reparto": [
+    "Mario Casas",
+    "Ana Wagener",
+    "Jose Coronado",
+    "Bárbara Lennie",
+    "Francesc Orella",
+    "Paco Tous",
+    "David Selvas",
+    "Iñigo Gastesi"
+   ],
+   "fondos": [
+    [
+     "/2Ci7ffA51O2Kub3aW4nztZIERlg.jpg",
+     1280,
+     8
+    ],
+    [
+     "/1ZSWFzAP4AZuFCigZZoib2RdcUO.jpg",
+     1920,
+     6
+    ],
+    [
+     "/157QuwzU58D5RtXmkBl5iNaxigN.jpg",
+     3840,
+     5
+    ],
+    [
+     "/wVxkR0gPll2L8mb7CWPGK6hPfHj.jpg",
+     3348,
+     3
+    ],
+    [
+     "/k0KEzkdLHtebX4Jhx7uXJqz34wQ.jpg",
+     2974,
+     3
+    ],
+    [
+     "/kJmGjPvjKRH8i2nPDjHibqHs1rq.jpg",
+     2974,
+     3
+    ],
+    [
+     "/tRKI18lI4gPFc4Cj0DzHL5eRRwg.jpg",
+     3840,
+     2
+    ],
+    [
+     "/iZADx8mMFexMN7yiPLZwWWjgwH8.jpg",
+     2976,
+     2
+    ],
+    [
+     "/nrYFoKjOG5rAy5tIasPoQgjIwTe.jpg",
+     1920,
+     2
+    ],
+    [
+     "/5enTQYnkmBEZKqgnOOc1D5dFGlN.jpg",
+     1920,
+     2
+    ],
+    [
+     "/mBQtk8P4CmbfksMgx7VLGw0Dkc2.jpg",
+     1920,
+     2
+    ],
+    [
+     "/xgisfk3ihvciTccSHuCLYkInRkn.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ks5GUSR6Uo1u7ToNv3WBJ37zxK2.jpg",
+     3348,
+     1
+    ],
+    [
+     "/Sfr0KgUYViVdbE7kakQxD8d2Zd.jpg",
+     2974,
+     1
+    ],
+    [
+     "/oWNEdF3G8PEZWn6odW2o72yRN4W.jpg",
+     2976,
+     1
+    ],
+    [
+     "/njqKKDGArd9NTZDhyhDVsFeZaQH.jpg",
+     1280,
+     1
+    ],
+    [
+     "/iJeHiARScLRrcBb6Y6CVbFSWDX2.jpg",
+     2974,
+     1
+    ],
+    [
+     "/5OEQ2ZXP9Nt1y1EOKHIr2CuGTfv.jpg",
+     1280,
+     0
+    ],
+    [
+     "/8ALKoEqqOmxswIR6mYkeftpFGUe.jpg",
+     2000,
+     0
+    ],
+    [
+     "/o1fqS71HkA5yRIqAbA1FdAAkUv8.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "tormenta": {
+   "tmdb": 529216,
+   "titulo": "Durante la tormenta",
+   "original": "Durante la tormenta",
+   "fecha": "2018-11-30",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2018-11-30T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2018-11-13T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 129,
+   "temporadas": [],
+   "generos": [
+    "Suspense",
+    "Drama",
+    "Misterio",
+    "Fantasía"
+   ],
+   "sinopsis": "Durante una misteriosa tormenta eléctrica, Vera, una joven madre, logra salvar una vida en peligro, pero su buena acción crea una perturbadora cadena de inesperadas consecuencias.",
+   "presupuesto": 0,
+   "taquilla": 17325485,
+   "direccion": [
+    "Oriol Paulo",
+    "Xavi Giménez"
+   ],
+   "reparto": [
+    "Adriana Ugarte",
+    "Chino Darín",
+    "Javier Gutiérrez",
+    "Álvaro Morte",
+    "Nora Navas",
+    "Miquel Fernández",
+    "Clara Segura",
+    "Mima Riera"
+   ],
+   "fondos": [
+    [
+     "/vU43BQihl4lcLWHqb3NdpsDL32U.jpg",
+     1920,
+     3
+    ],
+    [
+     "/7iPXOXHkm5985KovW1xe0grQ3Qg.jpg",
+     1280,
+     2
+    ],
+    [
+     "/jOGRt1JEzfgmXbC88vGv4DwDppj.jpg",
+     3840,
+     1
+    ],
+    [
+     "/sNChnNOrmlEWYdVsRpRsOcKhOpS.jpg",
+     2048,
+     1
+    ],
+    [
+     "/t73zWIqUeKxBmzFPO0m4OD6RWk7.jpg",
+     1280,
+     0
+    ],
+    [
+     "/uGUChGU5NNa7D2PLDVMXfr1uWno.jpg",
+     1280,
+     0
+    ],
+    [
+     "/9lp1atowq29A2O607w9a8MgJbs.jpg",
+     1280,
+     0
+    ],
+    [
+     "/F3i5blRMJEL8W0vt8p72o2ef3C.jpg",
+     1280,
+     0
+    ],
+    [
+     "/6sDziBbCXuD61hCxx9UmRLDD43N.jpg",
+     1920,
+     0
+    ],
+    [
+     "/nokap5wXZxSeW37RqIbD81Itbnh.jpg",
+     1920,
+     0
+    ],
+    [
+     "/oFb2RMq4h6QBWPOCwLmjV60HOfe.jpg",
+     2048,
+     0
+    ],
+    [
+     "/iAOMQlRPNfH0oLFkqbyfXBTB9zO.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "inocente": {
+   "tmdb": 119988,
+   "titulo": "El inocente",
+   "original": "El inocente",
+   "fecha": "2021-04-30",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Miniserie",
+     8,
+     "2021-04-30"
+    ]
+   ],
+   "generos": [
+    "Crimen",
+    "Misterio",
+    "Drama"
+   ],
+   "sinopsis": "Una muerte accidental arrastra a un hombre a un turbio mundo de intrigas y asesinatos. Cuando por fin encuentra el amor y la libertad, una llamada resucita su pesadilla.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Bernat Bosch"
+   ],
+   "reparto": [
+    "Mario Casas",
+    "Xavi Sáez",
+    "Santi Pons"
+   ],
+   "fondos": [
+    [
+     "/5HSYWnkb7hFaRY3RQZTj052neQ1.jpg",
+     2048,
+     10
+    ],
+    [
+     "/gB9l7epUG4lZKe68bTdL6u6eZCK.jpg",
+     1920,
+     7
+    ],
+    [
+     "/uVg0XCQtgxNClmwkUDDw0efk5ht.jpg",
+     1280,
+     6
+    ],
+    [
+     "/7031g5Xh1ZNlCtbcfh9HV0Do0a0.jpg",
+     3840,
+     1
+    ]
+   ]
+  },
+  "renglones": {
+   "tmdb": 890980,
+   "titulo": "Los renglones torcidos de Dios",
+   "original": "Los renglones torcidos de Dios",
+   "fecha": "2022-10-06",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2022-10-06T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "SSIFF",
+       "release_date": "2022-09-24T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "2022-09-26T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Valencia",
+       "release_date": "2022-09-27T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "2022-09-29T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Academia de Cine",
+       "release_date": "2022-10-04T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Netflix",
+       "release_date": "2022-12-09T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 155,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Misterio",
+    "Suspense"
+   ],
+   "sinopsis": "Alice Gould, una investigadora privada, simula que padece una enfermedad mental con objeto de ingresar en un hospital psiquiátrico y recabar pruebas del caso en el que trabaja: la muerte de un paciente en circunstancias poco claras.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Oriol Paulo",
+    "Bernat Bosch"
+   ],
+   "reparto": [
+    "Bárbara Lennie",
+    "Eduard Fernández",
+    "Loreto Mauleón",
+    "Javier Beltrán",
+    "Pablo Derqui",
+    "Federico Aguado",
+    "Adelfa Calvo",
+    "Antonio Buíl"
+   ],
+   "fondos": [
+    [
+     "/c5iPQhmZaq8eC8duhPTN373duEr.jpg",
+     3840,
+     4
+    ],
+    [
+     "/dtXcuwF1uUi9m0VVfEGEa7GpDzX.jpg",
+     1920,
+     1
+    ],
+    [
+     "/yymeaQx1k55Z9aEXoHDpUz6beWc.jpg",
+     1280,
+     0
+    ],
+    [
+     "/8epwFAPYvoHJ2Opl1WEaIlAvQlW.jpg",
+     2560,
+     0
+    ]
+   ]
+  }
+ }
+}
