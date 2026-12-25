@@ -1,0 +1,230 @@
+{
+ "titulos": {
+  "padrino2": {
+   "tmdb": 240,
+   "titulo": "El padrino II",
+   "original": "The Godfather Part II",
+   "fecha": "1974-12-20",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1975-10-13T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 200,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Crimen"
+   ],
+   "sinopsis": "Continuación de la saga de los Corleone con dos historias paralelas: la elección de Michael Corleone como jefe de los negocios familiares y los orígenes del patriarca, el ya fallecido Don Vito, primero en Sicilia y luego en Estados Unidos, donde, empezando desde abajo, llegó a ser un poderosísimo jefe de la mafia de Nueva York.",
+   "presupuesto": 13000000,
+   "taquilla": 102600000,
+   "direccion": [
+    "Gordon Willis",
+    "Francis Ford Coppola"
+   ],
+   "reparto": [
+    "Al Pacino",
+    "Robert Duvall",
+    "Diane Keaton",
+    "Robert De Niro",
+    "John Cazale",
+    "Talia Shire",
+    "Lee Strasberg",
+    "Michael V. Gazzo"
+   ],
+   "fondos": [
+    [
+     "/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
+     3840,
+     25
+    ],
+    [
+     "/poec6RqOKY9iSiIUmfyfPfiLtvB.jpg",
+     3840,
+     20
+    ],
+    [
+     "/3ggZWEoa2aegF6AYyjyNRm8noM5.jpg",
+     1600,
+     14
+    ],
+    [
+     "/oo4PVK6AyLZN49BokxDFGyclN86.jpg",
+     1280,
+     11
+    ],
+    [
+     "/pGzqRKrYeK4LogoysNro0vG8d8N.jpg",
+     3000,
+     10
+    ],
+    [
+     "/w7ws1KHEtB08Kq0f8S5ec3iBWnv.jpg",
+     1920,
+     6
+    ],
+    [
+     "/9byroI1lMAkvTDdxQkZFSNN5p7L.jpg",
+     3720,
+     5
+    ],
+    [
+     "/5jScpSvY0crlX85kFmDkkSrPkSm.jpg",
+     3840,
+     5
+    ],
+    [
+     "/yw8o1uEi8KDqoFQ8xG5GvVC0JLc.jpg",
+     1920,
+     5
+    ],
+    [
+     "/oqXLOAafLHvyWvOchoqv31cJwEo.jpg",
+     3616,
+     4
+    ],
+    [
+     "/7KkoQT7TDfe9VNNrJ8X0p2bQBY4.jpg",
+     3000,
+     4
+    ],
+    [
+     "/3gTzbj9ZoSDTeikXlASUxrkyovf.jpg",
+     1920,
+     4
+    ],
+    [
+     "/vynPIdUrgMD6PLh6vi5U3aYOujK.jpg",
+     1920,
+     4
+    ],
+    [
+     "/b6w7gKLQLS2zw4JK0XmKgQ4gnzr.jpg",
+     1920,
+     4
+    ],
+    [
+     "/9UQlyZOC3vTWOmKNO9SuUN8nvp7.jpg",
+     1920,
+     4
+    ],
+    [
+     "/uri7IwRzWlBGh4hpQF0VLSkf6Ku.jpg",
+     3840,
+     3
+    ],
+    [
+     "/zu5H7VNe5MWhgtvpFyvgrr7kYu5.jpg",
+     1920,
+     3
+    ],
+    [
+     "/xeHmGix9fI5vkP33tYzDWPEkLBX.jpg",
+     1920,
+     3
+    ],
+    [
+     "/5Z8XtbhVLParW5vbuyNFyPpMJuD.jpg",
+     1280,
+     3
+    ],
+    [
+     "/bNDAvlXCX160fF54ltA4SGpPGI5.jpg",
+     1920,
+     2
+    ],
+    [
+     "/jdPCZiC9TeZGcW0TlTf2zWNiTKR.jpg",
+     3000,
+     2
+    ],
+    [
+     "/jAioPhgvCO7ZRdernxwvwSVujVr.jpg",
+     1280,
+     2
+    ],
+    [
+     "/2rmXdf8H3y4KXRRQNvFd7Tr82Ah.jpg",
+     1920,
+     2
+    ],
+    [
+     "/iLxvr6vKez0ltrPWyTKacNOh6P2.jpg",
+     1920,
+     2
+    ],
+    [
+     "/i7PaN2AUcGp4hvXCEqfvaCMFNSp.jpg",
+     1920,
+     2
+    ],
+    [
+     "/nKmRz225LSFf8dMJbM7VFtohCXJ.jpg",
+     3616,
+     2
+    ],
+    [
+     "/hJ1bFu4PHA4aWaSY28k6SSzxSCr.jpg",
+     3616,
+     2
+    ],
+    [
+     "/htd4jZxLLcHvi1FsPxJV91MR6FN.jpg",
+     3616,
+     2
+    ],
+    [
+     "/7QOZ0GgCiE6TUn4sTKAY1sHMwVg.jpg",
+     2240,
+     2
+    ],
+    [
+     "/bdJ9Rv7OMIpA2bwl1uU3K6ykFL9.jpg",
+     1920,
+     2
+    ],
+    [
+     "/c08DxfdJydHAc3e0Hto4Wkvy09c.jpg",
+     1920,
+     1
+    ],
+    [
+     "/pKEQEqHSqkNDLMaXEulKWg3WcOm.jpg",
+     1280,
+     0
+    ],
+    [
+     "/gdBG8CruugU3OHhpTDLSsGY8H90.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jB6bgk4pKtQzSNxr1qiTPgPy9zV.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jWD2gOTHgWhlPPqOh4rOD2vVLUB.jpg",
+     1920,
+     0
+    ],
+    [
+     "/bQx1N6PuPTchoFK90VhAl8S2jkR.jpg",
+     1922,
+     0
+    ]
+   ]
+  }
+ }
+}
