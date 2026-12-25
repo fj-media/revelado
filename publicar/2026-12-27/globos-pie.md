@@ -11,6 +11,6 @@ La gala es el 10 de enero. En España, de madrugada.
 
 TikTok: mismo pie con #GlobosDeOro #LaOdisea #LaBolaNegra #LosJavis
 
-Threads: Globos de Oro 2027: La Odisea lidera con 9 candidaturas; La bola negra y La invitación, con 7. Penélope Cruz y Javier Bardem también compiten. La gala, el 10 de enero (en España, a las 2:00 del lunes 11). 🏆 ¿Nolan o Los Javis? #GlobosDeOro
+Threads: Globos de Oro 2027: La Odisea lidera con 9 candidaturas; La bola negra y La invitación, con 7. Penélope Cruz y Javier Bardem también compiten. La gala, el 10 de enero (en España, a la 1:30 del lunes 11). 🏆 ¿Nolan o Los Javis? #GlobosDeOro
 
 Primer comentario: El guion de La bola negra que compite lo firman Los Javis con Alberto Conejero, a partir de la obra que Lorca dejó sin terminar 🎭
