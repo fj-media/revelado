@@ -1,0 +1,14 @@
+{"titulos":[
+ {"id":"odisea","tipo":"movie","tmdb":1368337},
+ {"id":"bolanegra","tipo":"movie","buscar":"La bola negra","anio":2026},
+ {"id":"invitacion","tipo":"movie","buscar":"The Invite","anio":2026},
+ {"id":"capefear","tipo":"tv","buscar":"Cape Fear","anio":2026},
+ {"id":"dune3","tipo":"movie","tmdb":1170608},
+ {"id":"hailmary","tipo":"movie","buscar":"Project Hail Mary","anio":2026},
+ {"id":"apartamento","tipo":"movie","buscar":"The Apartment","anio":1960},
+ {"id":"poseidon","tipo":"movie","buscar":"The Poseidon Adventure","anio":1972},
+ {"id":"pillos","tipo":"movie","buscar":"Trading Places","anio":1983},
+ {"id":"harrysally","tipo":"movie","buscar":"When Harry Met Sally...","anio":1989},
+ {"id":"diasextranos","tipo":"movie","buscar":"Strange Days","anio":1995},
+ {"id":"madmax","tipo":"movie","buscar":"Mad Max: Fury Road","anio":2015}
+],"tendencias":true}
