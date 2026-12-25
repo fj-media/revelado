@@ -1,0 +1,1008 @@
+{
+ "titulos": {
+  "neardark": {
+   "tmdb": 11879,
+   "titulo": "Los viajeros de la noche",
+   "original": "Near Dark",
+   "fecha": "1987-10-02",
+   "es": [],
+   "min": 95,
+   "temporadas": [],
+   "generos": [
+    "Terror"
+   ],
+   "sinopsis": "Un joven cowboy, seducido por una chica nueva en la ciudad, descubre que ha sido mordido por un vampiro. Lentamente se convierte en una criatura de la noche, una raza compuesta por hombres y mujeres que vagan sin rumbo, alimentándose con la sangre de sus víctimas. Frente a estos zombis vampiros, sólo queda una cosa: \"rezar para que salga la luz del día\"",
+   "presupuesto": 5000000,
+   "taquilla": 3400000,
+   "direccion": [
+    "Kathryn Bigelow",
+    "Adam Greenberg"
+   ],
+   "reparto": [
+    "Adrian Pasdar",
+    "Jenny Wright",
+    "Lance Henriksen",
+    "Bill Paxton",
+    "Jenette Goldstein",
+    "Tim Thomerson",
+    "Joshua John Miller",
+    "Marcie Leeds"
+   ],
+   "fondos": [
+    [
+     "/q9tyW0oXdWTTUK6eNFHCKh3gKNH.jpg",
+     1280,
+     5
+    ],
+    [
+     "/dRybvMAs3YhyqjjgGyPNuIuW4if.jpg",
+     3840,
+     3
+    ],
+    [
+     "/tezZaFLlH8AMA24z1NPP1P4LunD.jpg",
+     1920,
+     3
+    ],
+    [
+     "/eoMZh4k1vSf0ml5D9wnxRsf8SE1.jpg",
+     1280,
+     2
+    ],
+    [
+     "/EhzYvMy2WEz8OSmzLvGE4UHhJm.jpg",
+     2835,
+     2
+    ],
+    [
+     "/1PGJqIoh1l7QVWfjFyMTxgTDAn3.jpg",
+     3840,
+     2
+    ],
+    [
+     "/oy6VI9Q2TzOiRRyQOW6Wwct1SOo.jpg",
+     1920,
+     2
+    ],
+    [
+     "/tKQvsXh9jx3bUFb00MTwzUFvzTh.jpg",
+     1920,
+     2
+    ],
+    [
+     "/ax9JfAouV226tWl4j9dLjCIg3Ed.jpg",
+     2967,
+     2
+    ],
+    [
+     "/fLqhMfRyMySsqORn0xq7iFWRdcM.jpg",
+     1920,
+     1
+    ],
+    [
+     "/pHWaJrgbjmR0LwZQqjFnw6yTl9j.jpg",
+     1920,
+     1
+    ],
+    [
+     "/olUAFOGoP4WhtPCCOtMW2GHKDv8.jpg",
+     1331,
+     1
+    ],
+    [
+     "/enNWklQHcvUEmRRSIgCEzbT24dq.jpg",
+     1500,
+     1
+    ],
+    [
+     "/dHxcM0mxhQhYSiEri4QfjQ3iJO5.jpg",
+     1280,
+     1
+    ],
+    [
+     "/c6RYZuI1ptewIz1NL7N3JjIhZMn.jpg",
+     1280,
+     1
+    ],
+    [
+     "/gHHw73P2Z9ro54TNfHsesfFoQRw.jpg",
+     2400,
+     1
+    ],
+    [
+     "/E2h4t0tamJ8sq8LFHDjzkCmXDC.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ytQ4gcUCWq5JnsOyn5g139fbTSn.jpg",
+     1869,
+     1
+    ],
+    [
+     "/ubiKgqf3R6dmxiEKlS753PyFMYs.jpg",
+     3762,
+     1
+    ],
+    [
+     "/7xN8zrn3Zt7VDNS7widOhChCjDc.jpg",
+     3704,
+     1
+    ],
+    [
+     "/dJB7X5QzDHQ8BJpzV81y6SP3i9j.jpg",
+     1600,
+     1
+    ],
+    [
+     "/u0qMOKjrUW34t7TH3YZYUFGI0mr.jpg",
+     1600,
+     1
+    ],
+    [
+     "/vbxXELeEtA4L5Dj4J4c8KFWzsMp.jpg",
+     1280,
+     1
+    ],
+    [
+     "/82cye9qi5arJp9SV9TVqvxx2rbD.jpg",
+     2835,
+     1
+    ],
+    [
+     "/kNH7pxCCcoF7WQZBDIiDkIpzncN.jpg",
+     1844,
+     1
+    ],
+    [
+     "/duAU4es8DoR5ABwhKLnSwiljxU6.jpg",
+     1600,
+     0
+    ],
+    [
+     "/bnkSPxWmD3MD88MfNbdvsUquTdx.jpg",
+     1280,
+     0
+    ],
+    [
+     "/seUfortTiUAvyNVEsZFgn16Zs75.jpg",
+     2835,
+     0
+    ],
+    [
+     "/wNofXC72Y25AelbQB7CICIoaEm9.jpg",
+     1831,
+     0
+    ],
+    [
+     "/wSgHyWHs1abrWggakjRE8z5a0aa.jpg",
+     2928,
+     0
+    ],
+    [
+     "/66bsmzJnC6J6WgW0jUPwr7aNGvI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/jOeU5m6lQ9A7NdNqCVJjop6y4qB.jpg",
+     2599,
+     0
+    ],
+    [
+     "/u2avwlNS449AHx4T0LyHtPitLfr.jpg",
+     3840,
+     0
+    ],
+    [
+     "/vcpgBwMnUeJmmFHbVRTCE1sfJIB.jpg",
+     3662,
+     0
+    ],
+    [
+     "/c8NvidHIaksEyk3JZ6USGWvwdpY.jpg",
+     3662,
+     0
+    ],
+    [
+     "/3qIUZQO12KnvNNTAZDwfbnZ4T2D.jpg",
+     3662,
+     0
+    ]
+   ]
+  },
+  "pointbreak": {
+   "tmdb": 1089,
+   "titulo": "Le llaman Bodhi",
+   "original": "Point Break",
+   "fecha": "1991-07-12",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1991-09-19T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 125,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Suspense",
+    "Crimen"
+   ],
+   "sinopsis": "Johnny Utah, un joven agente del FBI, se infiltra en los ambientes del surf para desenmascarar a una banda de atracadores que, como sello de identidad, usan caretas de presidentes de los Estados Unidos durante sus golpes. Pero Johnny pronto se encapricha de la guapa Tyler y, además, conoce a Bodhi, el jefe de la banda, un hombre que vive al límite y que acaba ejerciendo una gran influencia sobre el joven policía.",
+   "presupuesto": 24000000,
+   "taquilla": 83531958,
+   "direccion": [
+    "Donald Peterman",
+    "Kathryn Bigelow"
+   ],
+   "reparto": [
+    "Patrick Swayze",
+    "Keanu Reeves",
+    "Lori Petty",
+    "Gary Busey",
+    "John C. McGinley",
+    "James Le Gros",
+    "John Philbin",
+    "BoJesse Christopher"
+   ],
+   "fondos": [
+    [
+     "/3PQLohxgvjUQgF94sY5SEgVKSS6.jpg",
+     1920,
+     14
+    ],
+    [
+     "/yGOHbICOQwlJ20UjK8F2ChGJjvl.jpg",
+     1920,
+     13
+    ],
+    [
+     "/ykuDQ7DsIRuaGLqBkUXxtWdZYQf.jpg",
+     1600,
+     8
+    ],
+    [
+     "/oCLl28UdGULprkb1Z1XLzUBxFwj.jpg",
+     1920,
+     6
+    ],
+    [
+     "/dYay1m6zUzmRhwIo672PMisW0l2.jpg",
+     1920,
+     5
+    ],
+    [
+     "/uwv2EGU6v6xewXfeiKbE22RFs4J.jpg",
+     1920,
+     4
+    ],
+    [
+     "/1RUjiMXZbaZMCcMFyGRRfcLQ6u.jpg",
+     1920,
+     4
+    ],
+    [
+     "/ihYOaSoQ4IPNhnxwwMPZAYprs3o.jpg",
+     1920,
+     4
+    ],
+    [
+     "/sPAqWNpqrTeH6p7PuXnpuwNZk7X.jpg",
+     1920,
+     4
+    ],
+    [
+     "/dNPVQeMAwao8Femh6wJvWRNcMaO.jpg",
+     1902,
+     3
+    ],
+    [
+     "/tbQjxqVLro4EvDfyRI6baWzSC3W.jpg",
+     3840,
+     3
+    ],
+    [
+     "/74ZvdO3QmhqTQbPIUZ5T83j3URs.jpg",
+     3840,
+     3
+    ],
+    [
+     "/xE28ZB604RLv2mxBk5tN5HwcrqJ.jpg",
+     2855,
+     2
+    ],
+    [
+     "/tD8CCCbEgJ0qTuW10wH5EJ5LvM4.jpg",
+     2855,
+     2
+    ],
+    [
+     "/yA1NvlJVl2LW7ZHe5iGHE9b8hjV.jpg",
+     2855,
+     2
+    ],
+    [
+     "/tjOeKHWtHdNkeDbk7BUh0R48FIy.jpg",
+     1920,
+     2
+    ],
+    [
+     "/bi2xGPaUzKA9g8ujrC5xoKeztgJ.jpg",
+     1920,
+     1
+    ],
+    [
+     "/gT4LkJsva18VipIfLlDwA5QvqU2.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rJw39MoRIeQ7iFIUqGjXirm5wZa.jpg",
+     1920,
+     1
+    ],
+    [
+     "/85qXiFygpymI8buXAKptI7LEii6.jpg",
+     1920,
+     1
+    ],
+    [
+     "/txpUzqWNgH6Wvbb1vXQc4xFr7Ih.jpg",
+     1920,
+     1
+    ],
+    [
+     "/7THtbQcrKggPi2hfK5zERn1VvRl.jpg",
+     1600,
+     1
+    ],
+    [
+     "/rj6ODeVLBZ6za5HbNuF6bPWwW3U.jpg",
+     1920,
+     1
+    ],
+    [
+     "/5xqkXdFoyD2f1R6n7qTiU98loqq.jpg",
+     1280,
+     1
+    ],
+    [
+     "/kxgXnS54kks3XObNlxXjOcAoFp7.jpg",
+     1280,
+     1
+    ],
+    [
+     "/4dUsip9fpImdVHYDFjlkEPE3Y1h.jpg",
+     1280,
+     1
+    ],
+    [
+     "/nhDtoLzUqnf8X6bfbHNHduS1GgR.jpg",
+     1280,
+     1
+    ],
+    [
+     "/ulvI8whVTw9s69YeFgcEm8GVaQw.jpg",
+     1920,
+     1
+    ],
+    [
+     "/seiYQfqrcADLnxG1yzllUKCApxm.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ixPCPfvVLqjDfGO2P70tjU5epkC.jpg",
+     1920,
+     1
+    ],
+    [
+     "/lK2bZA3qb8at8VbheW0oyPthf7f.jpg",
+     1920,
+     1
+    ],
+    [
+     "/e2b6XIZu8uolVqqX0yPn8Tg5UPA.jpg",
+     1920,
+     1
+    ],
+    [
+     "/hVyCTOgcSgwDDqpxkr5oEEtbqkz.jpg",
+     1920,
+     1
+    ],
+    [
+     "/3prH3LI37AHq9fua3fFMWAJ3MCl.jpg",
+     1280,
+     1
+    ],
+    [
+     "/ziwqEHv9aY9wF8NxLfD8yHIhHsM.jpg",
+     1280,
+     1
+    ],
+    [
+     "/cbW7IQkR4ByhQM45yOLITPyr72n.jpg",
+     1280,
+     1
+    ]
+   ]
+  },
+  "hurtlocker": {
+   "tmdb": 12162,
+   "titulo": "En tierra hostil",
+   "original": "The Hurt Locker",
+   "fecha": "2008-10-10",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2010-01-29T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sitges Film Festival",
+       "release_date": "2009-10-06T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 131,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Suspense",
+    "Bélica"
+   ],
+   "sinopsis": "En Irak, una unidad de élite de artificieros norteamericanos actúa en una caótica ciudad donde cualquier persona puede ser un enemigo y cualquier objeto, una bomba. El jefe del grupo, el sargento Thompson, muere en el transcurso de una misión y es sustituido por el impredecible y temerario sargento William James. Cuando falta poco para que la brigada sea relevada, el imprudente comportamiento de James hará que dos de sus subordinados, se planteen seriamente el riesgo que corren.",
+   "presupuesto": 15000000,
+   "taquilla": 49259766,
+   "direccion": [
+    "Barry Ackroyd",
+    "Kathryn Bigelow"
+   ],
+   "reparto": [
+    "Jeremy Renner",
+    "Anthony Mackie",
+    "Brian Geraghty",
+    "David Morse",
+    "Guy Pearce",
+    "Evangeline Lilly",
+    "Ralph Fiennes",
+    "Christian Camargo"
+   ],
+   "fondos": [
+    [
+     "/off0xgvtfHY82l3MC4mDpCk1APY.jpg",
+     1920,
+     11
+    ],
+    [
+     "/nKieVGBCZQfcylwO7mOMPaug8f2.jpg",
+     1920,
+     11
+    ],
+    [
+     "/9UAhRDffrWkOwxqzqAF6ls1iEZ8.jpg",
+     1400,
+     11
+    ],
+    [
+     "/8h0RjxaPOMNBEiEIBm1gw67BmeC.jpg",
+     1920,
+     9
+    ],
+    [
+     "/2JyZ4B3chQbHw94qbukCMNOaTSw.jpg",
+     1920,
+     5
+    ],
+    [
+     "/gfma5R65M5JaK96QUXACAYQBCO5.jpg",
+     1920,
+     5
+    ],
+    [
+     "/d8agH1BDDgCudlLHzTJ7q9VNkZL.jpg",
+     3840,
+     3
+    ],
+    [
+     "/lWtdt1grNvMubS2F5li8M52Y8cj.jpg",
+     2400,
+     3
+    ],
+    [
+     "/orbGNGTz9M7CzBg1gKlkMtJZmfB.jpg",
+     1280,
+     3
+    ],
+    [
+     "/5Fgou5i0l7BVLjI6eVVpy6ZsK98.jpg",
+     1920,
+     2
+    ],
+    [
+     "/9f8yRjegfZ91J9dG2SBbBsAVg5V.jpg",
+     1920,
+     2
+    ],
+    [
+     "/kdDETG2Z7E7jAj2Nm3nsf2qMHmw.jpg",
+     1280,
+     2
+    ],
+    [
+     "/x4Rre0mK6Q6BSuJjp5zW4xSkUEI.jpg",
+     3840,
+     2
+    ],
+    [
+     "/dHDKkiictMQ2QC2JOrvUOxR3Jbg.jpg",
+     3648,
+     1
+    ],
+    [
+     "/jHYNEehpg8bk3Z192wq8tJouNab.jpg",
+     3840,
+     1
+    ],
+    [
+     "/voYnjm4MU4nFJPA7zBxkpqHSrIV.jpg",
+     2048,
+     1
+    ],
+    [
+     "/grBTArOgIkpqdsY2QwdrKcumBuT.jpg",
+     1673,
+     1
+    ],
+    [
+     "/dpAaiiIgSxONz8yQDnmjg1J2Jue.jpg",
+     2048,
+     0
+    ],
+    [
+     "/hQJgFKf1BKnOl0o3GpxE4LmPHnq.jpg",
+     1280,
+     0
+    ],
+    [
+     "/z5YtKJucFI1OiDVF3PEiUkhZVp9.jpg",
+     1920,
+     0
+    ],
+    [
+     "/vfAc9pwHhAeyxq60oqSGuMSSxX8.jpg",
+     1920,
+     0
+    ],
+    [
+     "/tUd3I5hdBQIfkYtbbIJgTG6EZLX.jpg",
+     1920,
+     0
+    ],
+    [
+     "/sqZf2i4e0hEsc1MpHc890SI5QVb.jpg",
+     1920,
+     0
+    ],
+    [
+     "/7YlciK7YBL4J7xeFx4SEHDb2sE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/9Ef3YuQLa2hAOGVN9Q7dGwGPsIJ.jpg",
+     1920,
+     0
+    ],
+    [
+     "/1uh4lmWejZHLT4wXWbUZ8THTE4s.jpg",
+     1920,
+     0
+    ],
+    [
+     "/abH9uPRFJkruqjxR0vZSfs8mbj6.jpg",
+     1920,
+     0
+    ],
+    [
+     "/r2emW7pQkgi0zyvX9gbpqsXgcM3.jpg",
+     1920,
+     0
+    ],
+    [
+     "/2H2gDVuZWaZE1dIGvqvOXueZlpW.jpg",
+     1920,
+     0
+    ],
+    [
+     "/kGtQ62d9P53Mp3ay1Hgcfl2htf2.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "zerodark": {
+   "tmdb": 97630,
+   "titulo": "La noche más oscura (Zero Dark Thirty)",
+   "original": "Zero Dark Thirty",
+   "fecha": "2012-12-19",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2013-01-04T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 157,
+   "temporadas": [],
+   "generos": [
+    "Suspense",
+    "Drama"
+   ],
+   "sinopsis": "Tras varios años de investigación de la CIA, que incluyó torturas a prisioneros en Afganistán, y gracias sobre todo a la perserverancia y decisión de la agente especial Maya (Jessica Chastain), por fin el presidente Obama dio el visto bueno a la operación militar que acabó con la vida de Osama Bin Laden, líder de Al-Qaeda. El título, \"Zero Dark Thirty\", se refiere a la hora: las 00:30 de la madrugada del 2 de mayo de 2011, momento en que el comando SEAL de los marines penetró en la residencia de Bin Laden en Abbottabad, en Pakistán, para dar caza al hombre más buscado de la historia.",
+   "presupuesto": 40000000,
+   "taquilla": 132800000,
+   "direccion": [
+    "Kathryn Bigelow",
+    "Greig Fraser"
+   ],
+   "reparto": [
+    "Jessica Chastain",
+    "Jason Clarke",
+    "Joel Edgerton",
+    "Jennifer Ehle",
+    "Mark Strong",
+    "Kyle Chandler",
+    "Edgar Ramírez",
+    "James Gandolfini"
+   ],
+   "fondos": [
+    [
+     "/evPzxMacNWsjkUKQO4NXKe5Rl6a.jpg",
+     2300,
+     8
+    ],
+    [
+     "/9d2RSOBmA5k6sDQoOkuBxJ9Gf7h.jpg",
+     2800,
+     4
+    ],
+    [
+     "/4oyRpDiEipL7WZiwFjS3Apchdb1.jpg",
+     2400,
+     3
+    ],
+    [
+     "/zAugRwCIziWzJcwU7hsoLKrEpVD.jpg",
+     2500,
+     2
+    ],
+    [
+     "/bXOa3dOyRhUHsPeXQGBCK7SOA4e.jpg",
+     3000,
+     2
+    ],
+    [
+     "/u8x6y7ymg8UF8cCmV3WAuuz1rUl.jpg",
+     3000,
+     2
+    ],
+    [
+     "/tQOg1IhUeCF4H0aOoxWxaGaBC47.jpg",
+     3840,
+     2
+    ],
+    [
+     "/6lDCSxbht0i3R1z191t3zaSKKAN.jpg",
+     1920,
+     1
+    ],
+    [
+     "/pSnknmnxuq4ZexQ8dtf3s53YkPo.jpg",
+     2800,
+     1
+    ],
+    [
+     "/aiPOvgpdyTQHz7WAR33BJlS2LHs.jpg",
+     1440,
+     1
+    ],
+    [
+     "/wYUk85E44VPbgPQRHk3OF3q885A.jpg",
+     2800,
+     0
+    ],
+    [
+     "/lDdgPNLZa8FYDVen8Nc0oM7sxDg.jpg",
+     1920,
+     0
+    ],
+    [
+     "/Twdj43TnJlW4hFKVvYNy9i6I5F.jpg",
+     1280,
+     0
+    ],
+    [
+     "/d3vEnPMiXpnvMGmDDHvXEZy9uox.jpg",
+     1280,
+     0
+    ],
+    [
+     "/zY2vViPxQK4FVxEktduXvMQuGcf.jpg",
+     1937,
+     0
+    ],
+    [
+     "/jfM42UcymFNLcHpdE4xxHZbQOSA.jpg",
+     2048,
+     0
+    ],
+    [
+     "/iAFGyPjD9AfIo8gfKMPRZt4MOFC.jpg",
+     1280,
+     0
+    ],
+    [
+     "/vgdXvLHuGuGpf2Lal63XwrEvUnl.jpg",
+     2048,
+     0
+    ],
+    [
+     "/cpHBYCQSBHf0BpjYWgdJ6dBL0x2.jpg",
+     1844,
+     0
+    ],
+    [
+     "/ynMllW5Cskaq0HBgkVJ5KNIixtm.jpg",
+     1844,
+     0
+    ],
+    [
+     "/3reEw9iZdgKiIfapjSRqhv0gU4i.jpg",
+     3840,
+     0
+    ],
+    [
+     "/5xjIrFVFC2GqsY84zTmFKfI2a4B.jpg",
+     1844,
+     0
+    ],
+    [
+     "/2rZmE314ZnjB5mv1vsRb3H5mzzP.jpg",
+     1840,
+     0
+    ],
+    [
+     "/2dAKvj94WLj3iK6PmoMwr4uB6AX.jpg",
+     1844,
+     0
+    ],
+    [
+     "/wue75bX1AJZBRxDA33q61Rxb8pZ.jpg",
+     1844,
+     0
+    ],
+    [
+     "/7U3kzsQxa0BRBVQFGcLUgkNpUSw.jpg",
+     1844,
+     0
+    ],
+    [
+     "/ep7YjiIRqO52oAzRsnW9pOmhfLM.jpg",
+     1844,
+     0
+    ],
+    [
+     "/r8DkZ55uMXDSyH1cP0OSgXdigQb.jpg",
+     1845,
+     0
+    ],
+    [
+     "/o49VPgj5ozFhwyFk0YKnERIlU9P.jpg",
+     3840,
+     0
+    ],
+    [
+     "/a2ixVH8uDxi0FOB9MsP9Bu5HxXT.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tIv35pdc5uppOxR02uysccPh8HV.jpg",
+     3840,
+     0
+    ],
+    [
+     "/e5jAIkSvuUSCRM9XRRksMNchkX3.jpg",
+     3840,
+     0
+    ],
+    [
+     "/ysGFMbUEntmk9OD2MnJkDE0EsWf.jpg",
+     3840,
+     0
+    ],
+    [
+     "/QrrW1q6TNw26vUkJybOEZljaKV.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7N8wSUSNbq6sFkpn1aGZIRdRgPK.jpg",
+     3840,
+     0
+    ],
+    [
+     "/v5PdfVxqqdjQ2sKCkWavHpW3Koq.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "dynamite": {
+   "tmdb": 1290159,
+   "titulo": "Una casa llena de dinamita",
+   "original": "A House of Dynamite",
+   "fecha": "2025-10-02",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Netflix",
+       "release_date": "2025-10-24T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 112,
+   "temporadas": [],
+   "generos": [
+    "Suspense"
+   ],
+   "sinopsis": "Cuando un misil de origen no identificado es lanzado desde mitad del océano Pacífico en dirección a Estados Unidos, la Casa Blanca comienza una carrera contrarreloj para determinar quién es el responsable y cómo actuar en respuesta.",
+   "presupuesto": 0,
+   "taquilla": 181125,
+   "direccion": [
+    "Kathryn Bigelow",
+    "Barry Ackroyd"
+   ],
+   "reparto": [
+    "Idris Elba",
+    "Rebecca Ferguson",
+    "Gabriel Basso",
+    "Jared Harris",
+    "Tracy Letts",
+    "Anthony Ramos",
+    "Moses Ingram",
+    "Jonah Hauer-King"
+   ],
+   "fondos": [
+    [
+     "/unohAbSOUuSIUFznzqDZGLN9pIR.jpg",
+     3840,
+     15
+    ],
+    [
+     "/7Wozg3sJBa4BscLGh2OPWQnq73a.jpg",
+     3840,
+     14
+    ],
+    [
+     "/5SVRVwBfHCIkffiq0MmbdvnHWSz.jpg",
+     2048,
+     12
+    ],
+    [
+     "/lI0G6wPKIcthPaY0x4vCuY6JeSW.jpg",
+     3840,
+     10
+    ],
+    [
+     "/nltdNQIuApsuNuVxGj3r9F1HZc.jpg",
+     3840,
+     5
+    ],
+    [
+     "/fYrUwD19VAkUlG2Cuy5Ll77vlXc.jpg",
+     3840,
+     4
+    ],
+    [
+     "/cTGWi5M1QibDIhnpNVemgIPdnHE.jpg",
+     3840,
+     4
+    ],
+    [
+     "/xViUA1kfaLpsv5JRp9PFk5AeZKl.jpg",
+     3840,
+     3
+    ],
+    [
+     "/nwSsfO5MbRNVK9hqKrL1f3iEgi7.jpg",
+     3840,
+     3
+    ],
+    [
+     "/ebxkx9lo6rmLwchVYjAc9Td3xXX.jpg",
+     3840,
+     3
+    ],
+    [
+     "/c7ePh8VvzEL5sS6KYxKAhW8n66j.jpg",
+     3840,
+     3
+    ],
+    [
+     "/7upJL70RQ9WdxJZSedhvlSEgDCZ.jpg",
+     3164,
+     2
+    ],
+    [
+     "/m18dTWlGevDwrvADWyOHSekK9T8.jpg",
+     1920,
+     0
+    ],
+    [
+     "/vKxcYwjl3B8uigKZCwpijZe1jwW.jpg",
+     1920,
+     0
+    ],
+    [
+     "/wq5P4dx6tf6AZXK4jHjQ2rP4Jd9.jpg",
+     1920,
+     0
+    ],
+    [
+     "/eHOccDswbu3I0lQSQzc7JzI9U2d.jpg",
+     2048,
+     0
+    ],
+    [
+     "/ol72vAq4PZzABEiZxprGm9RLVJI.jpg",
+     2048,
+     0
+    ],
+    [
+     "/mEUiXllT3Z9KBoxq4tMkbMylMlA.jpg",
+     3840,
+     0
+    ]
+   ]
+  }
+ }
+}
