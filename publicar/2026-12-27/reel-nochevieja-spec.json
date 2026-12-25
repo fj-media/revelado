@@ -1,0 +1,9 @@
+{"out":"salida/reel-nochevieja.mp4","ficha":"NOCHEVIEJA EN EL CINE","animo":"calido","semilla":5,
+"intro":{"img":"https://image.tmdb.org/t/p/original/lPvwp0esgdnb6L7ypTbgwhhAMxz.jpg","fx":0.5,"titulo":"Cinco películas con Nochevieja dentro","sub":"para ir calentando el 31"},
+"items":[
+{"n":1,"img":"https://image.tmdb.org/t/p/original/2rmXdf8H3y4KXRRQNvFd7Tr82Ah.jpg","fx":0.8,"titulo":"El padrino II","datos":"1974 · FRANCIS FORD COPPOLA","texto":"La Nochevieja de 1958 en La Habana, la noche en que cae Batista."},
+{"n":2,"img":"https://image.tmdb.org/t/p/original/5kodTQoVldSYWygfjpQntlfrl0v.jpg","fx":0.92,"titulo":"La aventura del Poseidón","datos":"1972 · RONALD NEAME","texto":"Un trasatlántico brinda por el año nuevo y, a medianoche, llega la ola."},
+{"n":3,"img":"https://image.tmdb.org/t/p/original/3FO1kbQmRlU1H6Kmn7sTfmd7mw9.jpg","fx":0.5,"titulo":"Entre pillos anda el juego","datos":"1983 · JOHN LANDIS","texto":"Empieza en Navidad y llega hasta una fiesta de Fin de Año en un tren."},
+{"n":4,"img":"https://image.tmdb.org/t/p/original/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg","fx":0.5,"titulo":"Cuando Harry encontró a Sally","datos":"1989 · ROB REINER","texto":"Doce años, varias Nocheviejas y la pregunta de siempre: ¿pueden ser amigos?"},
+{"n":5,"img":"https://image.tmdb.org/t/p/original/8yg12bTQwhKbXsOcENxmKHSK7R.jpg","fx":0.45,"titulo":"Días extraños","datos":"1995 · KATHRYN BIGELOW","texto":"Los Ángeles, 31 de diciembre de 1999: la cuenta atrás hacia el año 2000."}],
+"cierre":{"img":"https://image.tmdb.org/t/p/original/59OA7TXbTuByjhTxItdlEjNlu8K.jpg","fx":0.5,"titulo":"¿Cuál pones el 31?","sub":"Guárdala para Nochevieja"}}
