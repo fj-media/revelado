@@ -1,0 +1,2656 @@
+{
+ "titulos": {
+  "odisea": {
+   "tmdb": 1368337,
+   "titulo": "La Odisea",
+   "original": "The Odyssey",
+   "fecha": "2026-07-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-07-17T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 173,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Acción",
+    "Fantasía"
+   ],
+   "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+   "presupuesto": 250000000,
+   "taquilla": 1812328310,
+   "direccion": [
+    "Christopher Nolan",
+    "Hoyte van Hoytema"
+   ],
+   "reparto": [
+    "Matt Damon",
+    "Tom Holland",
+    "Anne Hathaway",
+    "Robert Pattinson",
+    "Himesh Patel",
+    "Charlize Theron",
+    "John Leguizamo",
+    "Travis Scott"
+   ],
+   "fondos": [
+    [
+     "/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg",
+     3840,
+     63
+    ],
+    [
+     "/kGCOfQpITTI0rKzrVMRGOFteszf.jpg",
+     1920,
+     44
+    ],
+    [
+     "/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg",
+     3840,
+     32
+    ],
+    [
+     "/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+     3840,
+     28
+    ],
+    [
+     "/aHhnEpZecgqayljvJCpLyWiPiCc.jpg",
+     3840,
+     26
+    ],
+    [
+     "/njbjSn2ihutJD1lNeM4jAmeDkG9.jpg",
+     3840,
+     24
+    ],
+    [
+     "/iuylzRSllrGn7YB322kwKoOVMcq.jpg",
+     3840,
+     19
+    ],
+    [
+     "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+     2848,
+     17
+    ],
+    [
+     "/tJCiDpFbxhNq3EiWOtglcRvaawj.jpg",
+     3840,
+     14
+    ],
+    [
+     "/c7jGsSvjYRbgGLXbDN8D1v0eJvP.jpg",
+     3437,
+     11
+    ],
+    [
+     "/8tNP1WGKOMKztVQzbM3gI85zl14.jpg",
+     3800,
+     6
+    ],
+    [
+     "/nAL3rbGC5DHDRWQE8sRqaqNGWCg.jpg",
+     3840,
+     6
+    ],
+    [
+     "/x6PPJZgfkjwsthCEZUUPjbIIe5X.jpg",
+     3840,
+     5
+    ],
+    [
+     "/puw8F1pRuPWC1aOsO1DmSbtbc50.jpg",
+     2946,
+     5
+    ],
+    [
+     "/Ak1aw1KWQeeQolPBu7OiVJYIsU6.jpg",
+     3840,
+     5
+    ],
+    [
+     "/6hNP6m3UOk5IHEr3AVq5Z4HJuUw.jpg",
+     2048,
+     4
+    ],
+    [
+     "/ssKd800gU5Xnpy1KBt7Vz2yzaBz.jpg",
+     2848,
+     4
+    ],
+    [
+     "/9FrLPnd2pY0ZpB83wazpp3vywuF.jpg",
+     3840,
+     4
+    ],
+    [
+     "/452klCrCItZhlpCXU3NEclvnX3n.jpg",
+     3840,
+     4
+    ],
+    [
+     "/A5ESRMYDacBtiuyXJFWfJOG53CJ.jpg",
+     3840,
+     4
+    ],
+    [
+     "/cNJeBcLuzBOZNajt4VDyYQWPKKI.jpg",
+     3840,
+     4
+    ],
+    [
+     "/5yW5IHML0G4JCFTf9gvBvEX7NCF.jpg",
+     1920,
+     4
+    ],
+    [
+     "/1IGFZvzuEfo2xCr3Wd3drsYmyP8.jpg",
+     3840,
+     3
+    ],
+    [
+     "/m9uyjFJZAjfhnve1mynJGVYA6Rm.jpg",
+     3840,
+     3
+    ],
+    [
+     "/8ehn7khEFkKWJtxyeQlaIddhy1t.jpg",
+     2000,
+     3
+    ],
+    [
+     "/mcqARy8IQZdEKgbsjFIujD9c4cN.jpg",
+     3840,
+     3
+    ],
+    [
+     "/oElF4b7h1ZJStw6MFlHYEOtQeHS.jpg",
+     2800,
+     3
+    ],
+    [
+     "/gTZya6zdEwwLd0rfnrdeNNVt5WE.jpg",
+     1920,
+     3
+    ],
+    [
+     "/min3RDzQEykmPRF7ICyeNfwuvsc.jpg",
+     1920,
+     3
+    ],
+    [
+     "/1ilYEPVkyFy4LZhMWsDQirjscDa.jpg",
+     1920,
+     3
+    ],
+    [
+     "/w6AGqSglzquIqsKbYDNeWNMnFeq.jpg",
+     2289,
+     3
+    ],
+    [
+     "/7Zwuam5U5QRy5Rk1OCsBg63XrpY.jpg",
+     3840,
+     2
+    ],
+    [
+     "/wRWFZtVMqzIt7nfsksV1DGS9ofX.jpg",
+     2848,
+     2
+    ],
+    [
+     "/23f4fb9Onhym4D7ZeQoPbnez0L3.jpg",
+     3840,
+     2
+    ],
+    [
+     "/qWgSxAQdfgTxpEzE5CNzO84j8cf.jpg",
+     3840,
+     2
+    ],
+    [
+     "/weZCJ44q2bTEyvC1SfU0GANua49.jpg",
+     1564,
+     2
+    ]
+   ]
+  },
+  "bolanegra": {
+   "tmdb": 1422041,
+   "titulo": "La bola negra",
+   "original": "La bola negra",
+   "fecha": "2026-09-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-09-25T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastian International Film Festival",
+       "release_date": "2026-09-19T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "International Social Film Festival of Catalonia",
+       "release_date": "2026-10-31T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sevilla European Film Festival",
+       "release_date": "2026-11-10T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Movistar+",
+       "release_date": "2027-01-01T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 159,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Bélica"
+   ],
+   "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+   "presupuesto": 17000000,
+   "taquilla": 53950116,
+   "direccion": [
+    "Javier Ambrossi",
+    "Javier Calvo",
+    "Gris Jordana"
+   ],
+   "reparto": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Lola Dueñas",
+    "Penélope Cruz",
+    "Glenn Close",
+    "Julio Torres"
+   ],
+   "fondos": [
+    [
+     "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+     3000,
+     20
+    ],
+    [
+     "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+     2048,
+     18
+    ],
+    [
+     "/8TzXngI47d60TFnM5i91PAlXdKo.jpg",
+     3840,
+     7
+    ],
+    [
+     "/3pU1CGpgpiez1S1xVFEoxUBW52T.jpg",
+     3520,
+     6
+    ],
+    [
+     "/g7NjHHMtNfuhRKBbo8fSFhsJepl.jpg",
+     3840,
+     5
+    ],
+    [
+     "/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg",
+     1920,
+     4
+    ],
+    [
+     "/lhjjaFaPuACmqyIIM6uEKZFisXG.jpg",
+     3840,
+     3
+    ],
+    [
+     "/9eAUFx2JjVZ6BGkBzYhVYFgPw9B.jpg",
+     3840,
+     3
+    ],
+    [
+     "/8xXyZlq2VfDFYifKthbID5gvUeT.jpg",
+     3520,
+     3
+    ],
+    [
+     "/8nDHpgqVjFrpIw75OJvSENOQhY.jpg",
+     3840,
+     3
+    ],
+    [
+     "/xceDhTL3Swle7k7Z8f6cXOpHEVT.jpg",
+     3840,
+     2
+    ],
+    [
+     "/8eio4c1fJ4O57aNkxgqCIgWdXen.jpg",
+     3840,
+     2
+    ],
+    [
+     "/hVn6r7Fvm43v2QRnLbuqD8mIPML.jpg",
+     1280,
+     2
+    ],
+    [
+     "/t9Ya9subBogh06YljjfJyY0RAY4.jpg",
+     2560,
+     2
+    ],
+    [
+     "/qzHXqn4zCTlXM7nLMxONinCtbL8.jpg",
+     3687,
+     1
+    ],
+    [
+     "/nA0bMFS66n4Eac76dF7DiapH3eL.jpg",
+     2560,
+     1
+    ],
+    [
+     "/2Op9yZhuYPIFTWeS7R9vV6bxWLq.jpg",
+     1561,
+     1
+    ],
+    [
+     "/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+     3840,
+     1
+    ],
+    [
+     "/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2wPqdv3OtARaiXyZelnWvXVI2Bc.jpg",
+     3840,
+     1
+    ],
+    [
+     "/wY0OR5RfWZGNEJxzyk1kvonz7xT.jpg",
+     3840,
+     1
+    ],
+    [
+     "/yiKXE2hLuhe5RTDyqUUJBkWgjVr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/i7ov4AlyIY0xkDEjRcZzhb2QgQS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/kOOmtdsUgRzkWmXJufLvoBzLp7q.jpg",
+     3840,
+     1
+    ],
+    [
+     "/eQLokV0zAaj9lUdytbgraSvf6lb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/8Pk58eQj9wgyInmleu94Ml7IJBf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cbth5V1JfdsUqzdhyC7NJqi7wmB.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2U9hGpu1eoHTPXlsc3KMZ97qLIf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/e8dKZO3hoh46CvAn3vEvQXhfqGb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/6fveSIgvCWsikGXOoJCmbaz2VFh.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bIEQxNBmAlBLnUlgiuqrv5a4ufr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cHgIA1mN8sqmCjaVRrzxTxp33JS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/rjdZc642Y2EW5meuOV1Co8CUcnz.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2PW4Jt174Gw3Sdtwiriw81HLqE8.jpg",
+     3840,
+     1
+    ],
+    [
+     "/9sS9XtB0OZNrYCxxnys6axzgLby.jpg",
+     3840,
+     1
+    ]
+   ]
+  },
+  "invitacion": {
+   "tmdb": 950028,
+   "titulo": "La invitación",
+   "original": "The Invite",
+   "fecha": "2026-06-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-10-16T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 107,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "Una pareja invita a los vecinos a su casa, lo que desencadena una velada llena de giros inesperados, revelando emociones profundamente reprimidas y una sexualidad inexplorada en esta historia que explora las complejidades de las relaciones de hoy en día.",
+   "presupuesto": 12000000,
+   "taquilla": 55505476,
+   "direccion": [
+    "Olivia Wilde",
+    "Adam Newport-Berra"
+   ],
+   "reparto": [
+    "Olivia Wilde",
+    "Seth Rogen",
+    "Penélope Cruz",
+    "Edward Norton"
+   ],
+   "fondos": [
+    [
+     "/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
+     3840,
+     13
+    ],
+    [
+     "/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+     3840,
+     11
+    ],
+    [
+     "/ifOExsweHnEn5j1e76wo3p86Cqd.jpg",
+     3840,
+     6
+    ],
+    [
+     "/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
+     3840,
+     5
+    ],
+    [
+     "/kLA1GqiOEyVgXxgNqLoCr7bYcqu.jpg",
+     3840,
+     5
+    ],
+    [
+     "/5OnUwYqHyr70P0p5g1jqN7jAltA.jpg",
+     2047,
+     3
+    ],
+    [
+     "/9DDQmfhXqiDYFsWa1T6V2omBuE8.jpg",
+     3840,
+     2
+    ],
+    [
+     "/25PFe4nByh8qc9YPZ79YcUhrLiS.jpg",
+     3840,
+     2
+    ],
+    [
+     "/1vqqEnesuTb8BqHvG85OLaSB8mY.jpg",
+     3840,
+     2
+    ],
+    [
+     "/x7yNHOf5yOmY5idxJhBQ11DFhsL.jpg",
+     3840,
+     2
+    ],
+    [
+     "/himaDr6YFEfswFOJrvCOsv6fQz0.jpg",
+     3840,
+     2
+    ],
+    [
+     "/h3c3SPAzj3j7rNypVd3uuUQ0uEt.jpg",
+     2000,
+     2
+    ],
+    [
+     "/lZ8Fntj0JFQut9eQV0vEaUTr7jP.jpg",
+     1300,
+     2
+    ],
+    [
+     "/8MKAsvQSYFGNH0NdH57Ra3G0KIx.jpg",
+     3840,
+     0
+    ],
+    [
+     "/rF3lERPPOKXQ3JxYvndqiOwuWEA.jpg",
+     3840,
+     0
+    ],
+    [
+     "/vreeyExhSi6Z7IIrrGPWe9RlHxP.jpg",
+     3840,
+     0
+    ],
+    [
+     "/hGujmqWjh6Z1L1vr72j5i76AnaF.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7f7s2iiLiEKmgKR4IY6dMgWIXm9.jpg",
+     3840,
+     0
+    ],
+    [
+     "/q7VARdxATM03on6i44TsFBgPjOD.jpg",
+     3840,
+     0
+    ],
+    [
+     "/dycHiSoMbHoj5cLmeAEJLY2RymO.jpg",
+     3840,
+     0
+    ],
+    [
+     "/fg8iS7Sf36HDxCPDmlUuo36O6vz.jpg",
+     3840,
+     0
+    ],
+    [
+     "/eAxBzjKwbUkN2h4eLaXgrZrcUZC.jpg",
+     3840,
+     0
+    ],
+    [
+     "/yHStSD1GmY0S5Yp2r3ddZ59OdVa.jpg",
+     1840,
+     0
+    ],
+    [
+     "/sRjH8NdpEHHxVZpqGpzFRBrEVPA.jpg",
+     1846,
+     0
+    ],
+    [
+     "/fuISi5QCYKhtiOMU6TI4TPjg2nS.jpg",
+     1920,
+     0
+    ],
+    [
+     "/vgCAcXp7z6DiEx5q9VZFMBipT67.jpg",
+     1920,
+     0
+    ],
+    [
+     "/xu1mUzHW2ELKUFCbCbsdp2kJoPb.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mVAgn0M2CSpm6wIkvehJK1DLumk.jpg",
+     1920,
+     0
+    ],
+    [
+     "/bOx0dCv7KC8oeqIuT8z0pbqHNZM.jpg",
+     1922,
+     0
+    ],
+    [
+     "/hh9glbPl0tTe1aiLubbgOEJJALq.jpg",
+     1920,
+     0
+    ],
+    [
+     "/xd9H6E6zoDXyPReINEZaHQGjPml.jpg",
+     1849,
+     0
+    ],
+    [
+     "/9audSfDcnI4hgOttjExQiuSo58C.jpg",
+     1849,
+     0
+    ],
+    [
+     "/p9Q1OS4hxxXqe8xTztcTGWdXt6I.jpg",
+     1849,
+     0
+    ],
+    [
+     "/srhwsdmGz3kkq6nugBDYJ8J3UQS.jpg",
+     1849,
+     0
+    ],
+    [
+     "/2nlPDHYN5yG7WyoBiwDVpi83TEq.jpg",
+     1849,
+     0
+    ],
+    [
+     "/bC9Yh50eyQZNJvoyOImaMDWuWq2.jpg",
+     1849,
+     0
+    ]
+   ]
+  },
+  "capefear": {
+   "tmdb": 277439,
+   "titulo": "Cape Fear",
+   "original": "Cape Fear",
+   "fecha": "2026-06-04",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     10,
+     "2026-06-04"
+    ]
+   ],
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "sinopsis": "El caos se cierne sobre una pareja de abogados felizmente casados cuando un famoso asesino de su pasado sale de la cárcel.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Nick Antosca"
+   ],
+   "reparto": [
+    "Amy Adams",
+    "Javier Bardem",
+    "Patrick Wilson",
+    "Joe Anders",
+    "Lily Collias",
+    "Malia Pyles",
+    "CCH Pounder"
+   ],
+   "fondos": [
+    [
+     "/rvMmQj3nMZbJmoW6QrzU0nq9Xky.jpg",
+     3723,
+     11
+    ],
+    [
+     "/dz7p0quExY3L8R4aPj2QJUVhp74.jpg",
+     3840,
+     10
+    ],
+    [
+     "/maOzDEEudq82nN9lRTumrGo9MvJ.jpg",
+     3840,
+     9
+    ],
+    [
+     "/cl5Rs0z5Il3KHUJfOtDJs2N8Cb.jpg",
+     3840,
+     8
+    ],
+    [
+     "/xkpcjfDU2fn7R4hOXuHOA1aS81c.jpg",
+     3840,
+     3
+    ],
+    [
+     "/67d7dSnCeGxjbyCXn7giFtjPN2k.jpg",
+     3840,
+     2
+    ],
+    [
+     "/gjbdE4FsBwIvYdicVIpCOTdes5H.jpg",
+     3840,
+     2
+    ],
+    [
+     "/xoppdVaFlw1ElInZeWcEk4Y1Lqo.jpg",
+     3840,
+     2
+    ],
+    [
+     "/mrS7wdmfaz3Q7BYVcH4a0YFWwnC.jpg",
+     3840,
+     2
+    ],
+    [
+     "/clOh16tUxFzAlv4CWm8u4DtEED7.jpg",
+     3840,
+     1
+    ],
+    [
+     "/qHI1AqEREKyooF7EBf8Ce21Gjch.jpg",
+     3840,
+     0
+    ],
+    [
+     "/iUaocpP4BnJQbekVdsINAnjJpgb.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tEgLEETHo8IceIgwVasVYHGQzCI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/iuY88mibabYr1MkNpTGAXO2IdE9.jpg",
+     3000,
+     0
+    ],
+    [
+     "/ugQPIkipTt3UUec3s8NuiDTmUJ4.jpg",
+     2877,
+     0
+    ]
+   ]
+  },
+  "dune3": {
+   "tmdb": 1170608,
+   "titulo": "Dune: Parte tres",
+   "original": "Dune: Part Three",
+   "fecha": "2026-12-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-12-18T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 150,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Drama",
+    "Acción"
+   ],
+   "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+   "presupuesto": 250000000,
+   "taquilla": 214672876,
+   "direccion": [
+    "Denis Villeneuve",
+    "Linus Sandgren"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Anya Taylor-Joy",
+    "Robert Pattinson",
+    "Dave Whitehead",
+    "Ida Brooke"
+   ],
+   "fondos": [
+    [
+     "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+     3840,
+     26
+    ],
+    [
+     "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+     3840,
+     10
+    ],
+    [
+     "/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+     3840,
+     8
+    ],
+    [
+     "/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+     3840,
+     7
+    ],
+    [
+     "/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
+     3840,
+     7
+    ],
+    [
+     "/5poP982Y3huFTkjJsJAq6MBQs5k.jpg",
+     3840,
+     6
+    ],
+    [
+     "/whWksgptfe5RkPhPRf0n9v3U5ES.jpg",
+     3840,
+     4
+    ],
+    [
+     "/8WPS8nJ2W87NbDnmZSQzZq2mP9d.jpg",
+     3079,
+     4
+    ],
+    [
+     "/pYSYw1r4WiwHa0IDol5MwpiKX1M.jpg",
+     3840,
+     4
+    ],
+    [
+     "/bb4L5l8eAs6LMkaGweACg7w9on3.jpg",
+     3840,
+     3
+    ],
+    [
+     "/5BwQuI2RAXYZnwRrPlEjJbfuBr8.jpg",
+     3840,
+     3
+    ],
+    [
+     "/vpJamXTiH3KE5wMkTkHPYeNNq31.jpg",
+     3100,
+     2
+    ],
+    [
+     "/5jnVGQXsc0oXLlWD9q6KuwacWQ2.jpg",
+     3840,
+     2
+    ],
+    [
+     "/eH7ZI19sXrzvHogSvjJF1YTAl89.jpg",
+     2427,
+     2
+    ],
+    [
+     "/66nzK1y2yYTfV2NF5XaUiswZaGI.jpg",
+     3840,
+     2
+    ],
+    [
+     "/2Z2ABI0vlE678xu8B8g0h81AK5x.jpg",
+     3840,
+     2
+    ],
+    [
+     "/v9jKFPvKM9Rr8iUXqjst8Jbi0Vm.jpg",
+     3840,
+     2
+    ],
+    [
+     "/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
+     3840,
+     1
+    ],
+    [
+     "/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
+     3100,
+     1
+    ],
+    [
+     "/9z70zz43UCvP7QpCt7IfexKJwuv.jpg",
+     3090,
+     1
+    ],
+    [
+     "/h7DKstNedRrnJn1CVGQID7WEZKy.jpg",
+     2700,
+     1
+    ],
+    [
+     "/eRTve1oMUT3Ofo5Cwi34cAUuUKI.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2zpKCcqC0oBsxPK8CxmIgyB7Hcw.jpg",
+     1782,
+     1
+    ],
+    [
+     "/ukVtgHiv5h5yUHv1vrtMpbqvtA5.jpg",
+     3840,
+     1
+    ],
+    [
+     "/nwxUvcPuqIBHx6Gg0W7F55kGuOr.jpg",
+     1650,
+     1
+    ],
+    [
+     "/1cxzpqTYfHFgsheowsxbijkPnq8.jpg",
+     3840,
+     1
+    ],
+    [
+     "/8kJh7hKaFZ5wuGo35aaztBgtFev.jpg",
+     3079,
+     1
+    ],
+    [
+     "/v6RwEjN4KjGnXSXlYDdwQkdZQY5.jpg",
+     3840,
+     1
+    ],
+    [
+     "/yUym88FmphljafwahOgpXmJ1D1y.jpg",
+     3100,
+     1
+    ],
+    [
+     "/kCIBKrDkUGvGql8GmPVL6jsih0d.jpg",
+     3089,
+     0
+    ],
+    [
+     "/xa3KtJhfb77GqKS7EtA0LAzImRr.jpg",
+     1280,
+     0
+    ],
+    [
+     "/eeNmse5QtwvN7wd63cVvlpde3OI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/u4OGE3bhFMI9UzFgCf4OtOwwx3A.jpg",
+     3840,
+     0
+    ],
+    [
+     "/gk7cvLhjY0H5cIDmY4jDw8UaRo9.jpg",
+     3840,
+     0
+    ],
+    [
+     "/4hMaJ3TIj0VVn66sAKQTnzu1J1.jpg",
+     3840,
+     0
+    ],
+    [
+     "/f8T9vDVv73fquHYqzHKO3xqUPt8.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "hailmary": {
+   "tmdb": 687163,
+   "titulo": "Proyecto Salvación",
+   "original": "Project Hail Mary",
+   "fecha": "2026-03-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-03-27T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 156,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Aventura",
+    "Comedia"
+   ],
+   "sinopsis": "El profesor de ciencias Ryland Grace se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.",
+   "presupuesto": 200000000,
+   "taquilla": 684639091,
+   "direccion": [
+    "Greig Fraser",
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "reparto": [
+    "Ryan Gosling",
+    "Sandra Hüller",
+    "James Ortiz",
+    "Lionel Boyce",
+    "Milana Vayntrub",
+    "Ken Leung",
+    "Priya Kansara",
+    "Mia Soteriou"
+   ],
+   "fondos": [
+    [
+     "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+     3840,
+     57
+    ],
+    [
+     "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+     3840,
+     53
+    ],
+    [
+     "/o2xLxY1LdwBMsrGD9hjIaOrIQm6.jpg",
+     1920,
+     43
+    ],
+    [
+     "/qL4dBGLkWOVP5vImN7EEoqJQYd8.jpg",
+     3840,
+     30
+    ],
+    [
+     "/ckgitpsGKUFVO8yHinQdKSSyrFC.jpg",
+     3840,
+     26
+    ],
+    [
+     "/oTVKcphHfE5MmQPx1pY79SLODJv.jpg",
+     1920,
+     20
+    ],
+    [
+     "/afHAM9qOTmrVDeaLIU7zfssotUY.jpg",
+     2277,
+     17
+    ],
+    [
+     "/y8vQKqARUYPktoQTp1kLuHqBZkh.jpg",
+     3840,
+     14
+    ],
+    [
+     "/xQRNN12LePQqqIbhP6xP5X212HG.jpg",
+     2560,
+     11
+    ],
+    [
+     "/xNJZ4LdQlKpkWFBaV4kEZhn9nJ6.jpg",
+     1920,
+     6
+    ],
+    [
+     "/t1v0zTDeWrzFmRdr2JqijtVcRUl.jpg",
+     1920,
+     6
+    ],
+    [
+     "/nVZRInwP8xI7fc3ty87Vf4x7MGe.jpg",
+     1920,
+     6
+    ],
+    [
+     "/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+     1920,
+     5
+    ],
+    [
+     "/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
+     1920,
+     5
+    ],
+    [
+     "/qjLiHYCzCfgqeyZlcKKNHk1eLHa.jpg",
+     1920,
+     5
+    ],
+    [
+     "/vavzONh41fx7RC6OghpbPLdf2nd.jpg",
+     1920,
+     5
+    ],
+    [
+     "/3xj47iVUVzfA9Bji8lMgvk3aDk6.jpg",
+     1920,
+     5
+    ],
+    [
+     "/ignr9C0hv1iMLDUWrX90lM6Bkmk.jpg",
+     3840,
+     5
+    ],
+    [
+     "/suyAg5Fd5fquoA1oTdvc81Qcf5z.jpg",
+     1920,
+     4
+    ],
+    [
+     "/9ZwdSScaBTb59JV9RS50jtVknDX.jpg",
+     3840,
+     4
+    ],
+    [
+     "/qQ08Gp7Dlq1FXlJ7uzfBVJdZNhX.jpg",
+     3840,
+     4
+    ],
+    [
+     "/jKJwR2xyiyk7T2M2KQRsky9HP7v.jpg",
+     3840,
+     4
+    ],
+    [
+     "/hbVIvhAAEZGLyoRhmcvmsb8jgOB.jpg",
+     3840,
+     4
+    ],
+    [
+     "/4pFmWMajKYinuIJ7aZjojg07WJl.jpg",
+     1920,
+     4
+    ],
+    [
+     "/yEK3PNNc47Y5dKYwQ0XDwJV1ISH.jpg",
+     3840,
+     4
+    ],
+    [
+     "/uVMd5ZTnyLbXTne5qncZCi5wc9l.jpg",
+     3840,
+     3
+    ],
+    [
+     "/GMatG3UgRIEZ2rx7WopgnAby7U.jpg",
+     3840,
+     3
+    ],
+    [
+     "/umtXaHDmICqfgoQGghx11Y3sSCW.jpg",
+     3000,
+     3
+    ],
+    [
+     "/l9BolIyfUEgCzFLtZcijdqSrCDa.jpg",
+     1672,
+     3
+    ],
+    [
+     "/qzJmCgyRqbari5kt756quzeA3wn.jpg",
+     1920,
+     3
+    ],
+    [
+     "/yCXKNBE6fuLX8sc5uqXbXw1bAkK.jpg",
+     3840,
+     3
+    ],
+    [
+     "/hImAttpvlZrNIcLcuLfhMgJhfbq.jpg",
+     3840,
+     3
+    ],
+    [
+     "/iDC2OqlykAJQUTcWM5hMJvvF98a.jpg",
+     3840,
+     3
+    ],
+    [
+     "/xWMqly63TSpt3iTgPxcPL0Dl3fu.jpg",
+     1920,
+     3
+    ],
+    [
+     "/uhsGO2R29nTubkQDlpiiQFS48Ej.jpg",
+     1692,
+     3
+    ],
+    [
+     "/b3gRaz4gCQA8beKZ3QIqyNvwY1m.jpg",
+     3840,
+     2
+    ]
+   ]
+  },
+  "apartamento": {
+   "tmdb": 284,
+   "titulo": "El apartamento",
+   "original": "The Apartment",
+   "fecha": "1960-06-21",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1962-12-23T00:00:00.000Z",
+       "type": 2
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1963-12-19T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 125,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "C.C. Baxter es un modesto pero ambicioso empleado de una compañía de seguros de Manhattan. Está soltero y vive solo en un discreto apartamento que presta ocasionalmente a sus superiores para sus citas amorosas. Tiene la esperanza de que estos favores le sirvan para mejorar su posición en la empresa. Pero la situación cambia cuando se enamora de una ascensorista que resulta ser la amante de uno de los jefes que usan su apartamento.",
+   "presupuesto": 3000000,
+   "taquilla": 25000000,
+   "direccion": [
+    "Billy Wilder",
+    "Joseph LaShelle"
+   ],
+   "reparto": [
+    "Jack Lemmon",
+    "Shirley MacLaine",
+    "Fred MacMurray",
+    "Ray Walston",
+    "Jack Kruschen",
+    "David Lewis",
+    "Hope Holiday",
+    "Joan Shawlee"
+   ],
+   "fondos": [
+    [
+     "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+     1280,
+     21
+    ],
+    [
+     "/1HSgkvoOyr47cSNKgDLbRYhEoMq.jpg",
+     2964,
+     18
+    ],
+    [
+     "/rzdQXrK37OBArogzCk7inEaW0mS.jpg",
+     1600,
+     15
+    ],
+    [
+     "/8KFVtQfRzSYHsMHDTaI9BU7MX9i.jpg",
+     3840,
+     12
+    ],
+    [
+     "/bCrlhcXK5oTyXRvT9JXGysRrt3Q.jpg",
+     1920,
+     12
+    ],
+    [
+     "/6FQmuTDPd7YxGKYjiesh54VeJ69.jpg",
+     3840,
+     11
+    ],
+    [
+     "/5s1IVBJaKOJjDeri20Qt5NtITa1.jpg",
+     1920,
+     10
+    ],
+    [
+     "/2L8U8rUyWeFTb6n1egTNeJsEsvj.jpg",
+     1451,
+     9
+    ],
+    [
+     "/dnVSyxG8JfhUEenophtaUHEU4K7.jpg",
+     3840,
+     6
+    ],
+    [
+     "/jkoTBcX1tifDBzdhXGSAcKGd9Ih.jpg",
+     1280,
+     6
+    ],
+    [
+     "/vf9i1CrY7HCPv7Qw83RWqSHR40e.jpg",
+     1920,
+     5
+    ],
+    [
+     "/t39CyVHcZRqod7bnGDhdrYiTPpw.jpg",
+     3840,
+     5
+    ],
+    [
+     "/bN0NDzsT3oZuuzhttN1gNgok0Ic.jpg",
+     1920,
+     4
+    ],
+    [
+     "/gLSBEKcLFl0i4wGupEyHZe3zZbN.jpg",
+     1451,
+     3
+    ],
+    [
+     "/omo2nGr3NaYZQfbaro4MaEsSQhb.jpg",
+     1280,
+     3
+    ],
+    [
+     "/bZO1SiSwBpOvSsI2bytPjY4M0ry.jpg",
+     1451,
+     2
+    ],
+    [
+     "/dJw0lAke3OqhwVsHhb07wJtdEBR.jpg",
+     1442,
+     2
+    ],
+    [
+     "/h5dvx50vPRqBMxo4w4mGe7fAjZg.jpg",
+     1436,
+     2
+    ],
+    [
+     "/bJpKoUIjGlZKxZcZTsIcG6zZeYO.jpg",
+     1440,
+     2
+    ],
+    [
+     "/gxNVpK5veZERXc0t8HIlHv7Iteu.jpg",
+     2901,
+     2
+    ],
+    [
+     "/wj5TdnChkx8NwcIrtIOkOV7j7Tx.jpg",
+     2901,
+     2
+    ],
+    [
+     "/oIVwVO92dOPg579Rr48Wy9vX40k.jpg",
+     1920,
+     2
+    ],
+    [
+     "/yD8spwqFW5G8VDMj01yaokUJ4Td.jpg",
+     1451,
+     2
+    ],
+    [
+     "/zM8tKDNOSfGVYscR1c2s2hp80cL.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ohdo62fES0FJzg5hyLGtlKZBe3A.jpg",
+     1600,
+     1
+    ],
+    [
+     "/br2qnz9AQV5oYtXgbHJ2ZkEdz4e.jpg",
+     3648,
+     1
+    ],
+    [
+     "/sELcoXSuCaTUwE03Pf4zX5nKVa7.jpg",
+     1280,
+     1
+    ],
+    [
+     "/mPBWlOaNkKGwsq0UeBYzx3VEP9z.jpg",
+     1280,
+     1
+    ],
+    [
+     "/7WwFqPaIL3eQ57KruID5eNQK5zu.jpg",
+     1280,
+     1
+    ],
+    [
+     "/7IIiNGeU4u0Q4noc8NoWgngSwtb.jpg",
+     1280,
+     1
+    ],
+    [
+     "/o4OK0gylO9aDhodRaww1daJVMo8.jpg",
+     1920,
+     1
+    ],
+    [
+     "/1iHzQpOGsTcjOJW3TXLGXxyCZ96.jpg",
+     1920,
+     1
+    ],
+    [
+     "/2P5CaoknbgjVL2hmHubBSJlePQ9.jpg",
+     2048,
+     1
+    ],
+    [
+     "/8r3pI0pxwHFKs1bUiUSU251MUTl.jpg",
+     1920,
+     0
+    ],
+    [
+     "/8CUmPm9pmAAqsISYncP7sigrkjL.jpg",
+     1920,
+     0
+    ],
+    [
+     "/meDmKcdESAHQVbSW1MCoY6EbbMu.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "poseidon": {
+   "tmdb": 551,
+   "titulo": "La aventura del Poseidón",
+   "original": "The Poseidon Adventure",
+   "fecha": "1972-12-01",
+   "es": [],
+   "min": 117,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Suspense"
+   ],
+   "sinopsis": "Mientras los 1.500 pasajeros del Poseidón, un lujoso trasatlántico que navega de Estados Unidos a Europa, celebran la Nochevieja, estalla una feroz tormenta y una enorme ola transforma el placentero viaje en una catástrofe que puede acabar con la vida de todos los pasajeros.",
+   "presupuesto": 5000000,
+   "taquilla": 84563118,
+   "direccion": [
+    "Ronald Neame",
+    "Harold E. Stine"
+   ],
+   "reparto": [
+    "Gene Hackman",
+    "Ernest Borgnine",
+    "Stella Stevens",
+    "Shelley Winters",
+    "Jack Albertson",
+    "Red Buttons",
+    "Roddy McDowall",
+    "Carol Lynley"
+   ],
+   "fondos": [
+    [
+     "/v1QEIuBM1vvpvfqalahhIyXY0Cm.jpg",
+     1920,
+     4
+    ],
+    [
+     "/ejLsnT6KmMpvtoPHMp40m54hRDd.jpg",
+     1920,
+     3
+    ],
+    [
+     "/8Fzk7c3jC02kSbKW88U6i7frrex.jpg",
+     1920,
+     3
+    ],
+    [
+     "/jIs5nwhmeI0fZgObSghQ1VqmDFg.jpg",
+     1920,
+     3
+    ],
+    [
+     "/5kodTQoVldSYWygfjpQntlfrl0v.jpg",
+     1920,
+     2
+    ],
+    [
+     "/vqBMXZosoQniMOCJ7Jt9JeAunrf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/objIg4CSacx2Wbpbq6fWY8H0drf.jpg",
+     1890,
+     1
+    ],
+    [
+     "/jQr6z1b04QTxI8ba9S7sAZGWXVs.jpg",
+     1280,
+     1
+    ],
+    [
+     "/cntcqi0Au3rHuDf0MeUHzMALHfN.jpg",
+     1280,
+     1
+    ],
+    [
+     "/a2Ic6c0nSDmqKnzDHQihJhTvzFF.jpg",
+     1920,
+     1
+    ],
+    [
+     "/dR8qhffL5ImqXRxYTaCi1eBUKcf.jpg",
+     1920,
+     1
+    ],
+    [
+     "/wBtPnYGn89QsjaC7k9RMepriXdU.jpg",
+     1920,
+     0
+    ],
+    [
+     "/p1bpnk6w9RFeNrffG6AtY5E8MoK.jpg",
+     1280,
+     0
+    ],
+    [
+     "/wZYxCEKLz67eGQktAkwEY86qvxn.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "pillos": {
+   "tmdb": 1621,
+   "titulo": "Entre pillos anda el juego",
+   "original": "Trading Places",
+   "fecha": "1983-06-07",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1983-10-26T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 117,
+   "temporadas": [],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Dos hombres de negocios sostienen distintas tesis sobre las condiciones de la naturaleza humana. Para uno es cuestión de genética, para el otro es cuestión de educación. Para corroborar sus teorías hacen una apuesta para lo cual cambian los destinos de dos personas socialmente antagónicas.",
+   "presupuesto": 15000000,
+   "taquilla": 90404800,
+   "direccion": [
+    "Robert Paynter",
+    "John Landis"
+   ],
+   "reparto": [
+    "Dan Aykroyd",
+    "Eddie Murphy",
+    "Ralph Bellamy",
+    "Don Ameche",
+    "Denholm Elliott",
+    "Jamie Lee Curtis",
+    "Paul Gleason",
+    "Frank Oz"
+   ],
+   "fondos": [
+    [
+     "/3FO1kbQmRlU1H6Kmn7sTfmd7mw9.jpg",
+     1920,
+     7
+    ],
+    [
+     "/aUghmDIPOduwtVY22yk69CruKKg.jpg",
+     1280,
+     5
+    ],
+    [
+     "/phFpSgDbgp4j6Eg0fhmueC3uyVS.jpg",
+     1920,
+     5
+    ],
+    [
+     "/6Yn0N1BUYTBJDH7FyDKdHzDXarw.jpg",
+     3840,
+     4
+    ],
+    [
+     "/uz1SaUj10oBhH6FF5Pgsfs954pH.jpg",
+     1920,
+     4
+    ],
+    [
+     "/zFnkdIjwCfzD9fGLxIX0zKuQyEs.jpg",
+     1920,
+     3
+    ],
+    [
+     "/klwOBIaFdXfzuNQnJDJBOCqbgV2.jpg",
+     1920,
+     3
+    ],
+    [
+     "/q5lgW5m9TD5STRnqJJTxm18mIvC.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2DRwqHPsCV2WA6F4FQ7Ifm2gN8M.jpg",
+     2560,
+     3
+    ],
+    [
+     "/2pViauhiZLhAUb1lsY6wRir69SF.jpg",
+     3840,
+     3
+    ],
+    [
+     "/8vU2MTChYOAEBjARZsMhMxJGa7i.jpg",
+     2560,
+     3
+    ],
+    [
+     "/775Dc7LfAnIv2NxZe4lIVP63w7B.jpg",
+     1920,
+     2
+    ],
+    [
+     "/pQbtYdogr7d6MLnNEzkOYZ7irPk.jpg",
+     1920,
+     2
+    ],
+    [
+     "/gZa4qT32fooqBvQYqqw44fh7tZy.jpg",
+     3648,
+     1
+    ],
+    [
+     "/se4FhzLlxMx3kAWzIcgFCnNJqtX.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ypOUeQPCZiMAsi9fLYRnzDEvgc6.jpg",
+     1920,
+     0
+    ],
+    [
+     "/fQ1luyKRyLbcXtYJiC6ye7FoWFb.jpg",
+     1920,
+     0
+    ],
+    [
+     "/4aMBSbPnPSPdQsPZ6h1859eMqRE.jpg",
+     3022,
+     0
+    ],
+    [
+     "/fAbyvgYBGD9hsx0epXQgBHRtuuv.jpg",
+     3024,
+     0
+    ],
+    [
+     "/ctZuGfAbKYEheMVVqNDN1ADgoAb.jpg",
+     3015,
+     0
+    ],
+    [
+     "/4e9S5dsNQr1FTFhSwruKdgOQIs9.jpg",
+     3012,
+     0
+    ],
+    [
+     "/cApzn7YmG2fGHdY78bu14196Sws.jpg",
+     3008,
+     0
+    ],
+    [
+     "/suVp7OjmSJRUmFKXSXrGb4igoKr.jpg",
+     3024,
+     0
+    ],
+    [
+     "/hOumhKYoaXBmSo8fr5vLkxJqqje.jpg",
+     3024,
+     0
+    ],
+    [
+     "/A2CiXUI5vET5cpe2LgREdiaLgpy.jpg",
+     1500,
+     0
+    ],
+    [
+     "/8lP4ySAXxp6inkjKCCzJHxyBnok.jpg",
+     2560,
+     0
+    ],
+    [
+     "/tQtYRWua9KBF82T2w9wUmqEKneG.jpg",
+     3840,
+     0
+    ],
+    [
+     "/w95e2l6XoXEXP8NGlV4HfFZhl0n.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "harrysally": {
+   "tmdb": 639,
+   "titulo": "Cuando Harry encontró a Sally",
+   "original": "When Harry Met Sally...",
+   "fecha": "1989-07-12",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1990-03-05T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1990-04-23T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 96,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Romance",
+    "Drama"
+   ],
+   "sinopsis": "Harry Burns y Sally Albright se conocen fortuitamente cuando ella se ofrece para llevarle en su coche hasta la ciudad, entablan una conversación sobre la amistad entre personas de diferente sexo; la conversación acaba en discusión, pero entre ellos nace algo muy especial. Son un hombre y una mujer que se han pasado mucho tiempo intentando averiguar cómo seguir siendo amigos. Sin embargo, Harry tiene una firme creencia: que dos personas de sexo opuesto no pueden ser simplemente amigos, la relación siempre acaba en la cama o en el altar.",
+   "presupuesto": 16000000,
+   "taquilla": 92823546,
+   "direccion": [
+    "Barry Sonnenfeld",
+    "Rob Reiner"
+   ],
+   "reparto": [
+    "Billy Crystal",
+    "Meg Ryan",
+    "Carrie Fisher",
+    "Bruno Kirby",
+    "Steven Ford",
+    "Lisa Jane Persky",
+    "Michelle Nicastro",
+    "Gretchen Palmer"
+   ],
+   "fondos": [
+    [
+     "/dbdegCWeD4iK5LXxSBjGdIRsVXS.jpg",
+     3840,
+     16
+    ],
+    [
+     "/cXU4zg2aKglQrMOLokHLbnxwkGV.jpg",
+     3279,
+     14
+    ],
+    [
+     "/xd5SYDUhNVGLUeK2epbEjnVBpPN.jpg",
+     3605,
+     9
+    ],
+    [
+     "/orq7v7J0Esq9TWpKitCXPbevOdW.jpg",
+     3820,
+     8
+    ],
+    [
+     "/i8aIbji5vcPoHwcLBZYQSniGkAI.jpg",
+     1920,
+     8
+    ],
+    [
+     "/kMeDACpkeCBYhWnkrdQvgCsOIgG.jpg",
+     1920,
+     5
+    ],
+    [
+     "/4rsvUAAwdoMJ7nFCgVpYM1MSl0Z.jpg",
+     1280,
+     4
+    ],
+    [
+     "/nXegie04ZbHOonTXgo8SWpnzgkY.jpg",
+     1920,
+     4
+    ],
+    [
+     "/nc0Gw2QHfzrSA8LiwOepe6XBWS2.jpg",
+     1920,
+     3
+    ],
+    [
+     "/zIDoha2HC1YVWT2QQshYwN5N5hM.jpg",
+     3840,
+     3
+    ],
+    [
+     "/vWZhrqVhiOqKTpYA0HhzKnYZpoy.jpg",
+     2017,
+     3
+    ],
+    [
+     "/rBkX3KFc3OgTqV5vCazOft3a8yk.jpg",
+     1920,
+     2
+    ],
+    [
+     "/AaLKSDGpOXN9YFwUUbmWfncskCp.jpg",
+     1830,
+     2
+    ],
+    [
+     "/A49dU4ikYAB5BxZX40ThyKufsky.jpg",
+     1845,
+     2
+    ],
+    [
+     "/cAZADMfPpRuCZYkTO06IDdrEE2t.jpg",
+     1845,
+     2
+    ],
+    [
+     "/1eZFaU90LPT8H2HIllQgQjiRDFX.jpg",
+     1920,
+     2
+    ],
+    [
+     "/9nKF9eFnaSdGIWAlGKWM4DXYiIi.jpg",
+     3840,
+     2
+    ],
+    [
+     "/z8Se1csCE1jK2XXKSSx06Oqmqlc.jpg",
+     1588,
+     2
+    ],
+    [
+     "/t8EzNj3B3YwAtRC2FCukiAONfcb.jpg",
+     1707,
+     2
+    ],
+    [
+     "/93GhlZRVc08twwMdLUbJWt000sp.jpg",
+     3279,
+     2
+    ],
+    [
+     "/4abtyhrRlEdzB2wow80HRj1QGkW.jpg",
+     1845,
+     2
+    ],
+    [
+     "/p8O7XGzpDUtNm1bNCfyO9Kq8IWZ.jpg",
+     1845,
+     2
+    ],
+    [
+     "/59OA7TXbTuByjhTxItdlEjNlu8K.jpg",
+     1845,
+     2
+    ],
+    [
+     "/MXvqBDqI2rfnApBgUuejA2Ox7G.jpg",
+     3279,
+     2
+    ],
+    [
+     "/f5facD9KEysg3ulrKwj0kbCsGo7.jpg",
+     2908,
+     2
+    ],
+    [
+     "/83YLRxNVmfSjnkMBsJOc74O2YMO.jpg",
+     3280,
+     2
+    ],
+    [
+     "/A4oMQdANAHRZSaUZTIxX0oqNsol.jpg",
+     1640,
+     2
+    ],
+    [
+     "/tc8FdNY1R0Ob1oOyhI3XZbuV14m.jpg",
+     1640,
+     1
+    ],
+    [
+     "/nVnheU1iPMVJJZgW9I8P9tCNhco.jpg",
+     1816,
+     1
+    ],
+    [
+     "/p9zewNFcXgEHoADTccsbPYuZgBI.jpg",
+     2887,
+     1
+    ],
+    [
+     "/co2mdgZPl3ymBxICr2EJskMKpLb.jpg",
+     3619,
+     1
+    ],
+    [
+     "/4bnZ8e3gPWTTR0oiBuua0Qy0tFP.jpg",
+     3505,
+     1
+    ],
+    [
+     "/30TzlLKu36xOSOdRZsr8bv6Uw69.jpg",
+     3653,
+     1
+    ],
+    [
+     "/fngDSwFvSoaTgFyiZoU4AGgbyiL.jpg",
+     3669,
+     1
+    ],
+    [
+     "/2d2Rp5Trs8c5BXwEedAymAuRlAx.jpg",
+     3641,
+     1
+    ],
+    [
+     "/vokTgBgS215r2cUv2JWEq3Pls9E.jpg",
+     3679,
+     1
+    ]
+   ]
+  },
+  "diasextranos": {
+   "tmdb": 281,
+   "titulo": "Días extraños",
+   "original": "Strange Days",
+   "fecha": "1995-10-13",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "1996-04-12T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 145,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Suspense"
+   ],
+   "sinopsis": "Faltan dos días para la llegada del año 2000 y las calles de Los Ángeles están abarrotadas de gente. Lenny, que ha sido expulsado de la Brigada Antivicio, se dedica a la captación de clientes para venderles unos clips que reproducen las vivencias de otras personas.",
+   "presupuesto": 42000000,
+   "taquilla": 17000000,
+   "direccion": [
+    "Kathryn Bigelow",
+    "Matthew F. Leonetti"
+   ],
+   "reparto": [
+    "Ralph Fiennes",
+    "Angela Bassett",
+    "Juliette Lewis",
+    "Tom Sizemore",
+    "Michael Wincott",
+    "Vincent D'Onofrio",
+    "Glenn Plummer",
+    "Brigitte Bako"
+   ],
+   "fondos": [
+    [
+     "/zSFuvi6fIPT8CHpH1KMG25T2Iub.jpg",
+     1920,
+     9
+    ],
+    [
+     "/lPvwp0esgdnb6L7ypTbgwhhAMxz.jpg",
+     1920,
+     7
+    ],
+    [
+     "/tdo43mz7F1C4w0VfS6BxWFFdcpU.jpg",
+     1280,
+     3
+    ],
+    [
+     "/6CvmKHqrkZHL4OXwXcQg9wVrrEL.jpg",
+     1920,
+     3
+    ],
+    [
+     "/bYPMDHzQmRkWzjYYTLjzTIC3His.jpg",
+     1920,
+     3
+    ],
+    [
+     "/xnSgdR09VMEc9Mb2hQEuQqWCeyQ.jpg",
+     1280,
+     2
+    ],
+    [
+     "/kyKXKwPDItNzgqeL1LdyWlry74o.jpg",
+     1280,
+     2
+    ],
+    [
+     "/dtUrs02TFG2oLMc6SuindMxHnDY.jpg",
+     1920,
+     1
+    ],
+    [
+     "/qdY5zbJyHTjOmJnOpP5CC81EmTe.jpg",
+     1920,
+     1
+    ],
+    [
+     "/viScLlJjUM96dg9LPfm74qk9z8o.jpg",
+     2900,
+     1
+    ],
+    [
+     "/8yg12bTQwhKbXsOcENxmKHSK7R.jpg",
+     1280,
+     1
+    ],
+    [
+     "/rOJPII4LkTgVXH8XjnrZ16GqWaS.jpg",
+     1451,
+     1
+    ],
+    [
+     "/rUDSSkgqIV8CKZTySlKN9HKrWSD.jpg",
+     1280,
+     1
+    ],
+    [
+     "/8yxjq1MhHaUWRtpgJm9937fbiPQ.jpg",
+     1280,
+     1
+    ],
+    [
+     "/fVbQiXFpt2JYFyY1clo0w5E1Z6k.jpg",
+     1920,
+     0
+    ],
+    [
+     "/dsqHsEuiweZZ0bI9DoEYNO5Iunb.jpg",
+     1920,
+     0
+    ],
+    [
+     "/6FxA92FlAVvaSiaruB0OMarjRbS.jpg",
+     1920,
+     0
+    ],
+    [
+     "/v758LfrPZNX5spDywgMzs5NaSHS.jpg",
+     1920,
+     0
+    ],
+    [
+     "/v8ZB3q7WhPdAFMArDPv58Nz9V5x.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zwUPEjp8hy1lZTkoyFZFxzdiA0j.jpg",
+     1920,
+     0
+    ],
+    [
+     "/a5GYPfHGNsGpAZT4jBuuExQAeeX.jpg",
+     1920,
+     0
+    ],
+    [
+     "/aSAKWF3LxBro2Mjv3m5brtVNubf.jpg",
+     2840,
+     0
+    ],
+    [
+     "/imlXC8PavaqfQRSKjpw0Fm1MUhp.jpg",
+     1920,
+     0
+    ],
+    [
+     "/oSwDBCCkuwsk0kUFQJOU5TB99r7.jpg",
+     2000,
+     0
+    ],
+    [
+     "/5CbSHz3EdLuN3oy3taEZp7i5DtA.jpg",
+     1451,
+     0
+    ],
+    [
+     "/d7O1dPzMW1mxsxMCjGkUWuJpHoU.jpg",
+     1451,
+     0
+    ],
+    [
+     "/odDOhF7fj5cuto1IyYZtJTxp9BE.jpg",
+     1451,
+     0
+    ],
+    [
+     "/etMHQyVCi0E1HchWyn5StLAn2RN.jpg",
+     1451,
+     0
+    ],
+    [
+     "/8JAtsKzoQJMWnCw9WmEuwazuZsD.jpg",
+     1451,
+     0
+    ],
+    [
+     "/xEjECwf1Kz4zwnAxE5KxesJPXNk.jpg",
+     1451,
+     0
+    ],
+    [
+     "/jHt2kiRIAWki1ljBFSrza5LDGbL.jpg",
+     1451,
+     0
+    ],
+    [
+     "/dPeJ09Mx90CXWg10ps7YGuAtpFi.jpg",
+     1451,
+     0
+    ],
+    [
+     "/6ApugUIK2Zqf4KrSEMJRX1BV6dv.jpg",
+     1451,
+     0
+    ],
+    [
+     "/erQwhw2Xxx14o1XsLIZ8UgJ80Un.jpg",
+     1451,
+     0
+    ],
+    [
+     "/dYJsdQ1XbwqPlaleHfdQc1jLRiq.jpg",
+     1451,
+     0
+    ],
+    [
+     "/l5vFqfYglLUw7QYvBVSTd8qvAfh.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "madmax": {
+   "tmdb": 76341,
+   "titulo": "Mad Max: Furia en la carretera",
+   "original": "Mad Max: Fury Road",
+   "fecha": "2015-05-13",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2015-05-15T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 120,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "sinopsis": "Perseguido por su turbulento pasado, Mad Max cree que la mejor forma de sobrevivir es ir solo por el mundo. Sin embargo, se ve arrastrado a formar parte de un grupo que huye a través del desierto en un War Rig conducido por una Emperatriz de élite: Furiosa. Escapan de una Ciudadela tiranizada por Immortan Joe, a quien han arrebatado algo irreemplazable. Enfurecido, el Señor de la Guerra moviliza a todas sus bandas y persigue implacablemente a los rebeldes en una 'guerra de la carretera' de altas revoluciones.",
+   "presupuesto": 150000000,
+   "taquilla": 378858340,
+   "direccion": [
+    "George Miller",
+    "John Seale"
+   ],
+   "reparto": [
+    "Tom Hardy",
+    "Charlize Theron",
+    "Nicholas Hoult",
+    "Hugh Keays-Byrne",
+    "Josh Helman",
+    "Nathan Jones",
+    "Zoë Kravitz",
+    "Rosie Huntington-Whiteley"
+   ],
+   "fondos": [
+    [
+     "/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
+     3840,
+     22
+    ],
+    [
+     "/8yACFuo4OaIiKr9hHFlmPcGalKx.jpg",
+     1920,
+     19
+    ],
+    [
+     "/gqrnQA6Xppdl8vIb2eJc58VC1tW.jpg",
+     3840,
+     19
+    ],
+    [
+     "/nlCHUWjY9XWbuEUQauCBgnY8ymF.jpg",
+     1920,
+     15
+    ],
+    [
+     "/n6vWE0bXq4ImAM00iM5gWyORNSM.jpg",
+     1920,
+     13
+    ],
+    [
+     "/ejyXv2hRKeA3lU9AHU3Jd59IwoG.jpg",
+     3840,
+     10
+    ],
+    [
+     "/hrYbZY9HaGMlEQsUeEx2lu3vWPy.jpg",
+     3840,
+     9
+    ],
+    [
+     "/9hdEQmLC14EbBVnGSjI4WM1ElZB.jpg",
+     3840,
+     9
+    ],
+    [
+     "/xcq8S44RxINfqHg6zCXmVoYiTC1.jpg",
+     1920,
+     9
+    ],
+    [
+     "/dNvVlcZtD2fq0hNuY96gZuwRP8V.jpg",
+     1920,
+     8
+    ],
+    [
+     "/nDDyl7BcAzob7zvY8vXBYcls4Ss.jpg",
+     1920,
+     7
+    ],
+    [
+     "/by1ZgyZpUymvwXNY594oIOfMdaB.jpg",
+     1920,
+     7
+    ],
+    [
+     "/wkugPbph0CuyXWfxRyHSGYRPQbe.jpg",
+     1920,
+     7
+    ],
+    [
+     "/wl8xNUX8bIfzbMIau2HzaVJ0UIW.jpg",
+     1920,
+     6
+    ],
+    [
+     "/A5fi1BAoMwbab0WBzD21KZ1BUQV.jpg",
+     1920,
+     6
+    ],
+    [
+     "/dBuqJyQERim2GRPlVJTUG0hDEvi.jpg",
+     1920,
+     6
+    ],
+    [
+     "/6mSoaVXh49uL7WToevAuXFxWAsP.jpg",
+     3840,
+     6
+    ],
+    [
+     "/t3PoCBS56BmtfhKcKq8Av4KYHzN.jpg",
+     1600,
+     5
+    ],
+    [
+     "/k0XbKEBmyw4jVa6GT53bkuAWue3.jpg",
+     1280,
+     5
+    ],
+    [
+     "/rGrSKPXJvD5j9YENIlvkj4kMU6h.jpg",
+     2560,
+     5
+    ],
+    [
+     "/1j8mzjCG3cw2F9S5WNPQvi1u5uc.jpg",
+     1920,
+     4
+    ],
+    [
+     "/itrArRxxf2WihWkZUDZoxSq2LBN.jpg",
+     1280,
+     4
+    ],
+    [
+     "/5rRRDwF4jwN9zps1oU7tBUeEJXt.jpg",
+     1920,
+     4
+    ],
+    [
+     "/ij11D6aT7RVxBGETUL68NUMnWkn.jpg",
+     1920,
+     4
+    ],
+    [
+     "/whaE3CndXbtRM4OmnimLIaEciDk.jpg",
+     1920,
+     4
+    ],
+    [
+     "/5Y7Nc4TJeVKSWpAtd0L72XzemNx.jpg",
+     1920,
+     4
+    ],
+    [
+     "/rlfhpMn2wqgMxZlFLnfJYQ6AKIB.jpg",
+     1400,
+     4
+    ],
+    [
+     "/rWPQQDWReesdkGemUokF15ch864.jpg",
+     1400,
+     4
+    ],
+    [
+     "/awvkJ62h925kYSlObchVAuA5qBP.jpg",
+     2800,
+     4
+    ],
+    [
+     "/c8WmTUONXBPKkKzx1emy7t0i7zX.jpg",
+     1920,
+     3
+    ],
+    [
+     "/eGGb0nirfVqyOjqoTrnOczJ2xOv.jpg",
+     1400,
+     3
+    ],
+    [
+     "/3wH79ejsQwghWDL9b5VBhOPfAmp.jpg",
+     1920,
+     2
+    ],
+    [
+     "/r4qvNC8l7DZdyXvvEdvDObVUhGl.jpg",
+     1920,
+     2
+    ],
+    [
+     "/xSEh9CnkDNoA68RLKicgKzEyJi1.jpg",
+     1920,
+     2
+    ],
+    [
+     "/fEOUBISVGO7wyiT0hafVVXRbDpp.jpg",
+     2800,
+     2
+    ],
+    [
+     "/lNukHBbI3WqBvgHohsKuCV19opX.jpg",
+     2048,
+     2
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Las nuevas desventuras de Cliff Booth",
+    1457866
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "किंग",
+    1145110
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "La venganza",
+    1620334
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "El gato con sombrero",
+    1117898
+   ],
+   [
+    "Un partido aparte",
+    1395907
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "GROTESQQQUE -グロテスク-",
+    1313587
+   ],
+   [
+    "ഹെയ്ൽ മേരി",
+    1704200
+   ],
+   [
+    "Angry Birds 3: La Pelicula",
+    1300926
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "Clayface",
+    1400940
+   ],
+   [
+    "Primetime",
+    1375441
+   ]
+  ],
+  "tv": [
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "Emily en París",
+    82596
+   ],
+   [
+    "Dalia Morada",
+    297430
+   ],
+   [
+    "Nuestro Mundo de Maravillas",
+    294484
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "Eşref Tek",
+    337372
+   ],
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "Rompiendo el hielo",
+    283428
+   ],
+   [
+    "Tulsa King",
+    153312
+   ],
+   [
+    "Nocturno",
+    292741
+   ],
+   [
+    "后会友期",
+    338938
+   ],
+   [
+    "听见你的爱",
+    346519
+   ],
+   [
+    "新聊斋",
+    284200
+   ],
+   [
+    "From",
+    124364
+   ],
+   [
+    "一年一度笑声大会",
+    346330
+   ],
+   [
+    "Disney Twisted-Wonderland: La serie - El episodio de Savanaclaw",
+    342075
+   ],
+   [
+    "La magia de un retornado debe ser especial",
+    230050
+   ],
+   [
+    "Maxton Hall: Un mundo entre nosotros",
+    250670
+   ]
+  ]
+ }
+}
