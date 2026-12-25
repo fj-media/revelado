@@ -1,0 +1,7 @@
+{"titulos":[
+ {"id":"cuerpo","tipo":"movie","tmdb":111083},
+ {"id":"contratiempo","tipo":"movie","buscar":"Contratiempo","anio":2016},
+ {"id":"tormenta","tipo":"movie","buscar":"Durante la tormenta","anio":2018},
+ {"id":"inocente","tipo":"tv","buscar":"El inocente","anio":2021},
+ {"id":"renglones","tipo":"movie","buscar":"Los renglones torcidos de Dios","anio":2022}
+]}
