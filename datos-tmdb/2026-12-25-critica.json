@@ -1,0 +1,181 @@
+{
+ "titulos": {
+  "nombreotro": {
+   "tmdb": 1623160,
+   "titulo": "En nombre de otro",
+   "original": "En nombre de otro",
+   "fecha": "2026-12-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Netflix",
+       "release_date": "2026-12-11T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 126,
+   "temporadas": [],
+   "generos": [
+    "Misterio",
+    "Suspense",
+    "Crimen"
+   ],
+   "sinopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Oriol Paulo",
+    "Bernat Bosch"
+   ],
+   "reparto": [
+    "Eduard Fernández",
+    "Mario Casas",
+    "Blanca Suárez",
+    "Nicolás Francella",
+    "Alexandra Jiménez",
+    "Blanca Parés",
+    "Javier Beltrán",
+    "Ana Wagener"
+   ],
+   "fondos": [
+    [
+     "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+     2560,
+     12
+    ],
+    [
+     "/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+     3840,
+     7
+    ],
+    [
+     "/vNlxEwDDe3SiTIDECLvyc5LqVfl.jpg",
+     3840,
+     4
+    ],
+    [
+     "/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
+     2560,
+     3
+    ],
+    [
+     "/9pqvmvW09UISTjNsBBTDWTJxOao.jpg",
+     1280,
+     2
+    ],
+    [
+     "/aAI8pqyTRnrNQY8MjhLLYR77KCy.jpg",
+     3840,
+     2
+    ],
+    [
+     "/lvPP9et3QIFnqy8H2q7sN2aftLH.jpg",
+     2560,
+     1
+    ],
+    [
+     "/lQtoUgKsXIGeoSwVLcAK3OcnG2G.jpg",
+     2560,
+     1
+    ],
+    [
+     "/9NN5QLuzI8gQD1rgttgsOoz8xfT.jpg",
+     2134,
+     0
+    ],
+    [
+     "/7vek5CyyIWiGCkm6W8prp53d1kW.jpg",
+     3500,
+     0
+    ],
+    [
+     "/pfN6JmSgvrMXS5SXRglGS2i4cCp.jpg",
+     3500,
+     0
+    ],
+    [
+     "/lbCRx5BmHScGpVqzb15bM6ewunw.jpg",
+     3500,
+     0
+    ],
+    [
+     "/1vNjPwWnjFwBls2bbUwGQRX7fVG.jpg",
+     3840,
+     0
+    ],
+    [
+     "/4TcA6okDFUXnTncooAunRYdgKsX.jpg",
+     3840,
+     0
+    ],
+    [
+     "/elNNBDb0seDvsImrpLu0VkqRe3P.jpg",
+     3840,
+     0
+    ],
+    [
+     "/HsWyBgLL6SgO4lKjUrY3Ysz1Ur.jpg",
+     3840,
+     0
+    ],
+    [
+     "/vRFD2AKHZTpQISpVYuyby3vxEuF.jpg",
+     3840,
+     0
+    ],
+    [
+     "/vlT3LXuCsYmDtnz0fMVRAdymt7V.jpg",
+     3840,
+     0
+    ],
+    [
+     "/oj5omdNFtGLk2BrF8OYqnqQ3u6M.jpg",
+     3840,
+     0
+    ],
+    [
+     "/rIRXvVICfFgewkOdNOoo5Evl1KT.jpg",
+     3840,
+     0
+    ],
+    [
+     "/ujaTdvHOnVun6jvzVdyDjVUL1gU.jpg",
+     3840,
+     0
+    ],
+    [
+     "/buWItwytFWNf8fhWTuDFJyllkia.jpg",
+     3840,
+     0
+    ],
+    [
+     "/iWTc2ixTDoSliGFGxgmiyfiWSqs.jpg",
+     3840,
+     0
+    ],
+    [
+     "/soU8IYsAsdTzN23dxk9qZIT0Fjl.jpg",
+     3840,
+     0
+    ],
+    [
+     "/nRGFGPlwbw2sEzPHodAzCUTl7Ei.jpg",
+     2277,
+     0
+    ],
+    [
+     "/kZ37Q78SxUqYKRUZyaa9oyP6cf.jpg",
+     2277,
+     0
+    ]
+   ]
+  }
+ }
+}
