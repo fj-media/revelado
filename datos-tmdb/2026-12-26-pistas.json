@@ -1,0 +1,239 @@
+{
+ "titulos": {
+  "abre": {
+   "tmdb": 1902,
+   "titulo": "Abre los ojos",
+   "original": "Abre los ojos",
+   "fecha": "1997-12-19",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1997-12-19T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1998-06-22T00:00:00.000Z",
+       "type": 5
+      }
+     ]
+    }
+   ],
+   "min": 117,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Suspense",
+    "Ciencia ficción"
+   ],
+   "sinopsis": "César es un atractivo y apuesto joven que ha heredado una gran fortuna de sus padres. Vive en una espléndida casa de su propiedad en la que organiza lujosas fiestas. Cuando una noche su amigo Pelayo le presenta a la hermosa Sofía, Nuria, que fue amante de César, se muere de celos y, al día siguiente, yendo en coche con César, intenta suicidarse. Cuando éste se despierta en el hospital, su rostro se encuentra horriblemente desfigurado.",
+   "presupuesto": 2900000,
+   "taquilla": 370720,
+   "direccion": [
+    "Alejandro Amenábar",
+    "Hans Burmann"
+   ],
+   "reparto": [
+    "Eduardo Noriega",
+    "Penélope Cruz",
+    "Chete Lera",
+    "Fele Martínez",
+    "Najwa Nimri",
+    "Gérard Barray",
+    "Jorge de Juan",
+    "Miguel Palenzuela"
+   ],
+   "fondos": [
+    [
+     "/oQFUfNkSA1TlslJ1LonRh09x2Hw.jpg",
+     1920,
+     5
+    ],
+    [
+     "/afIyT0URc32SfzgRVR7d2LGRAvZ.jpg",
+     1280,
+     3
+    ],
+    [
+     "/2ILGrVCOQyiClPQkS6qSqp7FFvY.jpg",
+     1280,
+     3
+    ],
+    [
+     "/lOiC2Hvt5Xvn68F4MCU9hVbzDBh.jpg",
+     1920,
+     2
+    ],
+    [
+     "/k6xQZq2jkA7xRpvyy2kLWprFwIN.jpg",
+     1920,
+     2
+    ],
+    [
+     "/dJda84F4qi5DSZ34oa7TKiIH8fU.jpg",
+     3840,
+     1
+    ],
+    [
+     "/eqWvs5HnHRX045W9hYMJsKGarWi.jpg",
+     1920,
+     1
+    ],
+    [
+     "/7fpdb4ibcw91IVdQZyiBLfkISMz.jpg",
+     1920,
+     1
+    ],
+    [
+     "/r6Hh2QYFnS00nK69LAJ3uclJE4A.jpg",
+     1920,
+     0
+    ],
+    [
+     "/p9Cxm5OpwbY37bMPqfMs9hRsxkS.jpg",
+     1920,
+     0
+    ],
+    [
+     "/ri5ulHyaVmywX3z5YgZSQeyNyyS.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zaS9lcxQb4UMIERn5SdNPMjHovp.jpg",
+     1920,
+     0
+    ],
+    [
+     "/5ZV7lxmMTgbauxA1gfYGMBmZcgR.jpg",
+     1920,
+     0
+    ],
+    [
+     "/rxYA2CLRbW7WrICpGfTJ6TPIoI.jpg",
+     1920,
+     0
+    ],
+    [
+     "/j9f53Bhv7EfV5UBGpFpVeUF9mFB.jpg",
+     1920,
+     0
+    ],
+    [
+     "/amAZY1MVKQinyVNTd75f465Hvr.jpg",
+     1920,
+     0
+    ],
+    [
+     "/jqzgZsC3063FETNHAwou1imWtRN.jpg",
+     3840,
+     0
+    ],
+    [
+     "/poUX6Glm3KqpVIEOATTJA02n87O.jpg",
+     3840,
+     0
+    ],
+    [
+     "/k310VzRKaG7FUppTGmdWzaWOmGd.jpg",
+     3840,
+     0
+    ],
+    [
+     "/4WVSKXllGRmpH7psFvBGKZWE2PO.jpg",
+     3840,
+     0
+    ],
+    [
+     "/kHDsV49tGYCxRjrpIs68X6HLmb8.jpg",
+     3840,
+     0
+    ],
+    [
+     "/nVJDAGpXdYUYRZzwRL9tVdhoFP2.jpg",
+     3840,
+     0
+    ],
+    [
+     "/3ZPufkLTZKDuSfJszBPhGnPwbWA.jpg",
+     3840,
+     0
+    ],
+    [
+     "/nrSW79WQRld5AJpXr8hgtx5XmCK.jpg",
+     3840,
+     0
+    ],
+    [
+     "/fN3P0EF8gUUobjPZmUUAlppGEfV.jpg",
+     3840,
+     0
+    ],
+    [
+     "/xx5umXotlsGiID5Tx6FV6KtYkTa.jpg",
+     3840,
+     0
+    ],
+    [
+     "/xs44R1Ugiu3fqn54VtWPQ8yKCr5.jpg",
+     3840,
+     0
+    ],
+    [
+     "/uRBAQvyjX3XUBcw1qnoGw4HibyA.jpg",
+     3840,
+     0
+    ],
+    [
+     "/h10MahHLuXN9WYv9uF2zef4GPRa.jpg",
+     3840,
+     0
+    ],
+    [
+     "/s0SRI0IqNg4208P9LX1KqyT7g8z.jpg",
+     3840,
+     0
+    ],
+    [
+     "/u88CgDQOX8hCVwr9RKlU9YdvThj.jpg",
+     3840,
+     0
+    ],
+    [
+     "/kSMeVZH7Dwhk7GpgaOUjqwfD977.jpg",
+     3840,
+     0
+    ],
+    [
+     "/rDhxWzlUnrT7pGpebzXS1Hb6tl6.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7OfiCaaELceij102f4gkoDbAOe1.jpg",
+     3840,
+     0
+    ],
+    [
+     "/ehJ88HIn7oYf56b9aVRQFOKM5zX.jpg",
+     3840,
+     0
+    ],
+    [
+     "/A4BvGoDVBaIK2i7vS1qDhZvrCxL.jpg",
+     3840,
+     0
+    ]
+   ]
+  }
+ }
+}
