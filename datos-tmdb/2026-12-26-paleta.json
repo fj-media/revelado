@@ -1,0 +1,239 @@
+{
+ "titulos": {
+  "parasitos": {
+   "tmdb": 496243,
+   "titulo": "Parásitos",
+   "original": "기생충",
+   "fecha": "2019-05-30",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2019-10-24T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián Film Festival",
+       "release_date": "2019-09-22T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 132,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Suspense",
+    "Drama"
+   ],
+   "sinopsis": "Tanto Gi Taek (Song Kang-ho) como su familia están sin trabajo. Cuando su hijo mayor, Gi Woo (Choi Woo-sik), empieza a dar clases particulares en casa de Park (Lee Seon-gyun), las dos familias, que tienen mucho en común pese a pertenecer a dos mundos totalmente distintos, comienzan una interrelación de resultados imprevisibles.",
+   "presupuesto": 11363000,
+   "taquilla": 257591776,
+   "direccion": [
+    "홍경표",
+    "Bong Joon-ho"
+   ],
+   "reparto": [
+    "Song Kang-ho",
+    "Lee Sun-kyun",
+    "Cho Yeo-jeong",
+    "Choi Woo-shik",
+    "Park So-dam",
+    "Lee Jung-eun",
+    "Jang Hye-jin",
+    "Park Myung-hoon"
+   ],
+   "fondos": [
+    [
+     "/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+     2732,
+     57
+    ],
+    [
+     "/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
+     3840,
+     42
+    ],
+    [
+     "/8eihUxjQsJ7WvGySkVMC0EwbPAD.jpg",
+     1920,
+     23
+    ],
+    [
+     "/p0giX7IG8hXv6lr1KE3jFn0VqXA.jpg",
+     1708,
+     22
+    ],
+    [
+     "/25tz24hlrqAbjhpHx1FhmfPH8Qf.jpg",
+     1282,
+     22
+    ],
+    [
+     "/cM0pnzCF6T7u1AAEYgyCG6Sua6k.jpg",
+     2732,
+     19
+    ],
+    [
+     "/ApiBzeaa95TNYliSbQ8pJv4Fje7.jpg",
+     1920,
+     18
+    ],
+    [
+     "/hAtRKAi24kw4wyGB2IyvmFdVGHC.jpg",
+     2732,
+     17
+    ],
+    [
+     "/uG3m6jBwU8jUkt0jbUOj8Vb2Y11.jpg",
+     1281,
+     16
+    ],
+    [
+     "/2MBBuXBE26AjRRTmj8poSFHLhhS.jpg",
+     1920,
+     16
+    ],
+    [
+     "/ny5aCtglk2kceGAuAdiyqbhBBAf.jpg",
+     2732,
+     15
+    ],
+    [
+     "/wCuUKiRaz0wEESsYqmQy005xvTE.jpg",
+     1920,
+     13
+    ],
+    [
+     "/fjPhDdmJJNK68cx19X0QQuNuHNY.jpg",
+     2732,
+     13
+    ],
+    [
+     "/xOXIXRH6F2CDeEPwVSBe6y2v25V.jpg",
+     1600,
+     11
+    ],
+    [
+     "/cI1RBfqXbWaITTjcKGYLhd9F083.jpg",
+     3840,
+     11
+    ],
+    [
+     "/2MtpR7lLmLKfH1v5Etniucu18Wm.jpg",
+     1708,
+     10
+    ],
+    [
+     "/x6skktR5OS99lAX4JhmjCQYq490.jpg",
+     1920,
+     10
+    ],
+    [
+     "/vbC0rzdrb7Ohc2TkbEbxtOABECe.jpg",
+     2880,
+     8
+    ],
+    [
+     "/4npDqHC8nee1V68czoBhfO8KpHc.jpg",
+     2732,
+     8
+    ],
+    [
+     "/tv2gjDxaxyhVNDESFLJ6oGT10sL.jpg",
+     2000,
+     8
+    ],
+    [
+     "/xnPYcbmTN3l58uU93wcboBXD0oW.jpg",
+     1280,
+     8
+    ],
+    [
+     "/8K001T1pcEDQSOYwEI1wKps1qcA.jpg",
+     1920,
+     6
+    ],
+    [
+     "/zNTUIqdRBQAI4aJBGhwGvd6KpvW.jpg",
+     1708,
+     6
+    ],
+    [
+     "/lOrkqTJ9PZydUtKlfkrtlc9ryNB.jpg",
+     2732,
+     5
+    ],
+    [
+     "/eBLMslHrUdqxBo8DhvDZIGexACU.jpg",
+     1281,
+     5
+    ],
+    [
+     "/4kGkU6feaU8L46c7AtiCl2KIgga.jpg",
+     1422,
+     5
+    ],
+    [
+     "/ogK82o4dLP60hmvcOnJYaU09jmH.jpg",
+     1708,
+     5
+    ],
+    [
+     "/6LVpyYSTQdyRtJKOv8CtY4RW6us.jpg",
+     1600,
+     4
+    ],
+    [
+     "/zujv4xmQrwDGdJ4YGl9TxUnrFcF.jpg",
+     1906,
+     4
+    ],
+    [
+     "/sQuCHhA5fVGgXurMe0SaIAcK7f7.jpg",
+     1280,
+     4
+    ],
+    [
+     "/oa1NfODv0U1cz0jtgmKccv2bmAv.jpg",
+     2732,
+     3
+    ],
+    [
+     "/bERQoM81bIewmVbffRYAVnUoEqP.jpg",
+     1920,
+     3
+    ],
+    [
+     "/otp5YXXxHvPR9z26RXgW0lAo10w.jpg",
+     1636,
+     3
+    ],
+    [
+     "/knTj7U46izMKF8uvxfK5CqbK0OC.jpg",
+     3840,
+     3
+    ],
+    [
+     "/3DNk9CzP5qiR2jYBq7XD3GdNyzy.jpg",
+     1920,
+     3
+    ],
+    [
+     "/bH4abGGVrVPkgXZMIqS80yGk5og.jpg",
+     1282,
+     3
+    ]
+   ]
+  }
+ }
+}
