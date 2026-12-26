@@ -1,0 +1,54 @@
+{
+ "stills": [
+  [
+   "https://image.tmdb.org/t/p/original/vMSSeKBLdosDYlmABdSXRxZQUez.jpg",
+   0.42
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/d9Y9UuCLPBT0KrZR7yvEFvZcHG5.jpg",
+   0.52
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/9WyZkJjQOibjZUhKr4C6JlUZ5C1.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/ntRt1eZkfN7YRPtuSCUYkWxXHzk.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/aqqk9IMTFD4sFVjpIKDdHOGVbVx.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/lEqwBnJxiLFbjadBcDi2B2FrsDF.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/Qnq6aJ65PGKc3YJNjKg3UTlZKu.jpg",
+   0.5
+  ]
+ ],
+ "wavs": [
+  "audio/2026-12-29-resplandor/01.wav",
+  "audio/2026-12-29-resplandor/02.wav",
+  "audio/2026-12-29-resplandor/03.wav",
+  "audio/2026-12-29-resplandor/04.wav",
+  "audio/2026-12-29-resplandor/05.wav",
+  "audio/2026-12-29-resplandor/06.wav",
+  "audio/2026-12-29-resplandor/07.wav"
+ ],
+ "texts": [
+  "En El resplandor, Jack Torrance escribe la misma frase durante meses.",
+  "Pero no en todos los países es la misma frase.",
+  "Kubrick rodó esos folios en varios idiomas, y en la copia española se lee: «No por mucho madrugar amanece más temprano».",
+  "El hotel también esconde un cambio.",
+  "En la novela de Stephen King, la habitación maldita es la 217.",
+  "El hotel Timberline, que pone la fachada, pidió otro número para que nadie temiera dormir en la suya.",
+  "¿Te atreverías con la 237?"
+ ],
+ "ficha": "EL RESPLANDOR · 1980",
+ "out": "publicar/2026-12-29/reel-resplandor.mp4",
+ "musica": "musica.py misterio",
+ "portada": "https://image.tmdb.org/t/p/original/vMSSeKBLdosDYlmABdSXRxZQUez.jpg"
+}
