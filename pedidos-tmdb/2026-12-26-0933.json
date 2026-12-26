@@ -1,0 +1,7 @@
+{"titulos":[
+ {"id":"jurassic","tipo":"movie","buscar":"Jurassic Park","anio":1993},
+ {"id":"bestia","tipo":"movie","buscar":"El día de la bestia","anio":1995},
+ {"id":"drive","tipo":"movie","buscar":"Drive","anio":2011},
+ {"id":"parasitos","tipo":"movie","buscar":"Parasite","anio":2019},
+ {"id":"resplandor","tipo":"movie","buscar":"The Shining","anio":1980}
+],"tendencias":true}
