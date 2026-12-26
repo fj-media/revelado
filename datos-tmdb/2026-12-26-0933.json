@@ -1,0 +1,1071 @@
+{
+ "titulos": {
+  "jurassic": {
+   "tmdb": 329,
+   "titulo": "Jurassic Park (Parque Jurásico)",
+   "original": "Jurassic Park",
+   "fecha": "1993-06-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "1993-09-30T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 120,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "sinopsis": "El multimillonario John Hammond tiene una idea para un espectacular parque temático: una isla retirada donde los visitantes puedan observar dinosaurios reales. Con la última tecnología en el desarrollo de ADN, los científicos pueden clonar braquiosaurios, triceratops, velociraptors y un tiranosaurio rex, utilizando para ello la sangre fosilizada en ámbar contenida en insectos que los mordieron hace millones de años. Los paleontólogos Alan Grant, Ellie Sattler y Ian Malcolm visitan el parque y quedan muy sorprendidos con los resultados obtenidos. Pero cuando un problemático empleado manipula el sofisticado sistema de seguridad los dinosaurios escapan, obligando a los visitantes a luchar por su supervivencia.",
+   "presupuesto": 63000000,
+   "taquilla": 1058454230,
+   "direccion": [
+    "Dean Cundey",
+    "Steven Spielberg"
+   ],
+   "reparto": [
+    "Sam Neill",
+    "Laura Dern",
+    "Jeff Goldblum",
+    "Richard Attenborough",
+    "Bob Peck",
+    "Martin Ferrero",
+    "BD Wong",
+    "Joseph Mazzello"
+   ],
+   "fondos": [
+    [
+     "/o7LzVmlOSYc3EspyVMC9bsTTARc.jpg",
+     3840,
+     30
+    ],
+    [
+     "/2Nhw5RdJXUZlHpbXqImtbvtqjdA.jpg",
+     1920,
+     20
+    ],
+    [
+     "/86FXPjGWjrqKmmLszHow0KbI0Gd.jpg",
+     3840,
+     20
+    ],
+    [
+     "/alqZDg4DXBpNCVTzRPXe5zkkAXX.jpg",
+     2552,
+     17
+    ],
+    [
+     "/9kqA5fe1V2yqCBudUMUTmXbyy3Y.jpg",
+     1920,
+     17
+    ],
+    [
+     "/dppaXQ7C4wtM2uanvlZFlRo7TyR.jpg",
+     1920,
+     15
+    ],
+    [
+     "/79bJL9ydAMYVltuNTt4VhxORqIz.jpg",
+     3840,
+     14
+    ],
+    [
+     "/f082quUW2kAtZXFZVGEfhwacZoG.jpg",
+     1920,
+     11
+    ],
+    [
+     "/wDdnGC8ZkoriorlNOh0wDcIKSv4.jpg",
+     1920,
+     9
+    ],
+    [
+     "/4SyDTF02R5BepqSdQmOaNCHObzF.jpg",
+     3840,
+     8
+    ],
+    [
+     "/95QcOsRGRzJ2cLaqaR4pEfwjezF.jpg",
+     1920,
+     8
+    ],
+    [
+     "/fcErc5zyvou7y8v5w8keO0CpunG.jpg",
+     1920,
+     8
+    ],
+    [
+     "/4h7NlPXThTOocpIYY4MB3dN0aWx.jpg",
+     1920,
+     7
+    ],
+    [
+     "/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg",
+     3840,
+     6
+    ],
+    [
+     "/cd7IQQEff9nqwYbMYc039W578j4.jpg",
+     1920,
+     6
+    ],
+    [
+     "/iscpW730oZcYpB1UGWdyfOnqdEV.jpg",
+     1280,
+     6
+    ],
+    [
+     "/qEb40gA5dYgaWZ2X0FHvQKOhWVr.jpg",
+     1920,
+     6
+    ],
+    [
+     "/jKH6UTYMqmMnrkDjcQPyPmicqXa.jpg",
+     1920,
+     6
+    ],
+    [
+     "/dMgMkvnLRkYIlmqZLGLQUolI5QW.jpg",
+     1920,
+     6
+    ],
+    [
+     "/rlBeIag79rHz0qxMuHFLWwd3nLh.jpg",
+     1920,
+     6
+    ],
+    [
+     "/aTGk7ZWVB5owxNuOZbXgvAPuBa3.jpg",
+     3840,
+     5
+    ],
+    [
+     "/t9E4AcH57RTOePATicutr2LYP5o.jpg",
+     1920,
+     5
+    ],
+    [
+     "/6YMaRMQ9gW8c7PqPNIkEcRBRmoM.jpg",
+     1280,
+     5
+    ],
+    [
+     "/iwvePTc7aXL4Y14aPuEUaUJ4opr.jpg",
+     1920,
+     4
+    ],
+    [
+     "/5hQX6M40M0HmMEUBuNZmngTvt5N.jpg",
+     1845,
+     4
+    ],
+    [
+     "/mGuRx5pIVEBf4kur1ccPFADM1Rb.jpg",
+     1920,
+     4
+    ],
+    [
+     "/mDvgmYU4FXLAlURTsgZxVUQ4XYQ.jpg",
+     1920,
+     4
+    ],
+    [
+     "/8I877mjRxFGfGAknIjF2Bv7tbyO.jpg",
+     2905,
+     4
+    ],
+    [
+     "/lFaUaPfWGAwDAyvos7nznEjTNoE.jpg",
+     1920,
+     4
+    ],
+    [
+     "/22FzwYrAyxngOycq71NIbDds7ul.jpg",
+     1920,
+     3
+    ],
+    [
+     "/O4x17I1o4K4QHZvIsnJVT9GfPq.jpg",
+     1920,
+     3
+    ],
+    [
+     "/rgrVA57iKZvVTva9yps0Jnilg7x.jpg",
+     1920,
+     3
+    ],
+    [
+     "/1FN6pHFDDlhT7oVhABKKGtG6ga7.jpg",
+     1920,
+     3
+    ],
+    [
+     "/5WJ0i7OavGXSdyaGYySWulBNWL0.jpg",
+     1920,
+     3
+    ],
+    [
+     "/7G7fY6A3q3ZqLEsCNn7QJAtSiZ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/gKFgIF243NSLzRlogAvU6TV4Fz0.jpg",
+     1920,
+     3
+    ]
+   ]
+  },
+  "bestia": {
+   "tmdb": 10722,
+   "titulo": "El día de la bestia",
+   "original": "El día de la bestia",
+   "fecha": "1995-10-20",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1995-10-20T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sitges International Fantastic Film Festival",
+       "release_date": "1995-10-12T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 103,
+   "temporadas": [],
+   "generos": [
+    "Terror",
+    "Comedia",
+    "Acción"
+   ],
+   "sinopsis": "Un sacerdote cree haber encontrado el mensaje secreto del Apocalipsis según San Juan: El Anticristo nacerá el 25 de diciembre de 1995 en Madrid. Para detener este nacimiento satánico, el cura se une a un joven aficionado al death metal, José María, intentando por todos los medios descubrir en qué parte de Madrid tendrá lugar el apocalíptico evento. Con la ayuda del profesor Cavan, que presenta un programa de televisión sobre el mundo esotérico y sobrenatural, el cura y José Mari invocan al diablo en una extraña ceremonia.",
+   "presupuesto": 0,
+   "taquilla": 4367497,
+   "direccion": [
+    "Álex de la Iglesia",
+    "Flavio Martínez Labiano"
+   ],
+   "reparto": [
+    "Álex Angulo",
+    "Santiago Segura",
+    "Armando De Razza",
+    "Terele Pávez",
+    "Nathalie Seseña",
+    "Maria Grazia Cucinotta",
+    "Saturnino García",
+    "Gianni Ippoliti"
+   ],
+   "fondos": [
+    [
+     "/7WBNrwjHrt3YTIbn5vWAJLf9yKD.jpg",
+     1280,
+     2
+    ],
+    [
+     "/i8Erc9MnI9BxIqRYagls8rsNZO6.jpg",
+     1920,
+     2
+    ],
+    [
+     "/miGqwm0ZXrh1D0zHJd5SnqENJHE.jpg",
+     1920,
+     2
+    ],
+    [
+     "/ijBx6WyNU94rKKmt1iTkD9N1ujn.jpg",
+     1827,
+     1
+    ],
+    [
+     "/q84Qc9fHlVfzvj7bDhilaGFYopV.jpg",
+     1831,
+     1
+    ],
+    [
+     "/9x97CmZRtV5V4JvMVasfUy7AouF.jpg",
+     1280,
+     1
+    ],
+    [
+     "/d98KLJNxttQuae0CfRHODzdGcXC.jpg",
+     1280,
+     1
+    ],
+    [
+     "/cIbejTlj0pgYO0ZxK6mWHX4oX3S.jpg",
+     1920,
+     0
+    ],
+    [
+     "/1CzvTFbXiwEpsxEVmC0f9aDJhZG.jpg",
+     1280,
+     0
+    ],
+    [
+     "/pSaTEB7mbWgvWyxNcoqzDw2gUIP.jpg",
+     1280,
+     0
+    ],
+    [
+     "/cJk8aGOOavCvuuXB4PDpQyOsDPL.jpg",
+     1280,
+     0
+    ],
+    [
+     "/6mfgRNIM2rUqw48yoRsJ2BncKty.jpg",
+     1280,
+     0
+    ],
+    [
+     "/pfi28eZ7Ebw5bW5LtjWJ0PlDoEg.jpg",
+     1280,
+     0
+    ],
+    [
+     "/aANe8kMlaUTN7mLZrhmDXk870uD.jpg",
+     1280,
+     0
+    ],
+    [
+     "/dYGbtpmhwbM9ZiHKizFc2g6G8VQ.jpg",
+     1280,
+     0
+    ],
+    [
+     "/mpzwsplHlj8kbdKtoyM3DWEBX30.jpg",
+     1920,
+     0
+    ],
+    [
+     "/eunZvoYII8HimkYpfEJSteutIqu.jpg",
+     1831,
+     0
+    ],
+    [
+     "/4T1Yhty2ijq2eTw4JsebgbcFkGB.jpg",
+     1830,
+     0
+    ],
+    [
+     "/iIRWW8CbIAasFOHzYgGCntX7v5i.jpg",
+     1280,
+     0
+    ],
+    [
+     "/igNCFf3A0tLSuai6vb8OYtYcoSM.jpg",
+     1280,
+     0
+    ],
+    [
+     "/vaDkvYfEoB1VqJ9B6aD9oYFl5DA.jpg",
+     3839,
+     0
+    ],
+    [
+     "/rPVfjlFzr22ipL7l7nwt8ZCs3rl.jpg",
+     3839,
+     0
+    ],
+    [
+     "/431nEtRWvMck5JeMZFPN1WDD3ec.jpg",
+     3839,
+     0
+    ]
+   ]
+  },
+  "drive": {
+   "tmdb": 64690,
+   "titulo": "Drive",
+   "original": "Drive",
+   "fecha": "2011-09-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2011-12-28T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Donostia-San Sebastian International Film Festival",
+       "release_date": "2011-09-24T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Festival Internacional de Cinema Negre de Manresa",
+       "release_date": "2011-11-12T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 100,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Suspense",
+    "Crimen"
+   ],
+   "sinopsis": "Durante el día, Driver trabaja en un taller y es conductor especialista de cine, pero, algunas noches de forma esporádica, trabaja como chófer para delincuentes. Shannon, su mentor y jefe, que conoce bien su talento al volante, le busca directores de cine y televisión o criminales que necesiten al mejor conductor para sus fugas, llevándose la correspondiente comisión. Pero el mundo de Driver cambia el día en que conoce a Irene, una guapa vecina que tiene un hijo pequeño y a su marido en la cárcel.",
+   "presupuesto": 15000000,
+   "taquilla": 79713640,
+   "direccion": [
+    "Nicolas Winding Refn",
+    "Newton Thomas Sigel"
+   ],
+   "reparto": [
+    "Ryan Gosling",
+    "Carey Mulligan",
+    "Bryan Cranston",
+    "Albert Brooks",
+    "Oscar Isaac",
+    "Christina Hendricks",
+    "Ron Perlman",
+    "Kaden Leos"
+   ],
+   "fondos": [
+    [
+     "/9e5eRFCgQtrpyMdihe62O68yuZc.jpg",
+     1920,
+     14
+    ],
+    [
+     "/1oaLxMtdn47TWdaty8BwdU4oXhV.jpg",
+     3840,
+     11
+    ],
+    [
+     "/hoyAALgfmjMEK7O1wZ4r8wT91RP.jpg",
+     3840,
+     10
+    ],
+    [
+     "/iymDDg4upZWgpbSeiE1JCjsSPBs.jpg",
+     3840,
+     7
+    ],
+    [
+     "/oeEiUwvqHxWT0XqD3YlViaiJOVD.jpg",
+     3840,
+     7
+    ],
+    [
+     "/vMG0UBz12zaQC19snnq5vjvAJ8t.jpg",
+     1920,
+     7
+    ],
+    [
+     "/9ly9pxGwiB6g5lIZXou2HKXl7ua.jpg",
+     3840,
+     5
+    ],
+    [
+     "/4KEuCoZC81BVqHP4nxBKSovbb8g.jpg",
+     3840,
+     4
+    ],
+    [
+     "/pp8r2M0Bca1HDBnGLktekghNkLI.jpg",
+     3840,
+     4
+    ],
+    [
+     "/rsqEAbjKhbOcDHREVfHWuCs3rmn.jpg",
+     3840,
+     4
+    ],
+    [
+     "/blOvqUsrMipLIHOUv8cqU071Hz6.jpg",
+     3840,
+     4
+    ],
+    [
+     "/kniDMmX13RNP3wTUTrwyPHa1RFD.jpg",
+     3840,
+     4
+    ],
+    [
+     "/uF26Cay5rkSPwLiyL6T6n17aLeN.jpg",
+     3840,
+     4
+    ],
+    [
+     "/xVuAuVgwlCw2XceWLDAUymV1ZGq.jpg",
+     3840,
+     4
+    ],
+    [
+     "/xzLycwNMkF2eci7AM8LRUStTHfm.jpg",
+     3840,
+     3
+    ],
+    [
+     "/wZuQXOiNFqvjs318WM1J6SZ17fc.jpg",
+     3840,
+     3
+    ],
+    [
+     "/2YuUDiaAB1oDbfhGVb2KqNeGwds.jpg",
+     3840,
+     3
+    ],
+    [
+     "/caff68Oh9wrGsQLK51wYm8le5u7.jpg",
+     3840,
+     3
+    ],
+    [
+     "/oakFfqRzFJKQsitSqxF3rKTUxv4.jpg",
+     3840,
+     3
+    ],
+    [
+     "/a0h2BzTJaEFYHecTr1oMmIgxRZh.jpg",
+     3840,
+     3
+    ],
+    [
+     "/5oaerFIjlUw0hEYILdOTShKr68U.jpg",
+     1920,
+     3
+    ],
+    [
+     "/3jZ7aGtq2x1xTe9KjiCyewZAlRH.jpg",
+     2144,
+     3
+    ],
+    [
+     "/nVI3gsXi2T0R739MrGGn7zWwdF8.jpg",
+     3840,
+     3
+    ],
+    [
+     "/e0aS5E2JIE0qHAkxIohW3BV86aZ.jpg",
+     2560,
+     3
+    ],
+    [
+     "/3qJZsHl5FqforoBEVspnWX6JtfK.jpg",
+     3840,
+     3
+    ],
+    [
+     "/gaLpTP3h5jTK2Nl1ViwhDHWOF7h.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2ohbUQl5NVqB7gBp8MZHf3JvOd7.jpg",
+     2128,
+     2
+    ],
+    [
+     "/neqzBbcRycUCJehYEfVXhWcfizI.jpg",
+     1920,
+     2
+    ],
+    [
+     "/sqaoRllZ9o3sbkOQ7GvgRNy74nk.jpg",
+     3840,
+     1
+    ],
+    [
+     "/fmDsdTMKP2mGrcDJ16g6DJ7etXn.jpg",
+     3840,
+     1
+    ],
+    [
+     "/sAWTbC6Mz64mrCMYOdjz4Ti9ga9.jpg",
+     3840,
+     1
+    ],
+    [
+     "/a4elUhV7XOVyTQWjuenZOS07nhg.jpg",
+     3840,
+     1
+    ],
+    [
+     "/dxbS2AKBcHFq03qFNzT0Yvi7834.jpg",
+     3840,
+     1
+    ],
+    [
+     "/kphdqFDPnXbauGUXbkyPEAWdIgu.jpg",
+     1280,
+     1
+    ],
+    [
+     "/bcFjd0gNqo9GzQLmRdzf7biYnS1.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ivqr7wYJcwIUBMA8jfDANJIR4w5.jpg",
+     1920,
+     1
+    ]
+   ]
+  },
+  "parasitos": {
+   "tmdb": 1309516,
+   "titulo": "More Animated Worker and Parasite",
+   "original": "More Animated Worker and Parasite",
+   "fecha": null,
+   "es": [],
+   "min": 2,
+   "temporadas": [],
+   "generos": [
+    "Animación"
+   ],
+   "sinopsis": "",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Suzanne Dargie"
+   ],
+   "reparto": [],
+   "fondos": []
+  },
+  "resplandor": {
+   "tmdb": 694,
+   "titulo": "El resplandor",
+   "original": "The Shining",
+   "fecha": "1980-05-23",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastian Film Festival",
+       "release_date": "1980-09-25T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid / Barcelona",
+       "release_date": "1980-12-19T00:00:00.000Z",
+       "type": 2
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1988-10-28T00:00:00.000Z",
+       "type": 6
+      }
+     ]
+    }
+   ],
+   "min": 146,
+   "temporadas": [],
+   "generos": [
+    "Terror",
+    "Suspense"
+   ],
+   "sinopsis": "Jack Torrance se traslada, junto a su mujer y a su hijo, al impresionante hotel Overlook, en Colorado, para encargarse del mantenimiento del mismo durante la temporada invernal, en la que permanece cerrado y aislado por la nieve. Su idea es escribir su novela al tiempo que cuida de las instalaciones durante esos largos y solitarios meses de invierno, pero desde su llegada al hotel, Jack comienza a padecer inquietantes transtornos de personalidad, al mismo tiempo que en el lugar comienzan a suceder diversos fenómenos paranormales.",
+   "presupuesto": 19000000,
+   "taquilla": 50312025,
+   "direccion": [
+    "John Alcott",
+    "Stanley Kubrick"
+   ],
+   "reparto": [
+    "Jack Nicholson",
+    "Shelley Duvall",
+    "Danny Lloyd",
+    "Scatman Crothers",
+    "Barry Nelson",
+    "Philip Stone",
+    "Joe Turkel",
+    "Anne Jackson"
+   ],
+   "fondos": [
+    [
+     "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+     1920,
+     27
+    ],
+    [
+     "/mmd1HnuvAzFc4iuVJcnBrhDNEKr.jpg",
+     3840,
+     25
+    ],
+    [
+     "/dQMjySqD3rC8hSueCw3inXRJmIU.jpg",
+     2412,
+     14
+    ],
+    [
+     "/hWbC1ix65Ln7GySSvt6oe31A9GY.jpg",
+     2520,
+     12
+    ],
+    [
+     "/3N9UcnCJRyLE2B4ZTbxIpWqL4aQ.jpg",
+     2000,
+     8
+    ],
+    [
+     "/2CrV8d8r8XcUW4SRjACFXoly1E8.jpg",
+     1280,
+     8
+    ],
+    [
+     "/x1vmewr9K7sXOvwhntlUoorf12k.jpg",
+     1920,
+     8
+    ],
+    [
+     "/yQ7AR0T0dFJcEfR9g4J8vyeiHCl.jpg",
+     3000,
+     7
+    ],
+    [
+     "/jWHagVuSoWOluZwPyFctAyU6NHd.jpg",
+     3840,
+     6
+    ],
+    [
+     "/9WyZkJjQOibjZUhKr4C6JlUZ5C1.jpg",
+     2535,
+     6
+    ],
+    [
+     "/bs3PHgG3FEapj1vT3SPnyeEU6Sy.jpg",
+     2520,
+     6
+    ],
+    [
+     "/k1qmP045Mz0wu7BRY8v07rdEF65.jpg",
+     3500,
+     6
+    ],
+    [
+     "/vMSSeKBLdosDYlmABdSXRxZQUez.jpg",
+     3500,
+     5
+    ],
+    [
+     "/ntRt1eZkfN7YRPtuSCUYkWxXHzk.jpg",
+     1920,
+     5
+    ],
+    [
+     "/aqqk9IMTFD4sFVjpIKDdHOGVbVx.jpg",
+     2560,
+     4
+    ],
+    [
+     "/d9Y9UuCLPBT0KrZR7yvEFvZcHG5.jpg",
+     1920,
+     4
+    ],
+    [
+     "/3eBK57pZdc2zs4P8F3G00M1k25k.jpg",
+     3840,
+     4
+    ],
+    [
+     "/w62tFkuXKkAEV2xL5K1cDEVCSNc.jpg",
+     2048,
+     4
+    ],
+    [
+     "/aaoeC8z5WpmATeZJb9RLdQaF0Ip.jpg",
+     1920,
+     3
+    ],
+    [
+     "/iDRJlpqZFrhqXMZkReezoKoKpsB.jpg",
+     1920,
+     3
+    ],
+    [
+     "/smP7gfdqeoMYyvtIjabHnqscuJ3.jpg",
+     3840,
+     3
+    ],
+    [
+     "/5w8xkdlUCXS4BJ4b1LqRFCkm2S5.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2XsYQi4CKLQJUsEF45Wh5ruw9MM.jpg",
+     1920,
+     3
+    ],
+    [
+     "/pt3xqUqrZtbL3MK0aa4n04UzNDy.jpg",
+     3840,
+     3
+    ],
+    [
+     "/3Y4XbWq7qfGoXHfUeGu7ehzdt9d.jpg",
+     2641,
+     3
+    ],
+    [
+     "/g5ZDJkv9ywPgtd5YWwHKlSpnAZZ.jpg",
+     3840,
+     3
+    ],
+    [
+     "/32b4iRNlLw6t5dVhDps9ugN5qhz.jpg",
+     3840,
+     3
+    ],
+    [
+     "/s3eCRJfdCSva3Vi3KzGCSD8ZW77.jpg",
+     3840,
+     3
+    ],
+    [
+     "/7CawDnRAjsVnWa4WApzCm0UB1sI.jpg",
+     1920,
+     2
+    ],
+    [
+     "/mLOQk7w3a1ac5HnxyeC9bhO4Eru.jpg",
+     3840,
+     2
+    ],
+    [
+     "/Qnq6aJ65PGKc3YJNjKg3UTlZKu.jpg",
+     3840,
+     2
+    ],
+    [
+     "/nsdlqiQ6A1yoBk4zcRGTAxEfNvT.jpg",
+     3840,
+     2
+    ],
+    [
+     "/lEqwBnJxiLFbjadBcDi2B2FrsDF.jpg",
+     3840,
+     2
+    ],
+    [
+     "/bnwCKp6Zi2S6qMMevXUHkjPORZZ.jpg",
+     3840,
+     2
+    ],
+    [
+     "/uwP1nM9luk8tl7IcIlXTnwYrcqI.jpg",
+     3840,
+     2
+    ],
+    [
+     "/cjnGef23XJK8D3ICH4eQQPeVeKe.jpg",
+     1920,
+     2
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Misiones cruzadas 2",
+    1579433
+   ],
+   [
+    "Las nuevas desventuras de Cliff Booth",
+    1457866
+   ],
+   [
+    "El Ángel Guardián",
+    1562642
+   ],
+   [
+    "किंग",
+    1145110
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "GROTESQQQUE -グロテスク-",
+    1313587
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "En nombre de otro",
+    1623160
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Fatherland",
+    1437696
+   ],
+   [
+    "ఆకాశం లో ఒక తార",
+    1322273
+   ],
+   [
+    "వృషకర్మ",
+    1395627
+   ]
+  ],
+  "tv": [
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "너의 그라운드",
+    302986
+   ],
+   [
+    "A paso lento e intenso",
+    256726
+   ],
+   [
+    "Emily en París",
+    82596
+   ],
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Eşref Tek",
+    337372
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "Nocturno",
+    292741
+   ],
+   [
+    "Dalia Morada",
+    297430
+   ],
+   [
+    "Nuestro Mundo de Maravillas",
+    294484
+   ],
+   [
+    "Firefly Wedding",
+    320909
+   ],
+   [
+    "Rompiendo el hielo",
+    283428
+   ],
+   [
+    "Los diarios de la boticaria",
+    220542
+   ],
+   [
+    "Tulsa King",
+    153312
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "From",
+    124364
+   ],
+   [
+    "后会友期",
+    338938
+   ],
+   [
+    "Yellowjackets",
+    117488
+   ],
+   [
+    "Tokyo Revengers",
+    105009
+   ]
+  ]
+ }
+}
