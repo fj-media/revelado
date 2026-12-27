@@ -1,0 +1,68 @@
+{
+ "out": "salida/joyas-espanol",
+ "ficha": "JOYAS ESCONDIDAS · CINE ESPAÑOL",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/p1l5gVWc4Ki9im1S6TUnGIMiv8q.jpg",
+  "fx": 0.75,
+  "etiqueta": "JOYAS ESCONDIDAS · CINE ESPAÑOL",
+  "titulo": [
+   "Se nos",
+   "escaparon"
+  ],
+  "frase": "Cinco películas españolas que merecían mucho más público."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "Arrebato",
+   "datos": "1980 · IVÁN ZULUETA",
+   "img": "https://image.tmdb.org/t/p/original/nxU6wMyWycOIZHFZ7OnuRSDCQwe.jpg",
+   "fx": 0.5,
+   "texto": "Un director en crisis recibe una cinta de un joven obsesionado con el cine. Zulueta la convirtió en una película de terror sobre mirar demasiado, y hoy es de culto."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Los cronocrímenes",
+   "datos": "2007 · NACHO VIGALONDO",
+   "img": "https://image.tmdb.org/t/p/original/hw3Bd5vqbCLSqLjSJ3cySgZ6AQ0.jpg",
+   "fx": 0.5,
+   "texto": "Un bosque, una casa, una máquina y un hombre que se cruza consigo mismo. Con cuatro personajes, Vigalondo armó un bucle temporal de relojería en su primer largo."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Stockholm",
+   "datos": "2013 · RODRIGO SOROGOYEN",
+   "img": "https://image.tmdb.org/t/p/original/ijpvcY138IqXIYLadDEp8Pe186g.jpg",
+   "fx": 0.4,
+   "texto": "Un chico y una chica se conocen en una fiesta y él la sigue hasta su casa. Se pagó en parte con micromecenazgo, y Javier Pereira ganó el Goya a actor revelación."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Magical Girl",
+   "datos": "2014 · CARLOS VERMUT",
+   "img": "https://image.tmdb.org/t/p/original/egc58xYjYWSu9nWMuzgkN6WF7Fb.jpg",
+   "fx": 0.5,
+   "texto": "Un padre quiere cumplir el deseo de su hija enferma, un vestido de anime, y eso lo arrastra a algo mucho peor. Ganó la Concha de Oro en San Sebastián."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Verano 1993",
+   "datos": "2017 · CARLA SIMÓN",
+   "img": "https://image.tmdb.org/t/p/original/bHJAhudZcPekkLakahcd2aAVVcQ.jpg",
+   "fx": 0.5,
+   "texto": "Una niña se va a vivir al campo con sus tíos tras perder a su madre. Carla Simón lo cuenta a la altura de sus ojos, y ganó el premio a la mejor ópera prima en la Berlinale."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/lEDIZ3MqlbikCZ9BOM0KRsTnwb6.jpg",
+  "fx": 0.5,
+  "titulo": "Cinco películas para ver antes de que se te escapen otra vez.",
+  "pregunta": "¿Cuál añadirías tú?"
+ }
+}
