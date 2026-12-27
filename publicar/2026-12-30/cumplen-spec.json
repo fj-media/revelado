@@ -1,0 +1,68 @@
+{
+ "out": "salida/cumplen",
+ "ficha": "EFEMÉRIDES",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/3iB7FvqE8t6wS2Itw0KNsv0zNRE.jpg",
+  "fx": 0.5,
+  "etiqueta": "EFEMÉRIDES · 2027",
+  "titulo": [
+   "Cumplen años",
+   "en 2027"
+  ],
+  "frase": "Cinco películas con aniversario redondo en el año que empieza."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "Cantando bajo la lluvia",
+   "datos": "75 AÑOS · 1952 · STANLEY DONEN Y GENE KELLY",
+   "img": "https://image.tmdb.org/t/p/original/8e2ATtiqwBuoIJLLDbUL9uOSorO.jpg",
+   "fx": 0.5,
+   "texto": "Una película sobre el día en que el cine aprendió a hablar. Cuenta el salto del mudo al sonoro riéndose de los micrófonos escondidos entre las plantas y de las estrellas con una voz imposible."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "La guerra de las galaxias",
+   "datos": "50 AÑOS · 1977 · GEORGE LUCAS",
+   "img": "https://image.tmdb.org/t/p/original/4qCqAdHcNKeAHcK8tJ8wNJZa9cx.jpg",
+   "fx": 0.85,
+   "texto": "El 25 de mayo de 1977 cambió lo que era un estreno de verano. Ganó seis Óscar, casi todos técnicos, e Industrial Light & Magic nació para poder hacerla."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Titanic",
+   "datos": "30 AÑOS · 1997 · JAMES CAMERON",
+   "img": "https://image.tmdb.org/t/p/original/AjoaBmNAmEPkAcQyhOk08u0mCcu.jpg",
+   "fx": 0.42,
+   "texto": "Fue la primera película en pasar de los 1.000 millones de dólares en taquilla. En los Óscar igualó a Ben-Hur con once estatuillas, un récord que hoy comparte también con El retorno del rey."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "No es país para viejos",
+   "datos": "20 AÑOS · 2007 · JOEL Y ETHAN COEN",
+   "img": "https://image.tmdb.org/t/p/original/aFZZrbHkv5j0KxJ2sfRXv9AuyJ3.jpg",
+   "fx": 0.5,
+   "texto": "Con Anton Chigurh, Javier Bardem fue el primer actor español en ganar un Óscar. La película se llevó cuatro, entre ellos el de mejor película, y apenas tiene música: la amenaza es el silencio."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "[REC]",
+   "datos": "20 AÑOS · 2007 · JAUME BALAGUERÓ Y PACO PLAZA",
+   "img": "https://image.tmdb.org/t/p/original/jjkxE61xTYyj04W6R5SPcEIncjy.jpg",
+   "fx": 0.5,
+   "texto": "Una reportera, unos bomberos y un edificio de Barcelona cerrado a cal y canto, todo visto por la cámara del programa. Hollywood la rehízo al año siguiente como Quarantine, y Manuela Velasco ganó el Goya a actriz revelación."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/6MUf1aCivr1xggIYpnxPjCpU8Qr.jpg",
+  "fx": 0.5,
+  "titulo": "Cinco aniversarios y ninguna ha envejecido.",
+  "pregunta": "¿Cuál vuelves a ver este año?"
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "out": "salida/reel-espana.mp4",
+ "ficha": "RODADO EN ESPAÑA",
+ "animo": "calido",
+ "semilla": 8,
+ "intro": {
+  "img": "https://image.tmdb.org/t/p/original/brER2PEYyY1IwJS2Eb3nsbREIHc.jpg",
+  "fx": 0.5,
+  "titulo": "Cinco veces que España hizo de otro sitio",
+  "sub": "y casi nadie se dio cuenta"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "https://image.tmdb.org/t/p/original/dvpI6tpJXvYuLyWIzjHZYUU3co2.jpg",
+   "fx": 0.33,
+   "titulo": "Lawrence de Arabia",
+   "datos": "1962 · DAVID LEAN",
+   "texto": "Áqaba no está en Jordania: la levantaron en la playa del Algarrobico, en Carboneras (Almería)."
+  },
+  {
+   "n": 2,
+   "img": "https://image.tmdb.org/t/p/original/uHAegONU8DrJPC4wJXBy0FqBFZZ.jpg",
+   "fx": 0.5,
+   "titulo": "Doctor Zhivago",
+   "datos": "1965 · DAVID LEAN",
+   "texto": "Su Moscú se construyó en Canillas, en Madrid. La nieve de pleno verano era sal, sábanas y cera."
+  },
+  {
+   "n": 3,
+   "img": "https://image.tmdb.org/t/p/original/zZv1ZgglS80WvBktQUBBEooVqqH.jpg",
+   "fx": 0.65,
+   "titulo": "El bueno, el feo y el malo",
+   "datos": "1966 · SERGIO LEONE",
+   "texto": "El cementerio de Sad Hill está en Santo Domingo de Silos (Burgos). Sus 5.000 tumbas se rehicieron en 2019."
+  },
+  {
+   "n": 4,
+   "img": "https://image.tmdb.org/t/p/original/oRXH3SrHhPejQkhnri5v0EHxHcb.jpg",
+   "fx": 0.5,
+   "titulo": "Indiana Jones y la última cruzada",
+   "datos": "1989 · STEVEN SPIELBERG",
+   "texto": "La persecución del tanque se rodó en el desierto de Tabernas, y la escena de las gaviotas, en la playa de Mónsul."
+  },
+  {
+   "n": 5,
+   "img": "https://image.tmdb.org/t/p/original/4kTINu9mv2YV1PqFqPGG1FZMnhi.jpg",
+   "fx": 0.15,
+   "titulo": "Juego de tronos",
+   "datos": "SERIE · TEMPORADA 7",
+   "texto": "El ataque del dragón al convoy de los Lannister se rodó en Cáceres."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/eoCSp75lxatmIa6aGqfnzwtbttd.jpg",
+  "fx": 0.5,
+  "titulo": "¿Cuál has pisado sin saberlo?",
+  "sub": "Guárdalo para tu próxima escapada"
+ }
+}
