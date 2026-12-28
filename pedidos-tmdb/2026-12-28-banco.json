@@ -1,0 +1,8 @@
+{"titulos":[
+ {"id":"soga","tipo":"movie","buscar":"Rope","anio":1948},
+ {"id":"solo","tipo":"movie","buscar":"High Noon","anio":1952},
+ {"id":"cleo","tipo":"movie","buscar":"Cléo from 5 to 7","anio":1962},
+ {"id":"doce","tipo":"movie","buscar":"12 Angry Men","anio":1957},
+ {"id":"victoria","tipo":"movie","buscar":"Victoria","anio":2015},
+ {"id":"locke","tipo":"movie","buscar":"Locke","anio":2013}
+]}
