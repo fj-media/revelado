@@ -1,0 +1,9 @@
+{"titulos":[
+ {"id":"apartamento","tipo":"movie","buscar":"The Apartment","anio":1960},
+ {"id":"matrix","tipo":"movie","buscar":"The Matrix","anio":1999},
+ {"id":"pulp","tipo":"movie","buscar":"Pulp Fiction","anio":1994},
+ {"id":"vertigo","tipo":"movie","buscar":"Vertigo","anio":1958},
+ {"id":"killbill","tipo":"movie","buscar":"Kill Bill: Vol. 1","anio":2003},
+ {"id":"heat","tipo":"movie","buscar":"Heat","anio":1995},
+ {"id":"chinatown","tipo":"movie","buscar":"Chinatown","anio":1974}
+],"tendencias":true}
