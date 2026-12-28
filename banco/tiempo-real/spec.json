@@ -1,0 +1,68 @@
+{
+ "out": "banco/tiempo-real",
+ "ficha": "EN TIEMPO REAL",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/keyICocrAYLQrCJllaBWvxRRuWM.jpg",
+  "fx": 0.9,
+  "etiqueta": "LISTAS · EN TIEMPO REAL",
+  "titulo": [
+   "El reloj",
+   "no miente"
+  ],
+  "frase": "Cinco películas que no se saltan ni un minuto de su historia."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "La soga",
+   "datos": "1948 · ALFRED HITCHCOCK",
+   "img": "https://image.tmdb.org/t/p/original/gnoaacaApiPMQFyYVFPGzoBGwVh.jpg",
+   "fx": 0.5,
+   "texto": "Un crimen y una cena en el mismo piso de Nueva York, sin salir de él. Hitchcock rodó tomas de unos diez minutos, lo que cabía en la cámara, y escondió cortes en espaldas que tapan el objetivo. Fue su primera película en color."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Solo ante el peligro",
+   "datos": "1952 · FRED ZINNEMANN",
+   "img": "https://image.tmdb.org/t/p/original/75tAJRvvnKoR3haj7s9l7G0nuJ2.jpg",
+   "fx": 0.5,
+   "texto": "El tren llega a mediodía y los relojes no dejan de recordarlo. La espera del sheriff dura casi lo mismo que la película, y Gary Cooper ganó con ella el Óscar al mejor actor."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Doce hombres sin piedad",
+   "datos": "1957 · SIDNEY LUMET",
+   "img": "https://image.tmdb.org/t/p/original/9CEb1xVkk6Mhusxw2gTsDsuZt8v.jpg",
+   "fx": 0.5,
+   "texto": "Doce jurados, una sala y un veredicto que tiene que ser unánime. Casi toda la película pasa entre esas cuatro paredes, y fue el primer largometraje de Sidney Lumet."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Cleo de 5 a 7",
+   "datos": "1962 · AGNÈS VARDA",
+   "img": "https://image.tmdb.org/t/p/original/2pa31zLJKBBFT6PALQZDhJDWILt.jpg",
+   "fx": 0.5,
+   "texto": "Una cantante espera en París el resultado de una prueba médica. Varda la sigue minuto a minuto, con rótulos que marcan la hora, y solo hace una trampa: el título. La película va de las cinco a las seis y media."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Victoria",
+   "datos": "2015 · SEBASTIAN SCHIPPER",
+   "img": "https://image.tmdb.org/t/p/original/muqEmOk95efTc0iUUEwxErC3kJQ.jpg",
+   "fx": 0.15,
+   "texto": "Una noche en Berlín en un solo plano de unos 140 minutos. Salió al tercer intento, el 27 de abril de 2014, entre las 4:30 y las 7 de la mañana. La protagonista es la barcelonesa Laia Costa."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/elxTFe9UKANeFI24FnvruRHsyKp.jpg",
+  "fx": 0.5,
+  "titulo": "Aquí el tiempo de la película es el tuyo.",
+  "pregunta": "¿Cuál aguantarías sin pestañear?"
+ }
+}
