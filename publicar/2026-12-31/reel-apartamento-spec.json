@@ -1,0 +1,60 @@
+{
+ "stills": [
+  [
+   "https://image.tmdb.org/t/p/original/bZO1SiSwBpOvSsI2bytPjY4M0ry.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/vf9i1CrY7HCPv7Qw83RWqSHR40e.jpg",
+   0.32
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/7WwFqPaIL3eQ57KruID5eNQK5zu.jpg",
+   0.3
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/t39CyVHcZRqod7bnGDhdrYiTPpw.jpg",
+   0.6
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/bN0NDzsT3oZuuzhttN1gNgok0Ic.jpg",
+   0.3
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/oIVwVO92dOPg579Rr48Wy9vX40k.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/yD8spwqFW5G8VDMj01yaokUJ4Td.jpg",
+   0.2
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/gxNVpK5veZERXc0t8HIlHv7Iteu.jpg",
+   0.3
+  ]
+ ],
+ "wavs": [
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 01",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 02",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 03",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 04",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 05",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 06",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 07",
+  "audio/2026-12-31-apartamento (recorte manual de todo.wav: 0-4,64-9,10-13,22-19,90-26,13-32,82-36,82-fin) 08"
+ ],
+ "texts": [
+  "La oficina de El apartamento parece no acabarse nunca.",
+  "Filas y filas de mesas iguales, hasta perderse al fondo.",
+  "Pero el decorado era mucho más pequeño de lo que parece.",
+  "El decorador Alexandre Trauner fue encogiendo las mesas a medida que se alejaban de la cámara.",
+  "Detrás se sentaban personas cada vez más bajas, y al final, figuras recortadas.",
+  "La película ganó cinco Óscar, entre ellos el de mejor película y el de dirección artística.",
+  "Y una de sus escenas más famosas pasa en Nochevieja.",
+  "¿Ya sabes qué ver esta noche?"
+ ],
+ "ficha": "EL APARTAMENTO · 1960",
+ "out": "publicar/2026-12-31/reel-apartamento.mp4",
+ "musica": "musica.py calido",
+ "portada": "https://image.tmdb.org/t/p/original/bZO1SiSwBpOvSsI2bytPjY4M0ry.jpg"
+}
