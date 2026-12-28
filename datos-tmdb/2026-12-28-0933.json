@@ -1,0 +1,1814 @@
+{
+ "titulos": {
+  "apartamento": {
+   "tmdb": 284,
+   "titulo": "El apartamento",
+   "original": "The Apartment",
+   "fecha": "1960-06-21",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1962-12-23T00:00:00.000Z",
+       "type": 2
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1963-12-19T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 125,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "C.C. Baxter es un modesto pero ambicioso empleado de una compañía de seguros de Manhattan. Está soltero y vive solo en un discreto apartamento que presta ocasionalmente a sus superiores para sus citas amorosas. Tiene la esperanza de que estos favores le sirvan para mejorar su posición en la empresa. Pero la situación cambia cuando se enamora de una ascensorista que resulta ser la amante de uno de los jefes que usan su apartamento.",
+   "presupuesto": 3000000,
+   "taquilla": 25000000,
+   "direccion": [
+    "Joseph LaShelle",
+    "Billy Wilder"
+   ],
+   "reparto": [
+    "Jack Lemmon",
+    "Shirley MacLaine",
+    "Fred MacMurray",
+    "Ray Walston",
+    "Jack Kruschen",
+    "David Lewis",
+    "Hope Holiday",
+    "Joan Shawlee"
+   ],
+   "fondos": [
+    [
+     "/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+     1280,
+     21
+    ],
+    [
+     "/1HSgkvoOyr47cSNKgDLbRYhEoMq.jpg",
+     2964,
+     18
+    ],
+    [
+     "/rzdQXrK37OBArogzCk7inEaW0mS.jpg",
+     1600,
+     15
+    ],
+    [
+     "/8KFVtQfRzSYHsMHDTaI9BU7MX9i.jpg",
+     3840,
+     12
+    ],
+    [
+     "/bCrlhcXK5oTyXRvT9JXGysRrt3Q.jpg",
+     1920,
+     12
+    ],
+    [
+     "/6FQmuTDPd7YxGKYjiesh54VeJ69.jpg",
+     3840,
+     11
+    ],
+    [
+     "/5s1IVBJaKOJjDeri20Qt5NtITa1.jpg",
+     1920,
+     10
+    ],
+    [
+     "/2L8U8rUyWeFTb6n1egTNeJsEsvj.jpg",
+     1451,
+     9
+    ],
+    [
+     "/dnVSyxG8JfhUEenophtaUHEU4K7.jpg",
+     3840,
+     6
+    ],
+    [
+     "/jkoTBcX1tifDBzdhXGSAcKGd9Ih.jpg",
+     1280,
+     6
+    ],
+    [
+     "/vf9i1CrY7HCPv7Qw83RWqSHR40e.jpg",
+     1920,
+     5
+    ],
+    [
+     "/t39CyVHcZRqod7bnGDhdrYiTPpw.jpg",
+     3840,
+     5
+    ],
+    [
+     "/bN0NDzsT3oZuuzhttN1gNgok0Ic.jpg",
+     1920,
+     4
+    ],
+    [
+     "/gLSBEKcLFl0i4wGupEyHZe3zZbN.jpg",
+     1451,
+     3
+    ],
+    [
+     "/omo2nGr3NaYZQfbaro4MaEsSQhb.jpg",
+     1280,
+     3
+    ],
+    [
+     "/bZO1SiSwBpOvSsI2bytPjY4M0ry.jpg",
+     1451,
+     2
+    ],
+    [
+     "/dJw0lAke3OqhwVsHhb07wJtdEBR.jpg",
+     1442,
+     2
+    ],
+    [
+     "/h5dvx50vPRqBMxo4w4mGe7fAjZg.jpg",
+     1436,
+     2
+    ],
+    [
+     "/bJpKoUIjGlZKxZcZTsIcG6zZeYO.jpg",
+     1440,
+     2
+    ],
+    [
+     "/gxNVpK5veZERXc0t8HIlHv7Iteu.jpg",
+     2901,
+     2
+    ],
+    [
+     "/wj5TdnChkx8NwcIrtIOkOV7j7Tx.jpg",
+     2901,
+     2
+    ],
+    [
+     "/oIVwVO92dOPg579Rr48Wy9vX40k.jpg",
+     1920,
+     2
+    ],
+    [
+     "/yD8spwqFW5G8VDMj01yaokUJ4Td.jpg",
+     1451,
+     2
+    ],
+    [
+     "/zM8tKDNOSfGVYscR1c2s2hp80cL.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ohdo62fES0FJzg5hyLGtlKZBe3A.jpg",
+     1600,
+     1
+    ],
+    [
+     "/br2qnz9AQV5oYtXgbHJ2ZkEdz4e.jpg",
+     3648,
+     1
+    ],
+    [
+     "/sELcoXSuCaTUwE03Pf4zX5nKVa7.jpg",
+     1280,
+     1
+    ],
+    [
+     "/mPBWlOaNkKGwsq0UeBYzx3VEP9z.jpg",
+     1280,
+     1
+    ],
+    [
+     "/7WwFqPaIL3eQ57KruID5eNQK5zu.jpg",
+     1280,
+     1
+    ],
+    [
+     "/7IIiNGeU4u0Q4noc8NoWgngSwtb.jpg",
+     1280,
+     1
+    ],
+    [
+     "/o4OK0gylO9aDhodRaww1daJVMo8.jpg",
+     1920,
+     1
+    ],
+    [
+     "/1iHzQpOGsTcjOJW3TXLGXxyCZ96.jpg",
+     1920,
+     1
+    ],
+    [
+     "/2P5CaoknbgjVL2hmHubBSJlePQ9.jpg",
+     2048,
+     1
+    ],
+    [
+     "/8r3pI0pxwHFKs1bUiUSU251MUTl.jpg",
+     1920,
+     0
+    ],
+    [
+     "/8CUmPm9pmAAqsISYncP7sigrkjL.jpg",
+     1920,
+     0
+    ],
+    [
+     "/meDmKcdESAHQVbSW1MCoY6EbbMu.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "matrix": {
+   "tmdb": 603,
+   "titulo": "Matrix",
+   "original": "The Matrix",
+   "fecha": "1999-03-31",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1999-06-25T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "2012-05-05T00:00:00.000Z",
+       "type": 2
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "20th Anniversary 4K Re-Release",
+       "release_date": "2021-12-03T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 138,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Ciencia ficción"
+   ],
+   "sinopsis": "Thomas Anderson lleva una doble vida: por el día es programador en una importante empresa de software, y por la noche un hacker informático llamado Neo. Su vida no volverá a ser igual cuando unos misteriosos personajes le inviten a descubrir la respuesta a la pregunta que no le deja dormir: ¿qué es Matrix?",
+   "presupuesto": 63000000,
+   "taquilla": 463517383,
+   "direccion": [
+    "Bill Pope",
+    "Lana Wachowski",
+    "Lilly Wachowski"
+   ],
+   "reparto": [
+    "Keanu Reeves",
+    "Laurence Fishburne",
+    "Carrie-Anne Moss",
+    "Hugo Weaving",
+    "Gloria Foster",
+    "Joe Pantoliano",
+    "Marcus Chong",
+    "Julian Arahanga"
+   ],
+   "fondos": [
+    [
+     "/icmmSD4vTTDKOq2vvdulafOGw93.jpg",
+     1920,
+     29
+    ],
+    [
+     "/8K9qHeM6G6QjQN0C5XKFGvK5lzM.jpg",
+     1920,
+     25
+    ],
+    [
+     "/ncEsesgOJDNrTUED89hYbA117wo.jpg",
+     1920,
+     21
+    ],
+    [
+     "/fNG7i7RqMErkcqhohV2a6cV1Ehy.jpg",
+     1920,
+     21
+    ],
+    [
+     "/waCRuAW5ocONRehP556vPexVXA9.jpg",
+     3840,
+     20
+    ],
+    [
+     "/oCkOhekO65sH5o3UnnWPStYHEnv.jpg",
+     2362,
+     18
+    ],
+    [
+     "/m8jVrOxO0ZpGXRgauzfqSGoJGc0.jpg",
+     1920,
+     18
+    ],
+    [
+     "/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+     3840,
+     13
+    ],
+    [
+     "/3jG51VWbG66hOfU3M077ne24hQx.jpg",
+     3840,
+     9
+    ],
+    [
+     "/uOOV8brs8VyF9JFTjsK5a9hIDab.jpg",
+     1920,
+     8
+    ],
+    [
+     "/nZi1IAiLS4UyW3PVWwN7XZWVX3M.jpg",
+     1920,
+     8
+    ],
+    [
+     "/lrtSb1skJayPydZk0OSMAKjBOVe.jpg",
+     2560,
+     7
+    ],
+    [
+     "/kik1N9YUFznqlTixMPlzk59KzFF.jpg",
+     1920,
+     7
+    ],
+    [
+     "/5L0RxqIZQivZPxAcM9Yssd9lKqn.jpg",
+     3840,
+     7
+    ],
+    [
+     "/y0jFVsgbvPE3AJqNxIPRhM7pWrO.jpg",
+     1920,
+     7
+    ],
+    [
+     "/ByDf0zjLSumz1MP1cDEo2JWVtU.jpg",
+     1920,
+     7
+    ],
+    [
+     "/a1tiAYcSwnpyTVhxzcSfaZBl9qF.jpg",
+     1920,
+     6
+    ],
+    [
+     "/nPbI1lVsNEyX4cqspCXkvL4qsas.jpg",
+     1920,
+     6
+    ],
+    [
+     "/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+     3840,
+     5
+    ],
+    [
+     "/aCZn8eiNAXZgSWJt5RCyyqQFSN.jpg",
+     3840,
+     4
+    ],
+    [
+     "/96WHK0TiIslmM8rGVIejMtMtaPG.jpg",
+     1920,
+     4
+    ],
+    [
+     "/n2nm4aZRmXyJ9LT4xQX9X6ThcP7.jpg",
+     1920,
+     4
+    ],
+    [
+     "/wkzeNsJjQBYCzkbiI2jxWnlrwR6.jpg",
+     3840,
+     4
+    ],
+    [
+     "/6jegmM3iwxjvdGBXaijS6nIPWm6.jpg",
+     1920,
+     3
+    ],
+    [
+     "/zaPzgyxua4ieJUKYR1WSX6f5VMQ.jpg",
+     3840,
+     3
+    ],
+    [
+     "/gc9megeBhYAwDCcFrJ3mumYrIJw.jpg",
+     1920,
+     3
+    ],
+    [
+     "/tqUDu1kYPTGguhIpN55mb1i1ly5.jpg",
+     1920,
+     3
+    ],
+    [
+     "/Avuo1MX1Rh1YLJNNuyMSXFoo36w.jpg",
+     2844,
+     2
+    ],
+    [
+     "/hbYhwN0fIizOift86w68VWTdn9l.jpg",
+     1920,
+     2
+    ],
+    [
+     "/qdbesOjJnIOpwB2LPSK7h4c1XRC.jpg",
+     1920,
+     2
+    ],
+    [
+     "/4qOXI73IeA227XS2blFNraLjVYf.jpg",
+     1920,
+     2
+    ],
+    [
+     "/1MGML95JFuLS2krozCakjolXeMy.jpg",
+     1920,
+     2
+    ],
+    [
+     "/gr9FgfgvkMmbKmjsz9SkAOn8Igu.jpg",
+     1280,
+     2
+    ],
+    [
+     "/y0A0bNb6Rql9jvY3D35jzyjnCXx.jpg",
+     1422,
+     2
+    ],
+    [
+     "/5XiPB406LiOh8hfFejcoFCXb1L3.jpg",
+     3104,
+     2
+    ],
+    [
+     "/818v5Tjf9F8wzheLrc7DoCzL5Up.jpg",
+     3088,
+     2
+    ]
+   ]
+  },
+  "pulp": {
+   "tmdb": 680,
+   "titulo": "Pulp Fiction",
+   "original": "Pulp Fiction",
+   "fecha": "1994-09-10",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1995-01-13T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "re-release",
+       "release_date": "2017-07-07T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 154,
+   "temporadas": [],
+   "generos": [
+    "Suspense",
+    "Crimen",
+    "Comedia"
+   ],
+   "sinopsis": "Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando llega la hora de trabajar, ambos deben ponerse manos a la obra. Su misión: recuperar un misterioso maletín.",
+   "presupuesto": 8000000,
+   "taquilla": 213928762,
+   "direccion": [
+    "Andrzej Sekuła",
+    "Quentin Tarantino"
+   ],
+   "reparto": [
+    "John Travolta",
+    "Samuel L. Jackson",
+    "Uma Thurman",
+    "Bruce Willis",
+    "Ving Rhames",
+    "Harvey Keitel",
+    "Eric Stoltz",
+    "Tim Roth"
+   ],
+   "fondos": [
+    [
+     "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+     2631,
+     37
+    ],
+    [
+     "/w7RDIgQM6bLT7JXtH4iUQd3Iwxm.jpg",
+     1753,
+     23
+    ],
+    [
+     "/52StM7zDmcjeKxWkW55X5LtoLQi.jpg",
+     1920,
+     19
+    ],
+    [
+     "/eDMZmfnH50DDboUxTRnOYYpE9aY.jpg",
+     2318,
+     17
+    ],
+    [
+     "/9pGM43a9VmXxwIxmhJoiDkcB2hT.jpg",
+     3000,
+     14
+    ],
+    [
+     "/19joFuQ6YTkcru4rvOf8b9CIjjg.jpg",
+     2900,
+     12
+    ],
+    [
+     "/ih6mIvRzQ9uayDZ5R4rfRWq1Cm4.jpg",
+     1753,
+     11
+    ],
+    [
+     "/7AR20EehD6HxHU0mUTetQKHCxUd.jpg",
+     2502,
+     11
+    ],
+    [
+     "/cOGysF4SXauEKz18mFGmkZW6O2T.jpg",
+     3840,
+     9
+    ],
+    [
+     "/zlHyF5q27hyA5T6IwlJp0rcyW3R.jpg",
+     2680,
+     8
+    ],
+    [
+     "/7PNSr7qKtdusxuFXb5IyEfQTPlD.jpg",
+     1920,
+     6
+    ],
+    [
+     "/czjqnVYybJjADnprrWAWmjNwaSn.jpg",
+     1920,
+     6
+    ],
+    [
+     "/vrk8HqZ6Q5vaW1fYqTbfupsPpXQ.jpg",
+     1920,
+     6
+    ],
+    [
+     "/5DijBIBF8NNH58732ri3LjKVd8u.jpg",
+     1920,
+     6
+    ],
+    [
+     "/tamCUHl16mptimLh1ZwJ1XH6QOr.jpg",
+     1920,
+     5
+    ],
+    [
+     "/liYaUkNjDejkRuSJlsGQK76tLvg.jpg",
+     1280,
+     5
+    ],
+    [
+     "/5kD1o6exM1RbauVLJjtNzseiM1Q.jpg",
+     3840,
+     4
+    ],
+    [
+     "/bgRpHAo9YV4R494OSuTnt399gee.jpg",
+     1280,
+     4
+    ],
+    [
+     "/zHvJ26ZSePslgZf1DWvFfAXnbAE.jpg",
+     3840,
+     3
+    ],
+    [
+     "/p6hKKKFfvBZpCBQHVoqxoIs4inM.jpg",
+     1635,
+     2
+    ],
+    [
+     "/u68kjtFhoulKVdcYVHUzBai9TTY.jpg",
+     2880,
+     2
+    ],
+    [
+     "/tfaY1QVIhkr4ft1eUk1UP2ZdfCC.jpg",
+     2880,
+     1
+    ],
+    [
+     "/zcXxryVhlbZ2eNG4KSJgUSEuFL5.jpg",
+     2560,
+     1
+    ],
+    [
+     "/jDIqSQypXDRK5Med9apMsO7r6k9.jpg",
+     1280,
+     1
+    ],
+    [
+     "/qj3BUXaVVqK9lWP7zimxambyCNJ.jpg",
+     1440,
+     1
+    ],
+    [
+     "/1vXy0jssjZFwyHLcBDdvUslLLLa.jpg",
+     3840,
+     1
+    ],
+    [
+     "/aGnbW6lsbkwfxC8mhdGZv701CYA.jpg",
+     1280,
+     0
+    ],
+    [
+     "/hfveTGW4H6zcw5WiwjqCdropIUg.jpg",
+     1800,
+     0
+    ],
+    [
+     "/1z0Mh1mVuIkAEqMXDzJwRSiahLm.jpg",
+     3840,
+     0
+    ],
+    [
+     "/1SUIPFsfuNnAQExdbWyawXBGf4v.jpg",
+     3840,
+     0
+    ],
+    [
+     "/t0vJ5SkdOxzECDw4X9IvaXc1o68.jpg",
+     3840,
+     0
+    ],
+    [
+     "/kEMHy177TS3JkpHRRuI00Kufoge.jpg",
+     3840,
+     0
+    ],
+    [
+     "/6IOHGgJ3ntK4t7zqcdDSwelieU7.jpg",
+     1920,
+     0
+    ],
+    [
+     "/syVKdpPl4lAwFRjcNtQ4PAPytVN.jpg",
+     2048,
+     0
+    ],
+    [
+     "/69JJC92pRqEfDrvajJdA15rZMXk.jpg",
+     1705,
+     0
+    ],
+    [
+     "/fkRif2ZH31wBmsIAlsSZZXhGuzy.jpg",
+     1780,
+     0
+    ]
+   ]
+  },
+  "vertigo": {
+   "tmdb": 426,
+   "titulo": "Vértigo",
+   "original": "Vertigo",
+   "fecha": "1958-05-28",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián Film Festival",
+       "release_date": "1958-07-22T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1959-06-29T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "TV3",
+       "release_date": "2006-04-01T00:00:00.000Z",
+       "type": 6
+      },
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1989-01-06T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 120,
+   "temporadas": [],
+   "generos": [
+    "Misterio",
+    "Romance",
+    "Suspense"
+   ],
+   "sinopsis": "Scottie Fergusson es un detective de la policía de San Francisco que padece de vértigo. Cuando un compañero cae al vacío desde una cornisa mientras persiguen a un delincuente, Scottie decide retirarse. Gavin Elster, un viejo amigo del colegio, lo contrata para que vigile a su esposa Madeleine, una bella mujer que está obsesionada con su pasado.",
+   "presupuesto": 2479000,
+   "taquilla": 7808900,
+   "direccion": [
+    "Robert Burks",
+    "Alfred Hitchcock"
+   ],
+   "reparto": [
+    "James Stewart",
+    "Kim Novak",
+    "Barbara Bel Geddes",
+    "Tom Helmore",
+    "Henry Jones",
+    "Raymond Bailey",
+    "Ellen Corby",
+    "Konstantin Shayne"
+   ],
+   "fondos": [
+    [
+     "/77aHwg1SCy89rfvQtiruPU58qEV.jpg",
+     1920,
+     11
+    ],
+    [
+     "/rtVwkTqllcmyY4TVOycgVBHppWf.jpg",
+     3840,
+     9
+    ],
+    [
+     "/7wt1DA7duYtUitwZs4ChV3VYGRx.jpg",
+     1920,
+     8
+    ],
+    [
+     "/nbuxx2Vfl4SK6rRKOeHyVjXg6uE.jpg",
+     1920,
+     6
+    ],
+    [
+     "/hHPOXC2DjG5OJkydhhnLy3OGPYB.jpg",
+     1920,
+     6
+    ],
+    [
+     "/s3Eeszg2RVAnrB9XqtB83VI1Ogp.jpg",
+     2216,
+     6
+    ],
+    [
+     "/oVDkfWqMMTNryxq60eQdVMMYaw7.jpg",
+     1920,
+     5
+    ],
+    [
+     "/s1EHEOuhbdnTFMccWcU8mvkvXv3.jpg",
+     1830,
+     5
+    ],
+    [
+     "/tsoBXSRD34TTvgOnS3EAtBCDMCN.jpg",
+     1361,
+     5
+    ],
+    [
+     "/AtSpl8N9TbDB9nVXkEBTKFv72yj.jpg",
+     1578,
+     5
+    ],
+    [
+     "/4udTK6mZ8zR2aCE0b0spddWWzMZ.jpg",
+     1920,
+     5
+    ],
+    [
+     "/y26a4Lettw0PqluxwUl1dkNKssF.jpg",
+     1920,
+     4
+    ],
+    [
+     "/97Nv4cIsVaf8nesmpjNW5uWWQY3.jpg",
+     1920,
+     4
+    ],
+    [
+     "/iYy6rzC6WPLu6Af5GcsyjVgxrsk.jpg",
+     1600,
+     4
+    ],
+    [
+     "/A76s95M3nkIyTuloSF98N7kI15h.jpg",
+     1303,
+     4
+    ],
+    [
+     "/ystPzu4QM2FZmDwF7kWv6al4U7Z.jpg",
+     1280,
+     4
+    ],
+    [
+     "/b8wEcc5htVRqgDIYoHLIoqa8L57.jpg",
+     1828,
+     4
+    ],
+    [
+     "/45t5WSsNzxMENTI8t3VokTLnsOy.jpg",
+     1578,
+     4
+    ],
+    [
+     "/uh4G9ACPMZ32EpsorJrBvaFUUZ5.jpg",
+     1280,
+     3
+    ],
+    [
+     "/n8ytIZgSKRgiGQajtb4U5WQYGUR.jpg",
+     1280,
+     3
+    ],
+    [
+     "/jIuMn6PEQ0fIE2Hl6doK6B0bw7z.jpg",
+     1920,
+     3
+    ],
+    [
+     "/qm9VG7W5uV9Z0gkRkxpd3zLWGGW.jpg",
+     1920,
+     3
+    ],
+    [
+     "/7qXV61S55bvWLU9zFj3Gp6F5Qs.jpg",
+     3840,
+     3
+    ],
+    [
+     "/5zKeHHFYfuyH0KFR7h3IYnOHL7v.jpg",
+     3696,
+     3
+    ],
+    [
+     "/t90bhvPYQBNdCCyv16odJrOrMuB.jpg",
+     2500,
+     3
+    ],
+    [
+     "/lqX1KgntcCcHU35DVIY6JfHE8Sw.jpg",
+     1310,
+     3
+    ],
+    [
+     "/61YXq1TIb7khclzp2rT9meKm52t.jpg",
+     1733,
+     3
+    ],
+    [
+     "/ks2Krr7dvGGrYpf8uHUBtPthYHK.jpg",
+     1823,
+     3
+    ],
+    [
+     "/yXUAga79yxiHZ6gsmyWk54vAm1d.jpg",
+     1811,
+     3
+    ],
+    [
+     "/vFxZsttTVWDlGooE2fxM4FGA60L.jpg",
+     1817,
+     3
+    ],
+    [
+     "/6pNczs7HUVs5C0CtQW6EnJao8Ts.jpg",
+     1791,
+     3
+    ],
+    [
+     "/wAgoIHVXHtMdZXO0CrXoeTwJEXA.jpg",
+     1822,
+     3
+    ],
+    [
+     "/aOCx4lsOB5JK1LxkiQWq4Vw2nTz.jpg",
+     1766,
+     3
+    ],
+    [
+     "/leh2pDBF0SXQCSvh0qABzKxKQry.jpg",
+     1817,
+     3
+    ],
+    [
+     "/4n6ZYtNi0w83rVOMyHlxtWabXW5.jpg",
+     1826,
+     3
+    ],
+    [
+     "/jiRleiOcpuXFWtCbJfPfrFyJ36f.jpg",
+     1796,
+     3
+    ]
+   ]
+  },
+  "killbill": {
+   "tmdb": 24,
+   "titulo": "Kill Bill: Volumen 1",
+   "original": "Kill Bill: Vol. 1",
+   "fecha": "2003-10-10",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2004-03-05T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 111,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Crimen"
+   ],
+   "sinopsis": "Uma Thurman es una asesina que, el día de su boda, es atacada por los miembros de la banda de su jefe, Bill (David Carradine). Logra sobrevivir al ataque, aunque queda en coma. Cinco años después despierta con un trozo de metal en la cabeza y un gran deseo de venganza en su corazón.",
+   "presupuesto": 30000000,
+   "taquilla": 180906076,
+   "direccion": [
+    "Robert Richardson",
+    "Quentin Tarantino"
+   ],
+   "reparto": [
+    "Uma Thurman",
+    "Lucy Liu",
+    "Vivica A. Fox",
+    "Daryl Hannah",
+    "David Carradine",
+    "Michael Søren Madsen",
+    "Julie Dreyfus",
+    "Chiaki Kuriyama"
+   ],
+   "fondos": [
+    [
+     "/lVy5Zqcty2NfemqKYbVJfdg44rK.jpg",
+     1920,
+     23
+    ],
+    [
+     "/4nV8HonU5h8NyvF6sJX4q1PYtt9.jpg",
+     2502,
+     13
+    ],
+    [
+     "/gPA8Th4CyuL5IeTzHE2THkxihkU.jpg",
+     1920,
+     12
+    ],
+    [
+     "/ibS07SKBUAUiJE4FxL65K3hpwHa.jpg",
+     1920,
+     8
+    ],
+    [
+     "/xfBmht9jbpOHA7fGr6SRjDfnMJC.jpg",
+     2502,
+     8
+    ],
+    [
+     "/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+     1920,
+     7
+    ],
+    [
+     "/p3WiF8qYS7Qp17YRYgrFh7gf9P9.jpg",
+     3840,
+     7
+    ],
+    [
+     "/4nGRusJJGw4q4bfvsxyXDZFHqNO.jpg",
+     1920,
+     4
+    ],
+    [
+     "/toBh6jTjwM2z9q44k0z5wBfIOr4.jpg",
+     3840,
+     4
+    ],
+    [
+     "/e8zFlwOCIj9HJbOkTOmFybbdr5b.jpg",
+     1920,
+     4
+    ],
+    [
+     "/7qbiAq6ISLp6dWCQ7pxsTMs9Gfn.jpg",
+     1920,
+     4
+    ],
+    [
+     "/4iixrSSeS6bVd6QitZxz6sg9VKa.jpg",
+     2560,
+     4
+    ],
+    [
+     "/hnlQG0ZPFdLagItF2XquT1yynEl.jpg",
+     1280,
+     4
+    ],
+    [
+     "/k9Ps0EsrTnqbQ4oTTWx628BQ2TW.jpg",
+     1920,
+     3
+    ],
+    [
+     "/ldnt0O6Utnz9roPe15uzc91WNqT.jpg",
+     1280,
+     3
+    ],
+    [
+     "/aMHPflEXye2nOt3nBm2Qf7ruCH5.jpg",
+     1280,
+     3
+    ],
+    [
+     "/oGZ9M60lbNx8InmB064zhg6DHj1.jpg",
+     1600,
+     3
+    ],
+    [
+     "/fQ1IUeZCCLq7vI5xtylj6bHIuZF.jpg",
+     1920,
+     2
+    ],
+    [
+     "/jF7Mj31eOEM1jtDftm8A3ngmUsJ.jpg",
+     1920,
+     2
+    ],
+    [
+     "/pCzubBRvlhj0aXfDNyKVNG6t54o.jpg",
+     2800,
+     2
+    ],
+    [
+     "/iz3zwjKo17qR6ztgKLAa3b69aV1.jpg",
+     1394,
+     2
+    ],
+    [
+     "/12G47koazH36z9psTnx8BAQSVLp.jpg",
+     1415,
+     2
+    ],
+    [
+     "/IW7u0BB9GJm6ua86DdakCGUdxC.jpg",
+     1406,
+     2
+    ],
+    [
+     "/368Qzx69FKm6dQQDN1Zd3rqUP66.jpg",
+     2560,
+     2
+    ],
+    [
+     "/4BOwSKPwtPDCkTKqlJHAZDS6X9g.jpg",
+     1920,
+     1
+    ],
+    [
+     "/tUQC6z0gWCeEX37zMAPm1up9sCv.jpg",
+     1920,
+     1
+    ],
+    [
+     "/cJvzsnvYxjTX3prpH5hCxbRxzx6.jpg",
+     2844,
+     1
+    ],
+    [
+     "/pN7tIX7O0Z4DMHaoHrizeBLyJAG.jpg",
+     1920,
+     1
+    ],
+    [
+     "/q9c72UBcWtEDeECANcPVihOEMo8.jpg",
+     2844,
+     1
+    ],
+    [
+     "/ezDT6Q1igMW53o3Q187vCgzt6B5.jpg",
+     1280,
+     1
+    ],
+    [
+     "/vHaQhAb1HlWTbPK2HOk43UTeFHZ.jpg",
+     1558,
+     1
+    ],
+    [
+     "/spKRtTZlP81EfotIMnUGsPLaThe.jpg",
+     2361,
+     1
+    ],
+    [
+     "/i44pQzO6wwkYFolKrmlhFdOamfZ.jpg",
+     1280,
+     1
+    ],
+    [
+     "/ckVmycesxSpv7EYOAIoUVuVktmn.jpg",
+     3840,
+     1
+    ],
+    [
+     "/7ihdthD0gXepFbT4yMdzZt7vYd3.jpg",
+     2844,
+     1
+    ],
+    [
+     "/aLYqAYUcEbF8ZCceLHOu6eho0Zj.jpg",
+     2048,
+     1
+    ]
+   ]
+  },
+  "heat": {
+   "tmdb": 949,
+   "titulo": "Heat",
+   "original": "Heat",
+   "fecha": "1995-12-15",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1996-02-21T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 170,
+   "temporadas": [],
+   "generos": [
+    "Crimen",
+    "Drama",
+    "Acción"
+   ],
+   "sinopsis": "Neil McCauley es un experto ladrón. Su filosofía consiste en vivir sin ataduras que puedan constituir un obstáculo, si las cosas se complican. Su banda la forman criminales profesionales tan cualificados que pueden impresionar incluso al detective Vincent Hanna. Pero Hannah vive tan obsesionado con su trabajo que llega incluso a poner en peligro su relación sentimental. Cuando la banda de McCauley prepara el golpe definitivo y el equipo de Hannah intenta evitarlo, cada uno de ellos comprende que tiene que vérselas con una de las mentes más brillantes a la que se ha enfrentado en su carrera.",
+   "presupuesto": 60000000,
+   "taquilla": 187400000,
+   "direccion": [
+    "Michael Mann",
+    "Dante Spinotti"
+   ],
+   "reparto": [
+    "Al Pacino",
+    "Robert De Niro",
+    "Val Kilmer",
+    "Jon Voight",
+    "Tom Sizemore",
+    "Diane Venora",
+    "Amy Brenneman",
+    "Ashley Judd"
+   ],
+   "fondos": [
+    [
+     "/kMRdsjSHifqGZPfHdZIS8YfNMk0.jpg",
+     2048,
+     19
+    ],
+    [
+     "/xKsnZDERG1dk95wuZ5q9iks3OL3.jpg",
+     3840,
+     18
+    ],
+    [
+     "/6N1uy1r66mXHefU3gG9ePZgijCW.jpg",
+     3840,
+     18
+    ],
+    [
+     "/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+     1920,
+     16
+    ],
+    [
+     "/X7zKxmyrVmYCfcyvDgVLH8iNzA.jpg",
+     3840,
+     15
+    ],
+    [
+     "/kYQAOe9uveHOkHrGI1d6QQlEWSy.jpg",
+     1920,
+     15
+    ],
+    [
+     "/5JaR6UEoCJJLtLpqFOVMY4O4R7P.jpg",
+     3840,
+     13
+    ],
+    [
+     "/pUpT5mFiNYRPd49eI3B8tbL99os.jpg",
+     3840,
+     9
+    ],
+    [
+     "/TxtPI9fjREyF8Pia4DJkrcGh9L.jpg",
+     2048,
+     9
+    ],
+    [
+     "/j71GLg3m1q4cLeZJ3xJ52sMSBRd.jpg",
+     1920,
+     8
+    ],
+    [
+     "/45DqE4uDzuznkI9o5cW8EZEnm82.jpg",
+     1920,
+     8
+    ],
+    [
+     "/A9fYmLtIy11fQtlpAyxcs9d3Ejq.jpg",
+     1920,
+     7
+    ],
+    [
+     "/rfEXNlql4CafRmtgp2VFQrBC4sh.jpg",
+     1920,
+     5
+    ],
+    [
+     "/nTOeNclfJfNvstEj6gBPohV4KVI.jpg",
+     1280,
+     4
+    ],
+    [
+     "/8Xmq8ZZiuWXNy7xPsMVDPEAgNuJ.jpg",
+     2289,
+     4
+    ],
+    [
+     "/oBht8Nb6EbjhBVUb7LPPevYmzpc.jpg",
+     1280,
+     3
+    ],
+    [
+     "/ncCSpPpyS07U0sL7Z5WgKMt4TSw.jpg",
+     1920,
+     3
+    ],
+    [
+     "/pZWNj1i052nLbtC3gU4qKrPVsAL.jpg",
+     1280,
+     3
+    ],
+    [
+     "/gp6hL2JPCVNcspRo6n36sOuLMK6.jpg",
+     3840,
+     2
+    ],
+    [
+     "/wWoVqNp1iIlpMBRxyWBUmstcCOl.jpg",
+     1920,
+     2
+    ],
+    [
+     "/2mviJBZac1Zh2LlleaYO2dMkkxK.jpg",
+     1920,
+     1
+    ],
+    [
+     "/gndZ51GNkmGGGi9jT2eqbJuzyt8.jpg",
+     1920,
+     1
+    ],
+    [
+     "/tSFBOTaV5fDnO1JDI95wyRllj3c.jpg",
+     3840,
+     1
+    ],
+    [
+     "/jxuzfjnAtrKH2irr2JzlUZpw4pT.jpg",
+     1600,
+     1
+    ],
+    [
+     "/bugf3cRp8Y27znc4dpUCL8sZtI9.jpg",
+     3840,
+     0
+    ],
+    [
+     "/44tS393ybVNcDrK3kdm3gHirI92.jpg",
+     1280,
+     0
+    ],
+    [
+     "/65PK7lgzLib7romiX49ma46mX9U.jpg",
+     3840,
+     0
+    ],
+    [
+     "/hN6PvgsKrwyxGvxiaOfumzuK0Ea.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tiQsnPvd1NNt1EnbLQGgN1lb6nS.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tgnv1AX1XtD3ugJ2dhbvWLB8Stv.jpg",
+     3840,
+     0
+    ],
+    [
+     "/shctnbCG2Ex1zZztsarG4b7LKQ8.jpg",
+     1424,
+     0
+    ],
+    [
+     "/jYBEcUc37y2kg94a0FAEsJclgP2.jpg",
+     1424,
+     0
+    ],
+    [
+     "/2BVO3ukv0kT2rgKundEypupAcZH.jpg",
+     1600,
+     0
+    ],
+    [
+     "/cKihLdbVqigs5h7C6VoYl4u7MgJ.jpg",
+     2176,
+     0
+    ],
+    [
+     "/enqTwABmcGkAOyGo5iV299WG2Jp.jpg",
+     3840,
+     0
+    ],
+    [
+     "/fUr5NTHqAbyzOqE0BxHf3ydCVi6.jpg",
+     1412,
+     0
+    ]
+   ]
+  },
+  "chinatown": {
+   "tmdb": 829,
+   "titulo": "Chinatown",
+   "original": "Chinatown",
+   "fecha": "1974-06-20",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1974-12-16T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 130,
+   "temporadas": [],
+   "generos": [
+    "Crimen",
+    "Misterio",
+    "Suspense"
+   ],
+   "sinopsis": "Los Ángeles, 1937. El detective Gittes, especializado en divorcios, recibe la visita de la esposa de Mulwray, el jefe del Servicio de Aguas de la ciudad, que sospecha que su marido la engaña. Al mismo tiempo, Gittes descubre que los agricultores acusan a Mulwray de corrupción por su negativa a construir un pantano que paliaría la sequía que sufren. Poco después, el escándalo salta a la prensa, pero la cosa se complica cuando una mujer se presenta en el despacho de Gittes con una sorprendente revelación.",
+   "presupuesto": 6000000,
+   "taquilla": 30000000,
+   "direccion": [
+    "John A. Alonzo",
+    "Roman Polanski"
+   ],
+   "reparto": [
+    "Jack Nicholson",
+    "Faye Dunaway",
+    "John Huston",
+    "Perry Lopez",
+    "Burt Young",
+    "John Hillerman",
+    "Darrell Zwerling",
+    "Roman Polanski"
+   ],
+   "fondos": [
+    [
+     "/bsoAg22remHKL5O0xJH0m9DX6Pu.jpg",
+     2560,
+     15
+    ],
+    [
+     "/eJ6kPtua2rEvjxHdCtnIobXJZSf.jpg",
+     1920,
+     14
+    ],
+    [
+     "/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+     1920,
+     8
+    ],
+    [
+     "/hkz8VV0gKmTBzPlnBb3TFAKjqUz.jpg",
+     1920,
+     5
+    ],
+    [
+     "/nGFwmyLV2VByQslsiyJh0yqlaiG.jpg",
+     3840,
+     4
+    ],
+    [
+     "/mJPpZhMlaWNxtPABBM4BZj7XJbL.jpg",
+     1280,
+     2
+    ],
+    [
+     "/8jAQvUDR1GGz3NAN26q9zcyPB2x.jpg",
+     1920,
+     2
+    ],
+    [
+     "/gvzJyFZHHKVP1s7EN1NRiXnNtLT.jpg",
+     1920,
+     2
+    ],
+    [
+     "/ZwC7dUDUc08Zq5c4fsaKvljOXo.jpg",
+     1920,
+     2
+    ],
+    [
+     "/p7soTIKAUZdHk2FzVdWoHflCZ5U.jpg",
+     1920,
+     1
+    ],
+    [
+     "/we7vCT9Evgjenh3Cx98noLSFu44.jpg",
+     1439,
+     1
+    ],
+    [
+     "/ibAetoSaPJ5Ur8zPTahGvR99zf9.jpg",
+     1434,
+     1
+    ],
+    [
+     "/hR5z9snfaHY5D95vQFLNhvM4WSO.jpg",
+     1435,
+     1
+    ],
+    [
+     "/8DvIyyGBC7r8bAT9erIPAK0aCsQ.jpg",
+     2000,
+     1
+    ],
+    [
+     "/r10J4L6P1w3RFS3VyLPGcl3OJXU.jpg",
+     2000,
+     1
+    ],
+    [
+     "/jloYgLLoQ4AqGVy5iRSn0AimqXL.jpg",
+     1349,
+     1
+    ],
+    [
+     "/o061vODoZ9qZmIiLr1uhcXzBqPg.jpg",
+     3648,
+     1
+    ],
+    [
+     "/hK57RhJxs2wqPerepW8zcAM63fk.jpg",
+     1920,
+     1
+    ],
+    [
+     "/uHEFq1AchHYfrxC2hsBHAP5Homg.jpg",
+     3040,
+     1
+    ],
+    [
+     "/qdMLJl0zfMhJJoTp1NlCWqeFrLE.jpg",
+     2279,
+     1
+    ],
+    [
+     "/nJexgkwMXDNcxkLHpQ1YPOPloLK.jpg",
+     1920,
+     0
+    ],
+    [
+     "/2qP3Yku5JyJsGLujXSyhJg54nKL.jpg",
+     1920,
+     0
+    ],
+    [
+     "/8tGnx8xJbEsDpQFcmvBrFUBI8wA.jpg",
+     1920,
+     0
+    ],
+    [
+     "/s6Xf6vkk3Z1VN4vYUpY94hU8oXx.jpg",
+     1920,
+     0
+    ],
+    [
+     "/AljIdl1bJG0HbDGu46xudzWOOv1.jpg",
+     1920,
+     0
+    ],
+    [
+     "/eKdRA87j3rrKG58jk9ZRg85LHzq.jpg",
+     3840,
+     0
+    ],
+    [
+     "/awU7MKMRJOKcz07ADfyeXuvoF2C.jpg",
+     3840,
+     0
+    ],
+    [
+     "/aiWVZCrH0EuLYXL67jQ7KNOyk4W.jpg",
+     1920,
+     0
+    ],
+    [
+     "/oMpTbmyvEWmmbZ5UvlpnsanU2hK.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mGbhRceee9IkO4YZuMhmqViLhQU.jpg",
+     1920,
+     0
+    ],
+    [
+     "/dankSTdOeOpfClaiJPrxno9q4TE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/AqeBUM6cAqAYVJi4EBujHWo0rE0.jpg",
+     1920,
+     0
+    ],
+    [
+     "/dtfa8OGXFexAvFP2lF3XUB2NKht.jpg",
+     1920,
+     0
+    ],
+    [
+     "/gFbmFzeT7nmkicZGMmgZIeXr4ci.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zNQvleEl9OpywWVl7aAe2SY2SwX.jpg",
+     3072,
+     0
+    ],
+    [
+     "/wdkNLfOpkAdGxl7Me8UbLIWaDr3.jpg",
+     3840,
+     0
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Soldado fantasma",
+    1562642
+   ],
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Digger",
+    1248832
+   ],
+   [
+    "Las nuevas desventuras de Cliff Booth",
+    1457866
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "Misiones cruzadas 2",
+    1579433
+   ],
+   [
+    "किंग",
+    1145110
+   ],
+   [
+    "ఆకాశం లో ఒక తార",
+    1322273
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "GROTESQQQUE -グロテスク-",
+    1313587
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Fatherland",
+    1437696
+   ]
+  ],
+  "tv": [
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "Los crímenes de Åre",
+    224021
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "A paso lento e intenso",
+    256726
+   ],
+   [
+    "スピリットサークル",
+    341099
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "Ludwig",
+    243360
+   ],
+   [
+    "Black Clover",
+    73223
+   ],
+   [
+    "La caja azul",
+    207347
+   ],
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "Bichos raros",
+    343816
+   ],
+   [
+    "Dragon Ball Super: Beerus",
+    312359
+   ],
+   [
+    "너의 그라운드",
+    302986
+   ],
+   [
+    "Joya sagrada",
+    258862
+   ],
+   [
+    "Emily en París",
+    82596
+   ],
+   [
+    "万相之王",
+    337989
+   ],
+   [
+    "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship",
+    283692
+   ],
+   [
+    "Dalia Morada",
+    297430
+   ],
+   [
+    "Los diarios de la boticaria",
+    220542
+   ]
+  ]
+ }
+}
