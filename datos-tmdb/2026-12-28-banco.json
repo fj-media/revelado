@@ -1,0 +1,1060 @@
+{
+ "titulos": {
+  "soga": {
+   "tmdb": 1580,
+   "titulo": "La soga",
+   "original": "Rope",
+   "fecha": "1948-02-18",
+   "es": [],
+   "min": 80,
+   "temporadas": [],
+   "generos": [
+    "Suspense",
+    "Crimen",
+    "Drama"
+   ],
+   "sinopsis": "A casa de dos estudiantes van llegando los invitados a una especie de fiesta de fin de curso. El invitado que más temen es su tutor y profesor, un astuto criminólogo que sostiene que el crimen perfecto no existe, aunque ellos se han propuesto demostrar lo contrario. En efecto, con su llegada crece cada vez más la tensión y el nerviosismo de los jóvenes. Y no es para menos, porque tienen un cadáver encerrado en el arcón que sirve de mesa para la cena. Cuando, al final de la fiesta, profesor y alumnos se quedan solos, los errores y contradicciones en que éstos incurren son tales que el profesor empieza a comprender que han asesinado al joven invitado que han estado esperando en vano toda la noche.",
+   "presupuesto": 1500000,
+   "taquilla": 2200000,
+   "direccion": [
+    "Joseph A. Valentine",
+    "Alfred Hitchcock",
+    "William V. Skall"
+   ],
+   "reparto": [
+    "James Stewart",
+    "John Dall",
+    "Farley Granger",
+    "Cedric Hardwicke",
+    "Constance Collier",
+    "Douglas Dick",
+    "Edith Evanson",
+    "Dick Hogan"
+   ],
+   "fondos": [
+    [
+     "/81LX4wktTXWEXjLNlkHTmJm7tRu.jpg",
+     1456,
+     7
+    ],
+    [
+     "/bQcThyxtODJ1gVxWZpPsLuFa46J.jpg",
+     1456,
+     5
+    ],
+    [
+     "/gnoaacaApiPMQFyYVFPGzoBGwVh.jpg",
+     1280,
+     3
+    ],
+    [
+     "/zpKgoe9Iawtb8rK4cBCpyZvo0nN.jpg",
+     1920,
+     3
+    ],
+    [
+     "/gp41h7Ax4Is4BmBhWBU1c7eOIsw.jpg",
+     1440,
+     2
+    ],
+    [
+     "/u69sdw5otRdB5g365TCpfiZjP8y.jpg",
+     1440,
+     2
+    ],
+    [
+     "/obF4Pr3gJAYP1oTCu2J8Cg8etiS.jpg",
+     1280,
+     2
+    ],
+    [
+     "/5nXYA9tzSmeOHDxqF9qCAcvqDie.jpg",
+     1456,
+     1
+    ],
+    [
+     "/1L75uOi6YuNwzDjmBFY93qBOgOC.jpg",
+     1456,
+     1
+    ],
+    [
+     "/zkXKWwHeREAkVLqL93FYoxLvjKm.jpg",
+     1456,
+     1
+    ],
+    [
+     "/8JhZLi7QiQkEOsRJWxIf4Txeng3.jpg",
+     1440,
+     1
+    ],
+    [
+     "/9ttzb5X6NkCuVfIkhZLLsSSpFmG.jpg",
+     1440,
+     1
+    ],
+    [
+     "/1JW8Qek3mrbKTa1FF6yl6Kuc2zh.jpg",
+     1440,
+     1
+    ],
+    [
+     "/wiRBj0UHHxhMe8dNKAh1DexkIIR.jpg",
+     1440,
+     1
+    ],
+    [
+     "/rAzKvH5dmITZwqX2P5zStjfWOAh.jpg",
+     1920,
+     1
+    ],
+    [
+     "/8yTsLTh3hTa8B3qLLhcq0QR1zTO.jpg",
+     1439,
+     1
+    ],
+    [
+     "/sy23i6nNKAsGqM8LI6vYvCHb8Gt.jpg",
+     3840,
+     1
+    ],
+    [
+     "/gsnMWt5EaKGEci2tuLk61oTA4xo.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ltiwj0eBwDsjwl0n3Yk1rC0sVQX.jpg",
+     1390,
+     1
+    ],
+    [
+     "/i75Dorx8WZdDpWNmuLRgzf43uP2.jpg",
+     1471,
+     1
+    ],
+    [
+     "/8WjDLXzhtyciO00T0ivmAdSQKFg.jpg",
+     1920,
+     1
+    ],
+    [
+     "/v6W8RGH8bsPs0w6VDYdIyc9F4pK.jpg",
+     3840,
+     1
+    ],
+    [
+     "/oaqxxa3dBB5LVFvyTa4vOo1ufpv.jpg",
+     1325,
+     1
+    ],
+    [
+     "/tv5MwdpwtaIAfOBQ2xNhugGuz3x.jpg",
+     1280,
+     0
+    ],
+    [
+     "/o9GbARHQyXUUuY08xmuL6Vwh3sk.jpg",
+     1440,
+     0
+    ],
+    [
+     "/1xUVHD7jkYtu20hPnWn6bSqmeUg.jpg",
+     1440,
+     0
+    ],
+    [
+     "/899x59L7knEeTEww1hwzhjxCyus.jpg",
+     1440,
+     0
+    ],
+    [
+     "/t93VKbpu3oHwmhxwrCV3rCwdhO7.jpg",
+     1280,
+     0
+    ],
+    [
+     "/gEn3Br6F6Zp4wkLWFg7abZsooGd.jpg",
+     1280,
+     0
+    ],
+    [
+     "/r6CzjOvl1vIRwmbyNi1ThRrDYuI.jpg",
+     1280,
+     0
+    ],
+    [
+     "/tw4gOjDc6DEG1lyJxAJ4fUQTpzG.jpg",
+     1440,
+     0
+    ],
+    [
+     "/2ZNYmJtToCDvO17XWJatd65Q8nb.jpg",
+     3000,
+     0
+    ],
+    [
+     "/e2he6JY6FKBaXD2BN2Pdt5vrhrT.jpg",
+     1590,
+     0
+    ],
+    [
+     "/a8wlSjl1jrjKBxJxhzQIMGKMhny.jpg",
+     1467,
+     0
+    ],
+    [
+     "/reh6RC98XI4nhIozLoEI2Jm1LyJ.jpg",
+     1467,
+     0
+    ],
+    [
+     "/6nFINaykefO0yE6hIdwrf8neou3.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "solo": {
+   "tmdb": 288,
+   "titulo": "Solo ante el peligro",
+   "original": "High Noon",
+   "fecha": "1952-06-09",
+   "es": [],
+   "min": 84,
+   "temporadas": [],
+   "generos": [
+    "Western"
+   ],
+   "sinopsis": "Will Kane, el sheriff del pequeño pueblo de Hadleyville, acaba de contraer matrimonio con Amy. Los recién casados proyectan trasladarse a la ciudad y abrir un pequeño negocio; pero, de repente, empieza a correr por el pueblo la noticia de que Frank Miller, un criminal que Kane había atrapado y llevado ante la justicia, ha salido de la cárcel y llegará al pueblo en el tren del mediodía para vengarse de Kane. El tiempo va pasando lentamente, pero nadie en el pueblo está dispuesto a ayudar al sheriff.",
+   "presupuesto": 730000,
+   "taquilla": 8000000,
+   "direccion": [
+    "Fred Zinnemann",
+    "Floyd Crosby"
+   ],
+   "reparto": [
+    "Gary Cooper",
+    "Thomas Mitchell",
+    "Lloyd Bridges",
+    "Katy Jurado",
+    "Grace Kelly",
+    "Otto Kruger",
+    "Lon Chaney Jr.",
+    "Harry Morgan"
+   ],
+   "fondos": [
+    [
+     "/6S4gjpkd359UuMLfrnUV1M695DF.jpg",
+     1920,
+     5
+    ],
+    [
+     "/jyUcUMvLdUon3HPjbUdAsm754G6.jpg",
+     1280,
+     2
+    ],
+    [
+     "/raYHhtIDyh3qDS6WdyRzeqjLyIK.jpg",
+     1280,
+     1
+    ],
+    [
+     "/qsDcQVqok01YIcT0zWhe1CNNz1h.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rexJhzo60fzA7ie1RbXyFbujr9A.jpg",
+     3648,
+     1
+    ],
+    [
+     "/qh6RiuakrZFRkoAkSgu8yOmNrt7.jpg",
+     1280,
+     0
+    ],
+    [
+     "/keyICocrAYLQrCJllaBWvxRRuWM.jpg",
+     1454,
+     0
+    ],
+    [
+     "/kgK7buNr53ypHu1gpe9NjL92B17.jpg",
+     1920,
+     0
+    ],
+    [
+     "/2nP5QIJowoohQQBNhdZVxynqo5r.jpg",
+     1920,
+     0
+    ],
+    [
+     "/nzhFZv0EHOStXYUsh0urbp8DzXQ.jpg",
+     1920,
+     0
+    ],
+    [
+     "/2UzNWWgazTq0M88AxeG3zlyfAx3.jpg",
+     1280,
+     0
+    ],
+    [
+     "/xT0kvGitYqWYBUGbftJkS0zQMr1.jpg",
+     1280,
+     0
+    ],
+    [
+     "/bDcJALuH5fDS7W1goOBl0YysQxL.jpg",
+     1597,
+     0
+    ],
+    [
+     "/kn22JB5J8S52faYda3e3NVfGtwo.jpg",
+     1609,
+     0
+    ],
+    [
+     "/tumnKxzN5xGVEIF3uXNpV8om7P3.jpg",
+     3840,
+     0
+    ],
+    [
+     "/8kQxybJGmE5dyW59wVtEOR0c9qa.jpg",
+     2264,
+     0
+    ],
+    [
+     "/8UzhklkaMPv78tiUONv6tQmnxnR.jpg",
+     2228,
+     0
+    ],
+    [
+     "/4LwuYPvWf73UtjMWk6kodAZtEbE.jpg",
+     2232,
+     0
+    ],
+    [
+     "/f5mqGzVLl3rfN96uBMXxLPmaUMM.jpg",
+     2250,
+     0
+    ],
+    [
+     "/1UPcpFTH99PRL2S9atQMiC8g9kI.jpg",
+     2264,
+     0
+    ],
+    [
+     "/dIvD1ar0gYYf618Y6g0W97JSipP.jpg",
+     2221,
+     0
+    ],
+    [
+     "/wXja8oohvboMPWSUvWFzUPWnqiq.jpg",
+     2240,
+     0
+    ],
+    [
+     "/75tAJRvvnKoR3haj7s9l7G0nuJ2.jpg",
+     1457,
+     0
+    ],
+    [
+     "/45sT7gECi8MFKuuy3Co406H0ZIa.jpg",
+     1457,
+     0
+    ],
+    [
+     "/rJLjOUNIqb9NTjOf6L64zei6CYF.jpg",
+     1457,
+     0
+    ],
+    [
+     "/1CCwNPxndN1Oz6tmEyl101dO9A3.jpg",
+     1457,
+     0
+    ],
+    [
+     "/tLbYuXUg0fcINwqkH5IQqHEXo99.jpg",
+     1457,
+     0
+    ],
+    [
+     "/nvxXk9qnyzqkD9kfHb93hMkw2VJ.jpg",
+     1280,
+     0
+    ],
+    [
+     "/axc44wKgWEDJikKTK0bYToT2Y6a.jpg",
+     1280,
+     0
+    ],
+    [
+     "/jKoG8wZv4kpBRHW5kOiL7wBDqDy.jpg",
+     1280,
+     0
+    ],
+    [
+     "/2Xjg85yMEWYXLDQQeTx8gMfrEGJ.jpg",
+     1280,
+     0
+    ],
+    [
+     "/tZW0kluNZtPyjapIlxeJhyftc6w.jpg",
+     1474,
+     0
+    ],
+    [
+     "/vMpC50gN7oU0fWMBB8v8i5QaWo7.jpg",
+     2106,
+     0
+    ],
+    [
+     "/iTWjnGvBejCCTrfiShRh2QLVDGs.jpg",
+     2106,
+     0
+    ],
+    [
+     "/tEk527Ho1rNLx3Ckyn3ILiMDga6.jpg",
+     2560,
+     0
+    ]
+   ]
+  },
+  "cleo": {
+   "tmdb": 499,
+   "titulo": "Cleo de 5 a 7",
+   "original": "Cléo de 5 à 7",
+   "fecha": "1962-04-11",
+   "es": [],
+   "min": 90,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "Cleo, una joven cantante, espera impaciente los resultados de un examen médico. Cuando una adivina que lee las cartas le revela que tiene cáncer y que puede morir, su inquietud aumenta. Tratando de ocupar su tiempo a la espera de los resultados, Cleo conoce a un joven soldado, a punto de partir para hacer el servicio militar en Argelia, al que confía su temor a la muerte.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Agnès Varda",
+    "Jean Rabier",
+    "Paul Bonis",
+    "Alain Levent"
+   ],
+   "reparto": [
+    "Corinne Marchand",
+    "Antoine Bourseiller",
+    "Dominique Davray",
+    "Dorothée Blanck",
+    "Michel Legrand",
+    "José Luis de Vilallonga",
+    "Loye Payen",
+    "Renée Duchateau"
+   ],
+   "fondos": [
+    [
+     "/f16KEgTwVuEu7lieRzWIWGGbg3M.jpg",
+     1500,
+     7
+    ],
+    [
+     "/oyatchDPpS4I9jpIIezFJGrmXcR.jpg",
+     1600,
+     6
+    ],
+    [
+     "/2pa31zLJKBBFT6PALQZDhJDWILt.jpg",
+     1600,
+     4
+    ],
+    [
+     "/yM85az4aotIQftdwV8GhXCNFQIO.jpg",
+     2048,
+     4
+    ],
+    [
+     "/rIJ0F0giHTqDGdY5xWZTN9dJO7E.jpg",
+     1920,
+     4
+    ],
+    [
+     "/lCyeC8ROOzrVBJX8HYl8ofAN9qR.jpg",
+     1920,
+     3
+    ],
+    [
+     "/aMQW85i0eH4XyWU9e6GjMvgv1nv.jpg",
+     1918,
+     0
+    ],
+    [
+     "/t4sDe86WGAdjt1dpq9F0uABRPYb.jpg",
+     1600,
+     0
+    ],
+    [
+     "/elxTFe9UKANeFI24FnvruRHsyKp.jpg",
+     1600,
+     0
+    ],
+    [
+     "/fFqunFmXpAPZSFIljHuDeawFiIQ.jpg",
+     1600,
+     0
+    ],
+    [
+     "/96n2mOd9Hq8X6RE2p9uWrqFUXJA.jpg",
+     1600,
+     0
+    ],
+    [
+     "/6X80rVmO86Nt8Z3shHe2wVJZx9d.jpg",
+     1600,
+     0
+    ],
+    [
+     "/xyrIpc6lb0dti8N6eVYufWxfsWA.jpg",
+     1600,
+     0
+    ],
+    [
+     "/ptiWBXd5sCoZtKcFc2GlBsSG7Sc.jpg",
+     1499,
+     0
+    ],
+    [
+     "/qyyHataRFBQhyGO6C87mPhDIHTQ.jpg",
+     1499,
+     0
+    ],
+    [
+     "/4ClFneqA2TdIyabKG980XLAJbG1.jpg",
+     1600,
+     0
+    ],
+    [
+     "/ngUDzzLlZZZs8aQqzb8Fqbf6h30.jpg",
+     1600,
+     0
+    ],
+    [
+     "/3mBK0KI5GfrMCDxuocsBAcWLuSs.jpg",
+     3840,
+     0
+    ],
+    [
+     "/zyzu6ork4pVH7otqNIoIGOpVnaF.jpg",
+     1280,
+     0
+    ],
+    [
+     "/fqccfrZ9u0seB1sFpS1sWHrA6PB.jpg",
+     1788,
+     0
+    ],
+    [
+     "/rgNPiIchAOO1KlDukMxXDXqYMTY.jpg",
+     1920,
+     0
+    ],
+    [
+     "/5kmLlCh2p6y9EX4CucB5htBsPZZ.jpg",
+     3530,
+     0
+    ],
+    [
+     "/oAMqXNLyDXdQPzbcy1fkdLVH1J0.jpg",
+     2253,
+     0
+    ],
+    [
+     "/yLy9EJ4uK9GovaW4WvoV4f6w9pW.jpg",
+     3005,
+     0
+    ],
+    [
+     "/tBERaeosDCIHmDVIAGZENCVekw2.jpg",
+     3600,
+     0
+    ],
+    [
+     "/p18myo99Fg5WHl9LlmYRrqR6oPo.jpg",
+     1457,
+     0
+    ],
+    [
+     "/rB9fquWWU7uFp3p16cW1sLIgWyY.jpg",
+     1457,
+     0
+    ],
+    [
+     "/rGakQoUO01q9QIRjTvSOMZH1oiU.jpg",
+     1457,
+     0
+    ],
+    [
+     "/iz1pRasx8JDakbQ23W1f9X39nJB.jpg",
+     1457,
+     0
+    ],
+    [
+     "/godJ1RVDLdNE6S7qcS3Fur0mEsl.jpg",
+     1457,
+     0
+    ],
+    [
+     "/317VSQJg4ARrGAvO4KUFyunxc0G.jpg",
+     3648,
+     0
+    ]
+   ]
+  },
+  "doce": {
+   "tmdb": 389,
+   "titulo": "Doce hombres sin piedad",
+   "original": "12 Angry Men",
+   "fecha": "1957-04-10",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1958-02-03T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 92,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "Tras escuchar todos los testimonios y valorar las pruebas presentadas, un jurado popular compuesto por doce hombres tiene que decidir, por unanimidad, si absuelve o condena a muerte a un joven acusado de haber matado a su padre. Al principio, once están completamente convencidos de su culpabilidad y se inclinan por la condena, pero el que discrepa empieza a plantear dudas razonables que, poco a poco, van resquebrajando la inicial seguridad de los demás.",
+   "presupuesto": 397751,
+   "taquilla": 4360000,
+   "direccion": [
+    "Boris Kaufman",
+    "Sidney Lumet"
+   ],
+   "reparto": [
+    "Martin Balsam",
+    "John Fiedler",
+    "Lee J. Cobb",
+    "E.G. Marshall",
+    "Jack Klugman",
+    "Edward Binns",
+    "Jack Warden",
+    "Henry Fonda"
+   ],
+   "fondos": [
+    [
+     "/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+     1920,
+     18
+    ],
+    [
+     "/w4bTBXcqXc2TUyS5Fc4h67uWbPn.jpg",
+     1920,
+     15
+    ],
+    [
+     "/6396QiokQBiTgPgB16nUWxYdM7N.jpg",
+     1920,
+     8
+    ],
+    [
+     "/2ExdVu0AITPediwjpxGEl9e2NuF.jpg",
+     1920,
+     6
+    ],
+    [
+     "/cBUKXPpOYwVzhEwgP36NLpQLY12.jpg",
+     1920,
+     5
+    ],
+    [
+     "/p1nBxgrSu9Ex0Uvci1ItWWCWPlk.jpg",
+     3840,
+     4
+    ],
+    [
+     "/oFuAMAoAEQEAs6bD87Q8BxrAgMf.jpg",
+     1920,
+     4
+    ],
+    [
+     "/9GSvXxJojJ7MM2rzvzSIUNDGfMF.jpg",
+     3840,
+     3
+    ],
+    [
+     "/sDxiYpf26i9b1WxA5CkoCLZScVh.jpg",
+     1920,
+     3
+    ],
+    [
+     "/9CEb1xVkk6Mhusxw2gTsDsuZt8v.jpg",
+     1920,
+     2
+    ],
+    [
+     "/e2uXB2C4Rov55zCz7I2S0HaqeA1.jpg",
+     3616,
+     2
+    ],
+    [
+     "/trmcU0UiwTXZxZbuewOA4gzMjQP.jpg",
+     3840,
+     2
+    ],
+    [
+     "/zqWJfpKq3ooParUqAvQC7XTFcN3.jpg",
+     3680,
+     1
+    ],
+    [
+     "/jIAVPutvymO1W45C2NkmQaFb8pz.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cr1Xmqb9kyUkM5C15A7wdKw9Msy.jpg",
+     1920,
+     0
+    ],
+    [
+     "/tJ1kXgmW9izwKcQ1q3QKPjnH84L.jpg",
+     3691,
+     0
+    ],
+    [
+     "/sJNvZDy9JfoX4BfucL0r8J7Siqz.jpg",
+     3840,
+     0
+    ],
+    [
+     "/9OI1vke0bNdyYDHa6MpIZJ1q2jO.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7XeqG9YTh2PT3jSHlvKCpDzW0CM.jpg",
+     1920,
+     0
+    ],
+    [
+     "/xboJhTkm732VxPDIBqEPF1wk8Be.jpg",
+     1920,
+     0
+    ],
+    [
+     "/6KbaXlUsjb27VqHAwpoiyjFOVaS.jpg",
+     1920,
+     0
+    ],
+    [
+     "/rXFNjKk5NWfeW8juVRFTH8L99fU.jpg",
+     1920,
+     0
+    ],
+    [
+     "/9z3q0VSsOs0jWImMg6D2Xy0AwEw.jpg",
+     1457,
+     0
+    ],
+    [
+     "/asoyUqaNedf7dKuaYGo4ORtXYUI.jpg",
+     1457,
+     0
+    ],
+    [
+     "/vc8H3PGBWDZ0OX7OQt7d0NTvwLe.jpg",
+     1457,
+     0
+    ],
+    [
+     "/baFUeveYPUKs40fvPzw9vmX5WmF.jpg",
+     1457,
+     0
+    ],
+    [
+     "/p9hlTsLcN3P539vaoXHHZlFBqKy.jpg",
+     2916,
+     0
+    ],
+    [
+     "/h5GGWRKJi21rxSpMg8Md0LBlgOq.jpg",
+     2883,
+     0
+    ],
+    [
+     "/5odxEjqx3UuOFQIEU70VOvVlkCF.jpg",
+     2898,
+     0
+    ],
+    [
+     "/za6UYAWXp1faIjIq5179sAEsv42.jpg",
+     2905,
+     0
+    ],
+    [
+     "/ftgvVwbTXhMdl35vlBAtX5p8sMR.jpg",
+     2884,
+     0
+    ],
+    [
+     "/fWTxuH6zWh0dyP4qXDrpIZu0clh.jpg",
+     2895,
+     0
+    ],
+    [
+     "/aaAFNDRYeGbo7nXzxrWP0zFMLnt.jpg",
+     2916,
+     0
+    ],
+    [
+     "/5EU2QlA1NmmbLlQiJ9P5VKC5uag.jpg",
+     2400,
+     0
+    ],
+    [
+     "/woD0I8gYaalyj2Jb7aMqCT8DrWs.jpg",
+     3840,
+     0
+    ],
+    [
+     "/9MXyGrgwOZpxSFV1YthyAgTBMW0.jpg",
+     2741,
+     0
+    ]
+   ]
+  },
+  "victoria": {
+   "tmdb": 320007,
+   "titulo": "Victoria",
+   "original": "Victoria",
+   "fecha": "2015-06-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2015-10-23T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 140,
+   "temporadas": [],
+   "generos": [
+    "Crimen",
+    "Suspense",
+    "Romance"
+   ],
+   "sinopsis": "Rodada en un único plano secuencia, el film tiene como escenario el famoso barrio berlinés de Kreuzberg. La cámara es testigo de todo lo que le pasa a la joven Victoria, una joven española de Berlín, durante dos horas de su vida: desde las cuatro de la mañana hasta las seis: desde que conoce a cuatro jóvenes para los que la noche acaba de empezar, y cómo en ese breve periodo de tiempo le suceden cosas que darán un giro total a su vida.",
+   "presupuesto": 0,
+   "taquilla": 3191971,
+   "direccion": [
+    "Sebastian Schipper",
+    "Sturla Brandth Grøvlen"
+   ],
+   "reparto": [
+    "Laia Costa",
+    "Frederick Lau",
+    "Franz Rogowski",
+    "Max Mauff",
+    "Burak Yiğit",
+    "André Hennicke",
+    "Lena Klenke",
+    "Philipp Kubitza"
+   ],
+   "fondos": [
+    [
+     "/1Z1VPfm5XV5GlLX0bPNijjrpKqu.jpg",
+     1511,
+     3
+    ],
+    [
+     "/4KonmOCyz0qgydL3mTXMdMNtNBS.jpg",
+     1920,
+     2
+    ],
+    [
+     "/t46FKchCOng8AzpAfg91qfmhnbW.jpg",
+     3200,
+     2
+    ],
+    [
+     "/uhAUA9iX2RfR9cUlA5FL6Srscvg.jpg",
+     3200,
+     2
+    ],
+    [
+     "/cE1eHurSNbWWYpdop0yGmcKN1pr.jpg",
+     2304,
+     2
+    ],
+    [
+     "/dGEBDMw3FaUmVGLn4vpjdgoTunk.jpg",
+     3840,
+     2
+    ],
+    [
+     "/oeECtUmktBbKNANgeWodO8sklaB.jpg",
+     1280,
+     2
+    ],
+    [
+     "/iPFLdBGxzlpFcjPPjFDsEDk6z3b.jpg",
+     1920,
+     1
+    ],
+    [
+     "/jBiXDX4tjuLV96gD45hMLXuiUK1.jpg",
+     1280,
+     1
+    ],
+    [
+     "/m98194VQ4EZMXAzrtWRmYMQN67D.jpg",
+     1280,
+     1
+    ],
+    [
+     "/sZ4z2kQyuFeLSTUmuZA5Xt0XdNA.jpg",
+     3000,
+     1
+    ],
+    [
+     "/8ogVRzScFgYFaiTsuAlDOwC202p.jpg",
+     3000,
+     1
+    ],
+    [
+     "/muqEmOk95efTc0iUUEwxErC3kJQ.jpg",
+     3000,
+     1
+    ],
+    [
+     "/qFwA38Bvvi1DWiUsFw8UhXxI82q.jpg",
+     1504,
+     1
+    ],
+    [
+     "/pJlM8Fr47lUASR5fgw2C5Ijd6pb.jpg",
+     1920,
+     0
+    ],
+    [
+     "/3r3cVgnTM8d6EVkJmnMSNgBLVVc.jpg",
+     1920,
+     0
+    ],
+    [
+     "/27F4VEkhM5G2bJ9U25X7RfXDxec.jpg",
+     1920,
+     0
+    ],
+    [
+     "/oTPzLRoLUw4O05sqgAMWjT5lV8.jpg",
+     1920,
+     0
+    ],
+    [
+     "/ircaYb8qi03iJf8TZW3T7Z1SdgS.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "locke": {
+   "tmdb": 210479,
+   "titulo": "Locke",
+   "original": "Locke",
+   "fecha": "2014-04-10",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2014-08-22T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 90,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "sinopsis": "Ivan Locke (Tom Hardy) es un hombre que ha trabajado duro para conseguir su objetivo: llevar una buena vida. Sin embargo, un día, inesperadamente, recibe una llamada que trastoca todo su mundo. Desde ese momento se enfrascará en una peligrosa huida contrarreloj.",
+   "presupuesto": 2000000,
+   "taquilla": 4635300,
+   "direccion": [
+    "Steven Knight",
+    "Χάρης Ζαμπαρλούκος"
+   ],
+   "reparto": [
+    "Tom Hardy",
+    "Ruth Wilson",
+    "Andrew Scott",
+    "Olivia Colman",
+    "Tom Holland",
+    "Ben Daniels",
+    "Bill Milner",
+    "Alice Lowe"
+   ],
+   "fondos": [
+    [
+     "/y6tOSK8QXjnmO2bhlSZ3prVQeyE.jpg",
+     1920,
+     4
+    ],
+    [
+     "/kcLdpQMGZ1ZEHaIf2pWJhXtGIbZ.jpg",
+     1328,
+     2
+    ],
+    [
+     "/5RrU6g9QE58Nug0fw2yWRUmswCA.jpg",
+     1422,
+     2
+    ],
+    [
+     "/9LFk66Se0T3Uw2JPupYxAc6F2Gq.jpg",
+     1920,
+     1
+    ],
+    [
+     "/2fH5fNSfZIldTUrC5Tmem5OPHkQ.jpg",
+     1920,
+     1
+    ],
+    [
+     "/cFN6CzfomQdlMEr85vdLiux2sTO.jpg",
+     1672,
+     0
+    ],
+    [
+     "/A1fE25nqkBkKkbis57Q639rdrno.jpg",
+     1778,
+     0
+    ]
+   ]
+  }
+ }
+}
