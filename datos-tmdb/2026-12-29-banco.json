@@ -1,0 +1,179 @@
+{
+ "titulos": {
+  "ninas": {
+   "tmdb": 619443,
+   "titulo": "Las niñas",
+   "original": "Las niñas",
+   "fecha": "2020-09-04",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2020-09-04T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 90,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "Celia, una niña de 11 años, estudia en un colegio de monjas de Zaragoza y vive con su madre. Brisa, una nueva compañera recién llegada de Barcelona, la empuja hacia una nueva etapa en su vida: la adolescencia. En este viaje, en la España de la Expo y de las Olimpiadas del año 92, Celia descubre que la vida está hecha de muchas verdades y algunas mentiras.",
+   "presupuesto": 1360000,
+   "taquilla": 0,
+   "direccion": [
+    "Pilar Palomero",
+    "Daniela Cajías"
+   ],
+   "reparto": [
+    "Andrea Fandos",
+    "Natalia de Molina",
+    "Zoé Arnao",
+    "Julia Sierra",
+    "Francesca Piñón",
+    "Ainara Niero",
+    "Elisa Martínez",
+    "Carlota Gurpegui"
+   ],
+   "fondos": [
+    [
+     "/z0Vf0WAWOiDBdxj2h46E0MWkpSu.jpg",
+     3840,
+     2
+    ],
+    [
+     "/dqevoguPaA3AdYmUJTm9SbCFeQb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/oFflLk0kofkIrxWol5CKMLGYfs0.jpg",
+     3840,
+     1
+    ],
+    [
+     "/9UbJtqqd64kkUUrnIFJVs9F9gbk.jpg",
+     3840,
+     1
+    ],
+    [
+     "/blWDqGqHPDfg3q2T10Tc2WEVaTd.jpg",
+     2834,
+     1
+    ],
+    [
+     "/33NkyDu1sJN89gkyM6poIoyj4l4.jpg",
+     3840,
+     1
+    ],
+    [
+     "/uwoJIms65Sl7JRwJlK4EKkeJUhW.jpg",
+     3840,
+     1
+    ],
+    [
+     "/3jHIT38Tv7JvirSSUI6lysBBsXb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/oAMMlnwvbg1HU1wgzf71DAb4lZ4.jpg",
+     3840,
+     1
+    ],
+    [
+     "/iMaPkvRVuD7R4RZLIL643IPjDAs.jpg",
+     3840,
+     1
+    ],
+    [
+     "/jzUngTmTBtvX3zUB3Dr2EiHrSrr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/opUPnsQ8QvINuXH9NMnfPr3bYbi.jpg",
+     3840,
+     1
+    ],
+    [
+     "/g8SQ1mBKBsp0oeLSfkctgSpVreo.jpg",
+     3840,
+     1
+    ],
+    [
+     "/fVkEKgMXyBcn3ZcNljf6pNqkZJm.jpg",
+     3840,
+     1
+    ],
+    [
+     "/kDVBydM47ko5kuYeE2eMHeHB2h.jpg",
+     3840,
+     1
+    ],
+    [
+     "/qhX31qk187KumyNgePNzrcjbdn5.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bn9L3qndBN3zVcFeVD6QPV94CYO.jpg",
+     3840,
+     1
+    ],
+    [
+     "/b5f78TGEQTPXvH5XiUP0xE2pkjL.jpg",
+     3840,
+     1
+    ],
+    [
+     "/pEOSB0ioP77cXVfiGHQfn5Hb4On.jpg",
+     3840,
+     1
+    ],
+    [
+     "/xiNIM78HgJjEyyE8lI48TGdPHbK.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ckkXZmA24zZTl7BJxyIkr2tNVcR.jpg",
+     3840,
+     1
+    ],
+    [
+     "/48viACTbNmWC0p46iHCfErwxpvk.jpg",
+     3840,
+     1
+    ],
+    [
+     "/3GJzJ619SUUF10lDy1Ln7pjMKpl.jpg",
+     3840,
+     1
+    ],
+    [
+     "/qqZqwLgCabEYfU7X1wSnBTRd5ud.jpg",
+     1920,
+     1
+    ],
+    [
+     "/56CaKX0IRNoTtuHdEOf6xOvxXA.jpg",
+     1280,
+     1
+    ],
+    [
+     "/f95JgT9K9p55UQeXPeK8AzrKpRM.jpg",
+     1920,
+     0
+    ]
+   ]
+  }
+ }
+}
