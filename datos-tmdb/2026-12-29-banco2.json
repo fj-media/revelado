@@ -1,0 +1,202 @@
+{
+ "titulos": {
+  "pepi": {
+   "tmdb": 4499,
+   "titulo": "Pepi, Luci, Bom y otras chicas del montón",
+   "original": "Pepi, Luci, Bom y otras chicas del montón",
+   "fecha": "1980-10-27",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián Film Festival",
+       "release_date": "1980-09-19T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1980-10-27T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 82,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "sinopsis": "Luci, un ama de casa abnegada, Pepi, su vecina \"moderna\", y Bom, una rockera diabólica forman un trío disparatado que vive al ritmo desacompasado de La Movida. La violación de Pepi modifica el destino de todos los personajes.",
+   "presupuesto": 46000,
+   "taquilla": 332089,
+   "direccion": [
+    "Pedro Almodóvar",
+    "Paco Femenía"
+   ],
+   "reparto": [
+    "Carmen Maura",
+    "Eva Siva",
+    "Alaska",
+    "Félix Rotaeta",
+    "Concha Grégori",
+    "Kiti Mánver",
+    "Cecilia Roth",
+    "Fabio McNamara"
+   ],
+   "fondos": [
+    [
+     "/5Egh8kLnbLERbDvHW1U59oC6lM.jpg",
+     1920,
+     2
+    ],
+    [
+     "/kmzdlCTGBiAfkWaYzmMa39FQWcA.jpg",
+     1920,
+     2
+    ],
+    [
+     "/5uhDwzZxGIVQ175kRkeIx21VQWU.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rTUCV4OfJI2fZqPHGW1NoUBpeqN.jpg",
+     1280,
+     0
+    ],
+    [
+     "/5AuwiLDARHcGHujLVlg7ZyUDFIQ.jpg",
+     1424,
+     0
+    ],
+    [
+     "/8UB9rfZKruXdWxiuTAnKFxoh7OJ.jpg",
+     1600,
+     0
+    ],
+    [
+     "/lPaxFPCzoth1ZOj5iA77SLQReU2.jpg",
+     1600,
+     0
+    ],
+    [
+     "/8e9e6uS4ApbqexeMUqJZMue2hZw.jpg",
+     1280,
+     0
+    ],
+    [
+     "/cp7pQZ9xwJGMtN62ayHMzEMYPaR.jpg",
+     1671,
+     0
+    ]
+   ]
+  },
+  "pepi2": {
+   "tmdb": 4499,
+   "titulo": "Pepi, Luci, Bom y otras chicas del montón",
+   "original": "Pepi, Luci, Bom y otras chicas del montón",
+   "fecha": "1980-10-27",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián Film Festival",
+       "release_date": "1980-09-19T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1980-10-27T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 82,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "sinopsis": "Luci, un ama de casa abnegada, Pepi, su vecina \"moderna\", y Bom, una rockera diabólica forman un trío disparatado que vive al ritmo desacompasado de La Movida. La violación de Pepi modifica el destino de todos los personajes.",
+   "presupuesto": 46000,
+   "taquilla": 332089,
+   "direccion": [
+    "Pedro Almodóvar",
+    "Paco Femenía"
+   ],
+   "reparto": [
+    "Carmen Maura",
+    "Eva Siva",
+    "Alaska",
+    "Félix Rotaeta",
+    "Concha Grégori",
+    "Kiti Mánver",
+    "Cecilia Roth",
+    "Fabio McNamara"
+   ],
+   "fondos": [
+    [
+     "/5Egh8kLnbLERbDvHW1U59oC6lM.jpg",
+     1920,
+     2
+    ],
+    [
+     "/kmzdlCTGBiAfkWaYzmMa39FQWcA.jpg",
+     1920,
+     2
+    ],
+    [
+     "/5uhDwzZxGIVQ175kRkeIx21VQWU.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rTUCV4OfJI2fZqPHGW1NoUBpeqN.jpg",
+     1280,
+     0
+    ],
+    [
+     "/5AuwiLDARHcGHujLVlg7ZyUDFIQ.jpg",
+     1424,
+     0
+    ],
+    [
+     "/8UB9rfZKruXdWxiuTAnKFxoh7OJ.jpg",
+     1600,
+     0
+    ],
+    [
+     "/lPaxFPCzoth1ZOj5iA77SLQReU2.jpg",
+     1600,
+     0
+    ],
+    [
+     "/8e9e6uS4ApbqexeMUqJZMue2hZw.jpg",
+     1280,
+     0
+    ],
+    [
+     "/cp7pQZ9xwJGMtN62ayHMzEMYPaR.jpg",
+     1671,
+     0
+    ]
+   ]
+  }
+ }
+}
