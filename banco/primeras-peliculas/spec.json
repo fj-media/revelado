@@ -1,0 +1,67 @@
+{
+ "out": "salida/primeras",
+ "ficha": "CINE ESPAÑOL · PRIMERAS PELÍCULAS",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/pqVNPjSwu1NsSjREl14HTbm3dXQ.jpg",
+  "fx": 0.5,
+  "etiqueta": "CINE ESPAÑOL · PRIMERAS PELÍCULAS",
+  "titulo": [
+   "Así empezaron"
+  ],
+  "frase": "Cinco debuts que ya avisaban de todo lo que vendría."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "Pepi, Luci, Bom y otras chicas del montón",
+   "datos": "1980 · Pedro Almodóvar",
+   "img": "https://image.tmdb.org/t/p/original/8e9e6uS4ApbqexeMUqJZMue2hZw.jpg",
+   "fx": 0.5,
+   "texto": "Se rodó en 16 mm, los fines de semana y durante año y medio, porque Almodóvar trabajaba entre semana en Telefónica. Arrancó con 500.000 pesetas que ayudó a reunir Carmen Maura."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "Acción mutante",
+   "datos": "1993 · Álex de la Iglesia",
+   "img": "https://image.tmdb.org/t/p/original/mVc3pk3MMeN2pyKcnmWwJCZa8l6.jpg",
+   "fx": 0.47,
+   "texto": "Su primer largo lo produjeron Pedro y Agustín Almodóvar. Ciencia ficción gamberra con Antonio Resines y tres Goya: maquillaje, efectos especiales y dirección de producción."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Tesis",
+   "datos": "1996 · Alejandro Amenábar",
+   "img": "https://image.tmdb.org/t/p/original/eA250pQRrZKQs1qEBPsKEnp0mKK.jpg",
+   "fx": 0.45,
+   "texto": "Una facultad, una sala de vídeo y una cinta que nadie debería ver. Amenábar la rodó con 23 años y se llevó siete Goya, entre ellos mejor película y dirección novel."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Carmen y Lola",
+   "datos": "2018 · Arantxa Echevarría",
+   "img": "https://image.tmdb.org/t/p/original/glA1uGU1jlAdYsDcrEv8aTeKOPN.jpg",
+   "fx": 0.42,
+   "texto": "El amor entre dos chicas gitanas en la periferia de Madrid, estrenado en la Quincena de Realizadores de Cannes. Ganó el Goya a la dirección novel y el de actriz de reparto para Carolina Yuste."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Las niñas",
+   "datos": "2020 · Pilar Palomero",
+   "img": "https://image.tmdb.org/t/p/original/jzUngTmTBtvX3zUB3Dr2EiHrSrr.jpg",
+   "fx": 0.5,
+   "texto": "Un colegio de monjas en la Zaragoza de 1992, mirado a la altura de una niña. Con su primera película, Palomero ganó el Goya a la mejor película, el de dirección novel y el de guion original."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/kmzdlCTGBiAfkWaYzmMa39FQWcA.jpg",
+  "fx": 0.5,
+  "titulo": "Todos empezaron con menos de lo que parece.",
+  "pregunta": "¿Qué debut te dejó con la boca abierta?"
+ }
+}
