@@ -1,0 +1,17 @@
+{"titulos":[
+ {"id":"bola","tipo":"movie","buscar":"La bola negra","anio":2026},
+ {"id":"gemelo","tipo":"tv","buscar":"The Twin"},
+ {"id":"criminal","tipo":"tv","buscar":"Criminal","anio":2027},
+ {"id":"take","tipo":"movie","buscar":"The Take","anio":2027},
+ {"id":"neuromancer","tipo":"tv","buscar":"Neuromancer"},
+ {"id":"groundhog","tipo":"movie","buscar":"Groundhog Day","anio":1993},
+ {"id":"lalaland","tipo":"movie","buscar":"La La Land","anio":2016},
+ {"id":"moonlight","tipo":"movie","buscar":"Moonlight","anio":2016},
+ {"id":"hero","tipo":"movie","buscar":"Hero","anio":2002},
+ {"id":"todo","tipo":"movie","buscar":"Todo sobre mi madre","anio":1999},
+ {"id":"tesis","tipo":"movie","buscar":"Tesis","anio":1996},
+ {"id":"pepi","tipo":"movie","buscar":"Pepi, Luci, Bom y otras chicas del montón","anio":1980},
+ {"id":"ninas","tipo":"movie","buscar":"Las niñas","anio":2020},
+ {"id":"accion","tipo":"movie","buscar":"Acción mutante","anio":1993},
+ {"id":"carmenlola","tipo":"movie","buscar":"Carmen y Lola","anio":2018}
+],"tendencias":true}
