@@ -1,0 +1,2470 @@
+{
+ "titulos": {
+  "bola": {
+   "tmdb": 1422041,
+   "titulo": "La bola negra",
+   "original": "La bola negra",
+   "fecha": "2026-09-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-09-25T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastian International Film Festival",
+       "release_date": "2026-09-19T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "International Social Film Festival of Catalonia",
+       "release_date": "2026-10-31T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sevilla European Film Festival",
+       "release_date": "2026-11-10T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Movistar+",
+       "release_date": "2027-01-01T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 159,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Bélica"
+   ],
+   "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+   "presupuesto": 17000000,
+   "taquilla": 53950116,
+   "direccion": [
+    "Javier Ambrossi",
+    "Javier Calvo",
+    "Gris Jordana"
+   ],
+   "reparto": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Lola Dueñas",
+    "Penélope Cruz",
+    "Glenn Close",
+    "Julio Torres"
+   ],
+   "fondos": [
+    [
+     "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+     3000,
+     20
+    ],
+    [
+     "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+     2048,
+     18
+    ],
+    [
+     "/8TzXngI47d60TFnM5i91PAlXdKo.jpg",
+     3840,
+     7
+    ],
+    [
+     "/3pU1CGpgpiez1S1xVFEoxUBW52T.jpg",
+     3520,
+     6
+    ],
+    [
+     "/g7NjHHMtNfuhRKBbo8fSFhsJepl.jpg",
+     3840,
+     5
+    ],
+    [
+     "/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg",
+     1920,
+     4
+    ],
+    [
+     "/lhjjaFaPuACmqyIIM6uEKZFisXG.jpg",
+     3840,
+     3
+    ],
+    [
+     "/9eAUFx2JjVZ6BGkBzYhVYFgPw9B.jpg",
+     3840,
+     3
+    ],
+    [
+     "/8xXyZlq2VfDFYifKthbID5gvUeT.jpg",
+     3520,
+     3
+    ],
+    [
+     "/8nDHpgqVjFrpIw75OJvSENOQhY.jpg",
+     3840,
+     3
+    ],
+    [
+     "/xceDhTL3Swle7k7Z8f6cXOpHEVT.jpg",
+     3840,
+     2
+    ],
+    [
+     "/8eio4c1fJ4O57aNkxgqCIgWdXen.jpg",
+     3840,
+     2
+    ],
+    [
+     "/hVn6r7Fvm43v2QRnLbuqD8mIPML.jpg",
+     1280,
+     2
+    ],
+    [
+     "/t9Ya9subBogh06YljjfJyY0RAY4.jpg",
+     2560,
+     2
+    ],
+    [
+     "/qzHXqn4zCTlXM7nLMxONinCtbL8.jpg",
+     3687,
+     1
+    ],
+    [
+     "/nA0bMFS66n4Eac76dF7DiapH3eL.jpg",
+     2560,
+     1
+    ],
+    [
+     "/2Op9yZhuYPIFTWeS7R9vV6bxWLq.jpg",
+     1561,
+     1
+    ],
+    [
+     "/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+     3840,
+     1
+    ],
+    [
+     "/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2wPqdv3OtARaiXyZelnWvXVI2Bc.jpg",
+     3840,
+     1
+    ],
+    [
+     "/wY0OR5RfWZGNEJxzyk1kvonz7xT.jpg",
+     3840,
+     1
+    ],
+    [
+     "/yiKXE2hLuhe5RTDyqUUJBkWgjVr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/i7ov4AlyIY0xkDEjRcZzhb2QgQS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/kOOmtdsUgRzkWmXJufLvoBzLp7q.jpg",
+     3840,
+     1
+    ],
+    [
+     "/eQLokV0zAaj9lUdytbgraSvf6lb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/8Pk58eQj9wgyInmleu94Ml7IJBf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cbth5V1JfdsUqzdhyC7NJqi7wmB.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2U9hGpu1eoHTPXlsc3KMZ97qLIf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/e8dKZO3hoh46CvAn3vEvQXhfqGb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/6fveSIgvCWsikGXOoJCmbaz2VFh.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bIEQxNBmAlBLnUlgiuqrv5a4ufr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cHgIA1mN8sqmCjaVRrzxTxp33JS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/rjdZc642Y2EW5meuOV1Co8CUcnz.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2PW4Jt174Gw3Sdtwiriw81HLqE8.jpg",
+     3840,
+     1
+    ],
+    [
+     "/9sS9XtB0OZNrYCxxnys6axzgLby.jpg",
+     3840,
+     1
+    ]
+   ]
+  },
+  "gemelo": {
+   "tmdb": 249037,
+   "titulo": "El gemelo",
+   "original": "The Twin",
+   "fecha": "2027-01-01",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     6,
+     "2027-01-01"
+    ]
+   ],
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "sinopsis": "Nicola se siente abrumada en un matrimonio sin amor con Adam, pero su vida da un giro inesperado cuando Lee, el hermano gemelo de su esposo, irrumpe de nuevo en su vida. ¿Acaso el complicado pasado romántico de los dos pondrá en riesgo el presente? Después de un terrible accidente, ella toma una rápida decisión para proteger a sus hijos. Por una semana, Lee y Nicola deberán permanecer juntos, atrapados en una serie de mentiras y secretos. Aunque no pueden ignorar lo que sienten, saben que esta relación tiene los días contados.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Jeremy Lovering"
+   ],
+   "reparto": [
+    "Jamie Dornan",
+    "Mackenzie Davis",
+    "Iain De Caestecker",
+    "Gary Lewis",
+    "Mabel Strachan",
+    "Issy MacDonald",
+    "Noof Ousellam",
+    "Dawn Sievewright"
+   ],
+   "fondos": [
+    [
+     "/9l76F6xKDf9YQPaHGy24BOtDxdv.jpg",
+     3840,
+     2
+    ],
+    [
+     "/mmooHr5bUF3zzWnNzj7W0SYccFJ.jpg",
+     2560,
+     1
+    ],
+    [
+     "/3i9qzjsDxG7PlXUwPsRvVgnMrbP.jpg",
+     3840,
+     1
+    ],
+    [
+     "/gqvWQEzdZjfZD9v6D8VWAWKKbUJ.jpg",
+     1562,
+     1
+    ]
+   ]
+  },
+  "criminal": {
+   "tmdb": 243214,
+   "titulo": "Criminal",
+   "original": "Criminal",
+   "fecha": "2027-01-13",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     8,
+     "2027-01-13"
+    ]
+   ],
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "sinopsis": "Sigue la historia de dos amigos, Leo Patterson y Ricky Lawless: uno intenta, a duras penas, escapar del mundo criminal en el que ambos crecieron, mientras que el otro desea desesperadamente seguir los pasos de su padre, un legendario forajido. Cuando Tracy, el hermano mayor de Ricky, regresa a casa tras su paso por el ejército, trae consigo la trágica historia de su familia. En su órbita aparecen Greta, una ladrona de coches de lengua afilada que forma parte del pasado de Leo y Mallory, la novia de Ricky, quien teme lo que él sea capaz de hacer para sobrevivir.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Ed Brubaker"
+   ],
+   "reparto": [
+    "Charlie Hunnam",
+    "Emilia Clarke",
+    "Adria Arjona",
+    "Luke Evans",
+    "Richard Jenkins",
+    "Kadeem Hardison",
+    "Gus Halper",
+    "Logan Browning"
+   ],
+   "fondos": [
+    [
+     "/zERDUNQUBhf4hignLKnW32rrD09.jpg",
+     3000,
+     4
+    ],
+    [
+     "/qIvxKwp8H0jPcEeXs2H0vZTX6af.jpg",
+     3000,
+     3
+    ],
+    [
+     "/2hDSE36ICOgnOhkXpavn1RcTl1N.jpg",
+     3000,
+     3
+    ],
+    [
+     "/qFHIM5fcX0Bb2qbHaPDFlqkBcjD.jpg",
+     3840,
+     1
+    ]
+   ]
+  },
+  "take": {
+   "tmdb": 701244,
+   "titulo": "Perspectiva",
+   "original": "The Take",
+   "fecha": "2027-01-15",
+   "es": [],
+   "min": 105,
+   "temporadas": [],
+   "generos": [
+    "Suspense",
+    "Crimen"
+   ],
+   "sinopsis": "Noah (Robert Pattinson), un excapitán recién salido del Ejército, intenta adaptarse a la vida civil cuando Christian Carter (Denzel Washington), un carismático ladrón especializado en grandes golpes, lo recluta para su banda. Carter está preparando el atraco de su vida: saquear el banco más rico de Manhattan. El plan está estudiado al milímetro, pero tiene un inconveniente: Rose (Daisy Edgar-Jones), la novia de Noah, trabaja allí como cajera. Con el tiempo en su contra y su relación en juego, Noah debe averiguar en quién puede confiar si quiere salir con vida del atraco.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Fernando Meirelles",
+    "César Charlone"
+   ],
+   "reparto": [
+    "Denzel Washington",
+    "Robert Pattinson",
+    "Daisy Edgar-Jones",
+    "Sean Harris",
+    "Danai Gurira",
+    "Moisés Arias",
+    "Justin Kirk",
+    "Jacob Moskovitz"
+   ],
+   "fondos": [
+    [
+     "/1AE43XqJ6Mn3nggeH8uteB2bcFv.jpg",
+     3840,
+     11
+    ],
+    [
+     "/fxfHPzQ9wCXOvtm7aCJhVXXgZW0.jpg",
+     2560,
+     6
+    ],
+    [
+     "/46E2Ts0x6vwcZ0cWe4RuwUEGpjO.jpg",
+     3840,
+     6
+    ],
+    [
+     "/gOTVSeSPuNoqc6LXQPe5uDlq42W.jpg",
+     3840,
+     6
+    ],
+    [
+     "/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg",
+     2560,
+     4
+    ],
+    [
+     "/gnqCcsgvgRY8dfcVQWYTfFhnxV4.jpg",
+     3840,
+     4
+    ],
+    [
+     "/49ICWMcLaDqOdHhJGWqmaOuf5O3.jpg",
+     3840,
+     4
+    ],
+    [
+     "/hhOAxXTjA8bWLakMSJhJk3C4zeG.jpg",
+     3840,
+     3
+    ],
+    [
+     "/mdUR9YEiQ6KlGD8Zh1JHmpUwzJ7.jpg",
+     1561,
+     2
+    ],
+    [
+     "/hDCLiRDHVyvoRdyWhyoL0zcQCin.jpg",
+     1364,
+     1
+    ],
+    [
+     "/raKtUlRTyqregzh06W70HXgzyB6.jpg",
+     1367,
+     1
+    ],
+    [
+     "/qcPrtCW0LhJZqssPhI8kecUENc8.jpg",
+     3840,
+     0
+    ],
+    [
+     "/5p7FboD6Olp0PFCNiaOeqPOHFpI.jpg",
+     3840,
+     0
+    ],
+    [
+     "/lS7bBRiGc8FvlwfBwkzyO0AAUbC.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tPRX36WkVQyF0X2yuhY2hhd1bow.jpg",
+     3840,
+     0
+    ],
+    [
+     "/1xzlfFalbxwntOdTo2qGeHn5AYx.jpg",
+     3840,
+     0
+    ],
+    [
+     "/cXf1OMK9TGJx7nMKa16yNkYxMTL.jpg",
+     3840,
+     0
+    ],
+    [
+     "/3igcke2b0W6YckKGx24cBf7j8W0.jpg",
+     3840,
+     0
+    ],
+    [
+     "/bjJWBTqHArKfc1YSh9SAJe5xhnR.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7qWakmRqiCijJ9ZxuJCf1GsoGwS.jpg",
+     3840,
+     0
+    ],
+    [
+     "/e6Cr14soFDiuieg0wGdff1b9jLR.jpg",
+     3840,
+     0
+    ],
+    [
+     "/wskNPUB1fQelbhOFigE2ZbM2pKg.jpg",
+     2475,
+     0
+    ]
+   ]
+  },
+  "neuromancer": {
+   "tmdb": 215528,
+   "titulo": "Neuromante",
+   "original": "Neuromancer",
+   "fecha": "2027-01-21",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     10,
+     "2027-01-21"
+    ]
+   ],
+   "generos": [
+    "Sci-Fi & Fantasy",
+    "Misterio"
+   ],
+   "sinopsis": "Un superhacker acabado y una samurái callejera asesina son reclutados para dar un golpe de alto riesgo contra una poderosa dinastía corporativa de inmesa riqueza... con secretos por los que mataría.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Graham Roland",
+    "JD Dillard"
+   ],
+   "reparto": [
+    "Callum Turner",
+    "Briana Middleton",
+    "Mark Strong",
+    "Peter Sarsgaard",
+    "Clémence Poésy",
+    "Joseph Lee",
+    "Dane DeHaan"
+   ],
+   "fondos": [
+    [
+     "/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
+     3840,
+     2
+    ],
+    [
+     "/b4YbyUvecYkgVn3muPY53SnowM0.jpg",
+     3840,
+     2
+    ],
+    [
+     "/yyIMjrcqO9pmXWJfZQiYgab2Xpu.jpg",
+     3840,
+     2
+    ],
+    [
+     "/7xGzTTqqO9twPj7CLmiiTCSK9s4.jpg",
+     3840,
+     1
+    ],
+    [
+     "/xNq7sVNT1lWwtmRHXjOphDKV0Vf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/uXPKVzvC068ibOZ8i2mHZRz9xRI.jpg",
+     1920,
+     1
+    ],
+    [
+     "/84l4dUxMkHKJyuOGX9uRt2PFpuf.jpg",
+     1920,
+     1
+    ],
+    [
+     "/6i1AuLgEGTqS27JAFKOG8F2cOQV.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "groundhog": {
+   "tmdb": 137,
+   "titulo": "Atrapado en el tiempo",
+   "original": "Groundhog Day",
+   "fecha": "1993-02-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1993-06-25T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 101,
+   "temporadas": [],
+   "generos": [
+    "Romance",
+    "Fantasía",
+    "Comedia"
+   ],
+   "sinopsis": "Phil, hombre del tiempo de una cadena de televisión, es enviado un año más a Punxstawnwey, a cubrir la información del festival de El día de la marmota. En el viaje de regreso, Phil y su equipo se ven sorprendidos por una tormenta que les obliga a regresar a la pequeña ciudad. A la mañana siguiente, al levantarse, Phil escucha en el radiodespertador el mismo programa que la mañana anterior.",
+   "presupuesto": 14600000,
+   "taquilla": 71108778,
+   "direccion": [
+    "Harold Ramis",
+    "John Bailey"
+   ],
+   "reparto": [
+    "Bill Murray",
+    "Andie MacDowell",
+    "Chris Elliott",
+    "Stephen Tobolowsky",
+    "Brian Doyle-Murray",
+    "Marita Geraghty",
+    "Angela Paton",
+    "Rick Ducommun"
+   ],
+   "fondos": [
+    [
+     "/ttBydD0SynC0TMkW3AcnmsySkLp.jpg",
+     1920,
+     16
+    ],
+    [
+     "/8B6Zo8q4KtUf6JuQMW2cyUdEWkM.jpg",
+     1920,
+     13
+    ],
+    [
+     "/oT9diLGD1cgPdvkxqHIJcuSXKUT.jpg",
+     1920,
+     8
+    ],
+    [
+     "/4W6RYDNe4OByNryOCvJprrutm9h.jpg",
+     3840,
+     5
+    ],
+    [
+     "/61dsn6ZsvI3BPNEHCQeDZeuhF7K.jpg",
+     1920,
+     3
+    ],
+    [
+     "/4zaTJfrbQCdhUirzfcWWVH97h25.jpg",
+     3000,
+     3
+    ],
+    [
+     "/tCfGNaGnhX2u0dWMJrhHbAjbzY9.jpg",
+     3840,
+     3
+    ],
+    [
+     "/tT0ttd3KWO6MyAjnEoVzDmNFLDz.jpg",
+     3840,
+     2
+    ],
+    [
+     "/cOT1EQAWjVhDG3sypB5yKEYcXRP.jpg",
+     3840,
+     2
+    ],
+    [
+     "/pg7iuOq8Jx8ghd3e5BJxgrGKPXR.jpg",
+     3840,
+     2
+    ],
+    [
+     "/fbrBjBUDhMecRghSjy7k5bSeXGw.jpg",
+     1920,
+     2
+    ],
+    [
+     "/i3UgwW2vmYIGyJhBP5uJ1if2aiE.jpg",
+     1834,
+     2
+    ],
+    [
+     "/8RyZihG0uZu1UGakRbWlRdDWN2v.jpg",
+     3840,
+     2
+    ],
+    [
+     "/6KOrzYWg9dhKZX5NXaTSCkxIHv9.jpg",
+     3840,
+     2
+    ],
+    [
+     "/38sd35y6GVSqyHGelsjUSRUuIoc.jpg",
+     3840,
+     2
+    ],
+    [
+     "/4f2UAWetGKF0NcJZ3vgHDmq0zdW.jpg",
+     1920,
+     2
+    ],
+    [
+     "/sefBjFZp4oBDmcOQvs9tUxPI7QI.jpg",
+     3840,
+     1
+    ],
+    [
+     "/oUOnSDcD9fppU1UKkpQisuTzkuH.jpg",
+     1920,
+     1
+    ],
+    [
+     "/il2VayG4t3sqK0mxzk6urO24s6F.jpg",
+     1920,
+     0
+    ],
+    [
+     "/jfYRtu0h7wUBLNyBNcAeuKhiqex.jpg",
+     1920,
+     0
+    ],
+    [
+     "/3TP5JVXqos4S0I5yYxoQEJzXc6V.jpg",
+     1920,
+     0
+    ],
+    [
+     "/jF5cRVbPz7BDjZQtOlElm7jVsS9.jpg",
+     1920,
+     0
+    ],
+    [
+     "/eaFkIajf7IJyieDeEVqtf5NWtt3.jpg",
+     1920,
+     0
+    ],
+    [
+     "/5R09RCUoSGXhJxKYn8e1PbWFWq7.jpg",
+     1920,
+     0
+    ],
+    [
+     "/w1I0jfCZe8nj0mDhMMbczVED3ws.jpg",
+     1920,
+     0
+    ],
+    [
+     "/kftet1uerBgFLL98tDsB6o3N0XG.jpg",
+     3840,
+     0
+    ],
+    [
+     "/gV5A6MsABpWdzqOLUkCbyGm7jFy.jpg",
+     3840,
+     0
+    ],
+    [
+     "/2l4IMrKDfg5rwr85nZehS7Toegc.jpg",
+     3840,
+     0
+    ],
+    [
+     "/up5X3DIHf9mOdIytdyWxKGAmaP5.jpg",
+     2240,
+     0
+    ],
+    [
+     "/pJrAL7KjI8w1TsYSo3LgcyJxpQx.jpg",
+     2240,
+     0
+    ],
+    [
+     "/fqqgXZ37EFo3cD2kL9NJOF84JtC.jpg",
+     3840,
+     0
+    ],
+    [
+     "/6tkCfa5NUZqYhP9QHBAru0mqKJT.jpg",
+     3675,
+     0
+    ],
+    [
+     "/nIRGGrvr6SN4ft6XsHJZ8eZlwAM.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mDF5ClavbVSSm2whhylJZjmJydp.jpg",
+     2416,
+     0
+    ],
+    [
+     "/rLxbugDYlMMMPEqWMUl4EwGjiMf.jpg",
+     2560,
+     0
+    ],
+    [
+     "/rHOWKrSNv0zuTNLI3eMHFqGdcbu.jpg",
+     3200,
+     0
+    ]
+   ]
+  },
+  "lalaland": {
+   "tmdb": 313369,
+   "titulo": "La ciudad de las estrellas (La La Land)",
+   "original": "La La Land",
+   "fecha": "2016-12-01",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2017-01-13T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 128,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "Mia, una joven aspirante a actriz que compagina los castings con su trabajo de camarera, y Sebastian, un pianista de jazz que se gana la vida tocando en sórdidos tugurios, se enamoran. Pero la gran ambición por llegar a la cima en sus carreras artísticas amenaza con separarlos.",
+   "presupuesto": 30000000,
+   "taquilla": 509183536,
+   "direccion": [
+    "Linus Sandgren",
+    "Damien Chazelle"
+   ],
+   "reparto": [
+    "Ryan Gosling",
+    "Emma Stone",
+    "John Legend",
+    "Rosemarie DeWitt",
+    "Finn Wittrock",
+    "Callie Hernandez",
+    "Sonoya Mizuno",
+    "Jessica Rothe"
+   ],
+   "fondos": [
+    [
+     "/qJeU7KM4nT2C1WpOrwPcSDGFUWE.jpg",
+     3840,
+     25
+    ],
+    [
+     "/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+     3840,
+     20
+    ],
+    [
+     "/nyuzfjAbuSel6dVKY4zFo95ugUf.jpg",
+     1920,
+     14
+    ],
+    [
+     "/tlCBtqrhbPcuXVXoxmQ0AYfUstt.jpg",
+     3200,
+     13
+    ],
+    [
+     "/meGzYSwHzBWNQk9lYVNxdUrFqiC.jpg",
+     1920,
+     12
+    ],
+    [
+     "/z830hvnEW6E7KyMSLRKm4HvJRhN.jpg",
+     3200,
+     11
+    ],
+    [
+     "/hRBHmLny8ntncInmzCyREooTlIt.jpg",
+     3840,
+     11
+    ],
+    [
+     "/ik2D3KqxFD0O0Bc3Wv1CZm8sOg8.jpg",
+     3840,
+     10
+    ],
+    [
+     "/7P7NLNX3Rin41PMOAqvhfcFDTNQ.jpg",
+     2455,
+     9
+    ],
+    [
+     "/nofXR1TN1vgGjdfnwGQwFaAWBaY.jpg",
+     3840,
+     9
+    ],
+    [
+     "/2wmDyHz4gvF6m51IQZJnJzlLsnz.jpg",
+     3840,
+     8
+    ],
+    [
+     "/rVRtRE6HJ5xbdo5jd9aTT8tEVaF.jpg",
+     1920,
+     8
+    ],
+    [
+     "/fspJGJP3NWBOz2Pm3EXvCvY44n3.jpg",
+     1920,
+     7
+    ],
+    [
+     "/3Qg8WUGCgKNKPuVHGAgkuSSIYGO.jpg",
+     3840,
+     7
+    ],
+    [
+     "/bvxRgkCgxOoS9EgkokJEmx5cONu.jpg",
+     3200,
+     7
+    ],
+    [
+     "/2X3JNNx3J5creZ5HCyKlNeZsSLE.jpg",
+     3840,
+     7
+    ],
+    [
+     "/jL6B8mm9TR8vmh9VtgEg0GC7jPy.jpg",
+     1920,
+     6
+    ],
+    [
+     "/imrb6dEK0R0Xq2ZVFIm8SUyRvge.jpg",
+     3840,
+     6
+    ],
+    [
+     "/vqGEgGKD2zlISNlO8hTRz3ioIv8.jpg",
+     3840,
+     6
+    ],
+    [
+     "/9qic7AS9L0OdRGltWYd3PFx7gd1.jpg",
+     2880,
+     5
+    ],
+    [
+     "/5J8JiT5in10h1GIwvrnU2PbohDT.jpg",
+     1920,
+     4
+    ],
+    [
+     "/iUD6Zp8WjbJ2QOcEk81aSwOqfrc.jpg",
+     1920,
+     4
+    ],
+    [
+     "/8WMuefemyvvJxoZoZ62L06rDGtM.jpg",
+     3840,
+     4
+    ],
+    [
+     "/2YcSPvqB8Kw04gZQvh1wlDrvRdL.jpg",
+     3840,
+     4
+    ],
+    [
+     "/dUunq8Yhn3lteVIuq0NH6bS8vL9.jpg",
+     3840,
+     4
+    ],
+    [
+     "/lRv0hqOFqokl4nGsL2VtnW4VrIw.jpg",
+     3840,
+     3
+    ],
+    [
+     "/nxsqOOMFfz7mWW8JLmpcLjNz7E2.jpg",
+     1920,
+     3
+    ],
+    [
+     "/rLGcuC8pWmplt60TLSZxkaoK2aL.jpg",
+     1920,
+     3
+    ],
+    [
+     "/lmXCZLMfGdkoDNBYd365Bf499cS.jpg",
+     3840,
+     3
+    ],
+    [
+     "/tvNLuOHcCC6uyxwo0v0Cc0yFkfo.jpg",
+     3360,
+     3
+    ],
+    [
+     "/4RGi4BtDjvxZsJZPbzqN6pgS4xQ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/vqaP40ZKSLGtcecDVV8KdavoJXu.jpg",
+     3840,
+     3
+    ],
+    [
+     "/9MLJtvpIgQbysM8ZYV3Qfux8gP7.jpg",
+     3200,
+     2
+    ],
+    [
+     "/Ns5fXq824zFO4h33VcMuVG8IHn.jpg",
+     3840,
+     2
+    ],
+    [
+     "/l0rF2C1RWqxBLnSnzDw6JrjIDmQ.jpg",
+     3840,
+     2
+    ],
+    [
+     "/sy8wZfYJ1yvXePBhSUXEom21OIW.jpg",
+     3000,
+     2
+    ]
+   ]
+  },
+  "moonlight": {
+   "tmdb": 376867,
+   "titulo": "Moonlight",
+   "original": "Moonlight",
+   "fecha": "2016-10-21",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2017-02-10T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 111,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "Chiron es un joven afroamericano con una difícil infancia y adolescencia, que crece en una zona conflictiva de Miami. A medida que pasan los años, el joven se descubre a sí mismo intentando sobrevivir en diferentes situaciones. Durante todo ese tiempo, Chirón tendrá que hacer frente a la drogadicción de su madre y al violento ambiente de su colegio y su barrio.",
+   "presupuesto": 4000000,
+   "taquilla": 65046687,
+   "direccion": [
+    "Barry Jenkins",
+    "James Laxton"
+   ],
+   "reparto": [
+    "Trevante Rhodes",
+    "André Holland",
+    "Janelle Monáe",
+    "Ashton Sanders",
+    "Jharrel Jerome",
+    "Alex R. Hibbert",
+    "Jaden Piner",
+    "Naomie Harris"
+   ],
+   "fondos": [
+    [
+     "/A9KPbYTQvWsp51Lgz85ukVkFrKf.jpg",
+     1920,
+     13
+    ],
+    [
+     "/jm1oD3eB08LImSwL1LrzF9AJQ5b.jpg",
+     3840,
+     11
+    ],
+    [
+     "/humGWpoFMzYNHnX70iINsM6JUvw.jpg",
+     3840,
+     10
+    ],
+    [
+     "/v0qkC1c06zg2XsBmOb1S90JNiLg.jpg",
+     2866,
+     8
+    ],
+    [
+     "/wA9pognOHLebFBHOSPm7rzosD9u.jpg",
+     3840,
+     7
+    ],
+    [
+     "/9N3OL2wOVmm5zgWD1L2uFt4M3IS.jpg",
+     2048,
+     5
+    ],
+    [
+     "/aZdKdMYzRpesAYBggI6WFjKrZBI.jpg",
+     1920,
+     4
+    ],
+    [
+     "/xgcjJFG2hxX29vjvz8uS3QFOZG9.jpg",
+     1920,
+     3
+    ],
+    [
+     "/iJ5VIw4UKmsVQVgyoNYESelCa6t.jpg",
+     1280,
+     3
+    ],
+    [
+     "/55ifWBibbupuzSeSCUfbY3RTBkH.jpg",
+     2048,
+     3
+    ],
+    [
+     "/zrDUfK5XAEqK2c9H12RJgryfHMv.jpg",
+     3840,
+     3
+    ],
+    [
+     "/2yfIUQYOpwxdivaYCuNiL2yr8h5.jpg",
+     2048,
+     2
+    ],
+    [
+     "/fNul9sNAckkmJxjrFYwe3nnGeV4.jpg",
+     1280,
+     2
+    ],
+    [
+     "/hgTTonx5TLeIvwbFUGMsKYqsd4J.jpg",
+     3840,
+     2
+    ],
+    [
+     "/o2CorwnSw9aVEhKARZ49JkL3kYN.jpg",
+     1437,
+     2
+    ],
+    [
+     "/l3TBpTTM13gafeZI6cefpvn2Vmc.jpg",
+     2048,
+     2
+    ],
+    [
+     "/teU3VXcbMQLOSxBX6C2r7QUvSrA.jpg",
+     1280,
+     2
+    ],
+    [
+     "/5BW5Y3frXWfSosFZaMuyVT6aEIL.jpg",
+     1280,
+     2
+    ],
+    [
+     "/mWun6eQkFq5AdhXRExBeaTQiCLa.jpg",
+     1280,
+     2
+    ],
+    [
+     "/rKftsJQc7E6SmLW6q9ITTWarOSN.jpg",
+     1920,
+     1
+    ],
+    [
+     "/A3RtCZnJMIviZuYKqYSvixTGQb.jpg",
+     1920,
+     1
+    ],
+    [
+     "/mYxRcbakn9L7gGyoZCtRzjbKsff.jpg",
+     3840,
+     1
+    ],
+    [
+     "/hGT9SZ6idHz1HEp7AiTljRUM8zb.jpg",
+     2994,
+     0
+    ],
+    [
+     "/tCZsMWSHIUDT96HTQMH2Uzj2zrl.jpg",
+     1280,
+     0
+    ],
+    [
+     "/8mHArFIz5Xsxn3exzYieQaXrezl.jpg",
+     1920,
+     0
+    ],
+    [
+     "/icv09ZMSoN3lSd9FJpSzHLxRR68.jpg",
+     1920,
+     0
+    ],
+    [
+     "/qiyaCcwmyH4FMzHNfdqvZSjgPQ8.jpg",
+     1280,
+     0
+    ],
+    [
+     "/g2hq4PsinuyuM8IUDwIrRTVIy5w.jpg",
+     1890,
+     0
+    ],
+    [
+     "/kTKsG3Wl1ddA3eclw9HH7LS2h3v.jpg",
+     3840,
+     0
+    ],
+    [
+     "/d7DhE1PyvefrFnAAo4KMGoYf7bD.jpg",
+     3840,
+     0
+    ],
+    [
+     "/nN5eUWU6dBNmJLu43myliaEreyJ.jpg",
+     1500,
+     0
+    ],
+    [
+     "/3PjvUUoAy8r0h2oL3lj8S8REKL9.jpg",
+     1920,
+     0
+    ],
+    [
+     "/vdHfwJ6OE9GRbC4kWQamjwm9K22.jpg",
+     1316,
+     0
+    ],
+    [
+     "/uFgyOA2UDPfn9v2HnITXC8crxdH.jpg",
+     3840,
+     0
+    ],
+    [
+     "/8PfnwCMtWVYvx0Mh8ZtE72t6vEu.jpg",
+     1672,
+     0
+    ],
+    [
+     "/5GW9ltXZKUipuH1KwfVfQEGS4f5.jpg",
+     1577,
+     0
+    ]
+   ]
+  },
+  "hero": {
+   "tmdb": 79,
+   "titulo": "Hero",
+   "original": "英雄",
+   "fecha": "2002-12-19",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2003-11-14T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 98,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Aventura",
+    "Acción",
+    "Historia"
+   ],
+   "sinopsis": "Hace dos mil años, China estaba dividida en siete reinos. Cada uno de ellos combatía contra los otros para obtener la supremacía, mientras que la población soportaba el sufrimiento y la muerte. De estos siete reinos, Qin era el más violento. El rey de Qin estaba obsesionado con la conquista de China y el deseo de convertirse en su primer Emperador. Los demás reinos enviaron a sus más temibles asesinos para eliminarlo. Solo el nombre de tres de estos asesinos era suficiente para sembrar el terror: Espada Rota, Nieve y Cielo. El rey de Qin prometió poder y fortuna para aquel que lograra matar a estos tres asesinos. Durante diez años, nadie lo consiguió. Cuando el misterioso Sin Nombre se presenta en palacio, portando las armas de los asesinos abatidos, el rey se muestra ansioso por escuchar su historia. Sentado a diez pasos del monarca, Sin Nombre comienza su relato.",
+   "presupuesto": 31000000,
+   "taquilla": 177394432,
+   "direccion": [
+    "Christopher Doyle",
+    "Zhang Yimou"
+   ],
+   "reparto": [
+    "李连杰",
+    "Tony Leung Chiu-Wai",
+    "張曼玉",
+    "Donnie Yen",
+    "Zhang Ziyi",
+    "Chen Daoming",
+    "刘仲元",
+    "郑天庸"
+   ],
+   "fondos": [
+    [
+     "/jDz6RYN3nKYtlo7J9IMvGoJit7B.jpg",
+     2919,
+     9
+    ],
+    [
+     "/foYlyB5y5DIPf180eMYeVDbks8b.jpg",
+     1920,
+     6
+    ],
+    [
+     "/p31yIpOO7VLP9lJa3YH0sLX9q3H.jpg",
+     3840,
+     5
+    ],
+    [
+     "/bCPzPlPwVRGMwFd0HmfOdiR5qba.jpg",
+     2931,
+     4
+    ],
+    [
+     "/4fuM2YklSLsnlJOC9DtIbWcWBUq.jpg",
+     1920,
+     3
+    ],
+    [
+     "/5cWwxxEj6B5ZvlnsfGbXd7pfkXd.jpg",
+     3840,
+     2
+    ],
+    [
+     "/vGUAeOfENyzpYn1HnXwuAbhQcqy.jpg",
+     1920,
+     2
+    ],
+    [
+     "/mZAAImQ2GRYLPk4gT0zmvRSJAAw.jpg",
+     2849,
+     2
+    ],
+    [
+     "/zwhlcTqHkD3d4LEvjJwRc9Ixyl2.jpg",
+     2760,
+     2
+    ],
+    [
+     "/knCInOgCSDNKxW9dzjpgvXt5848.jpg",
+     2755,
+     2
+    ],
+    [
+     "/uGFGAPGnJwaY8vTEXw5lJBmIzm3.jpg",
+     2790,
+     2
+    ],
+    [
+     "/J63PweTUWpf4KWXvlX5asu2qjI.jpg",
+     1280,
+     1
+    ],
+    [
+     "/gCylaXdU4K8BNMr1ug0m2X92myi.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bo9TRvaN9nwqSuT1H2fY1mcqc22.jpg",
+     2922,
+     0
+    ],
+    [
+     "/zsUk29mSx5qRKpL8qLjUzXOsYfT.jpg",
+     1920,
+     0
+    ],
+    [
+     "/u13e25uRUuetzPdqWtrZZF4L42J.jpg",
+     1280,
+     0
+    ],
+    [
+     "/51PYKAnh4W5VLLSZ0RjELOWQW9p.jpg",
+     1920,
+     0
+    ],
+    [
+     "/e8TnjaidoDQDrRKLm6ueGgmqccA.jpg",
+     1453,
+     0
+    ],
+    [
+     "/j97bWSQDTpRDQY9ilUbxLQwTR2w.jpg",
+     1450,
+     0
+    ],
+    [
+     "/7mqkGtPioGmBerp3QpALyuc3mqy.jpg",
+     1454,
+     0
+    ],
+    [
+     "/jSmFEeDMYmtRdy4zBqVj65e50fd.jpg",
+     1439,
+     0
+    ],
+    [
+     "/hcxhtcJEP4WNdXqRxAVGuV8uKXr.jpg",
+     1452,
+     0
+    ],
+    [
+     "/bnCTYtboagfMyezvE0sjyQZrwze.jpg",
+     1447,
+     0
+    ],
+    [
+     "/hMcieZupW2qZEiVwX3Ao6iWuxo8.jpg",
+     1453,
+     0
+    ],
+    [
+     "/tUW4c3J1VcIT7sjhx7o35MsYeOq.jpg",
+     1441,
+     0
+    ],
+    [
+     "/9nTnt4E1Z8vhhTpb0b27bU00VNv.jpg",
+     1449,
+     0
+    ],
+    [
+     "/OU9k54VRgcgnWC7JsoIZKs8F7B.jpg",
+     1455,
+     0
+    ],
+    [
+     "/c2Vvl3kHyQCJcIAaEnro0V1rSGK.jpg",
+     1451,
+     0
+    ],
+    [
+     "/wBDaLBNHzcCUNcsnHoJfP67VcYl.jpg",
+     1450,
+     0
+    ],
+    [
+     "/rBL7zx7zhEfH46XXSSGCXofgsfT.jpg",
+     1449,
+     0
+    ],
+    [
+     "/hDHVQ9E8Aga5TcVRUJOug81NbA4.jpg",
+     1449,
+     0
+    ],
+    [
+     "/4vzTlJWscpyvwRFkgiRAMQ1rIne.jpg",
+     1451,
+     0
+    ],
+    [
+     "/6bbWSHhMc5mwogkTygTYbKXDXEH.jpg",
+     1449,
+     0
+    ],
+    [
+     "/pMrBlNj6ZLoctqFNEc2BZR1nr2Q.jpg",
+     1452,
+     0
+    ],
+    [
+     "/oU0gTcILig9v0xwJZhIbHPU4lee.jpg",
+     1447,
+     0
+    ],
+    [
+     "/faNpzkQYeR8zRpCy8rlJPNSbkq9.jpg",
+     1453,
+     0
+    ]
+   ]
+  },
+  "todo": {
+   "tmdb": 99,
+   "titulo": "Todo sobre mi madre",
+   "original": "Todo sobre mi madre",
+   "fecha": "1999-04-16",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1999-04-16T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1999-04-08T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 101,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "sinopsis": "Madrid. Manuela, una madre soltera, ve cómo su hijo muere el día en que cumple 17 años, por correr para conseguir el autógrafo de su actriz favorita. Decide entonces viajar a Barcelona en busca del padre de su hijo, un travestido llamado Lola, que ignoraba que tenía un hijo. Encuentra también a su amigo Agrado, otro travesti, y a través de él conoce a Rosa, una monja española y, por pura casualidad, Manuela termina convirtiéndose en la asistente de Huma Rojo, la actriz que admiraba su hijo.",
+   "presupuesto": 5000000,
+   "taquilla": 67958231,
+   "direccion": [
+    "Pedro Almodóvar",
+    "Affonso Beato"
+   ],
+   "reparto": [
+    "Cecilia Roth",
+    "Marisa Paredes",
+    "Candela Peña",
+    "Antonia San Juan",
+    "Penélope Cruz",
+    "Rosa María Sardà",
+    "Fernando Fernán Gómez",
+    "Fernando Guillén"
+   ],
+   "fondos": [
+    [
+     "/tilClWjFZeUTGJu0pxgF72fvUmN.jpg",
+     1920,
+     7
+    ],
+    [
+     "/u2CvJwAWDNk9w63gbOifmqd4W9r.jpg",
+     1920,
+     4
+    ],
+    [
+     "/ghOcVoyTVkTcLOikAkTs2NsJzwf.jpg",
+     1449,
+     4
+    ],
+    [
+     "/n9pLfpK8unzFOy3Smvcb2M74JnN.jpg",
+     1689,
+     3
+    ],
+    [
+     "/7ZjnuFgydOoRbvyR2jOQ8ZX97nP.jpg",
+     3840,
+     2
+    ],
+    [
+     "/vSnpBkz7YcDf65SM5NpNd42Xr9c.jpg",
+     1280,
+     2
+    ],
+    [
+     "/udhRQIM5MEuHqgbzc36oy607ja3.jpg",
+     3840,
+     2
+    ],
+    [
+     "/lgUsrEEpNPrgZAO3jIIws3o8FQk.jpg",
+     2750,
+     2
+    ],
+    [
+     "/xaEKCB4ZYUM8jMwHAOicZvBJslx.jpg",
+     1647,
+     2
+    ],
+    [
+     "/20ZtPGmLHxDKRoR9IMnEq3AZ0g5.jpg",
+     3840,
+     2
+    ],
+    [
+     "/381Imms8xPJDscTBNZw9fBe9Atg.jpg",
+     1280,
+     1
+    ],
+    [
+     "/vQTGkpEpnFDCn7kCDGLY1H58eQl.jpg",
+     2048,
+     1
+    ],
+    [
+     "/4TbRqiJe1CZbl1GlIFOaXoQhWhv.jpg",
+     3840,
+     1
+    ],
+    [
+     "/6DGgwEUEFy07uUG6J3FJJBI4FIV.jpg",
+     1920,
+     1
+    ],
+    [
+     "/h8l9ZxxjimwPIqw2e99ahry3JS5.jpg",
+     1360,
+     1
+    ],
+    [
+     "/kfprjADfXkZ5U3iQPm9ePPjgJuv.jpg",
+     1451,
+     0
+    ],
+    [
+     "/2DTYRG4ThhC0ukPjDoofx5xcAwZ.jpg",
+     2940,
+     0
+    ],
+    [
+     "/yIUjNPIMWtByFJHFOnBlABQuNGQ.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mVcS7fjMHAZUxYqN4oR9ec8ouMl.jpg",
+     1280,
+     0
+    ],
+    [
+     "/1oIhkR7ZrCuimjEIc8qTjcNYGtv.jpg",
+     1920,
+     0
+    ],
+    [
+     "/r7zUhTCs4QHvFHkF1HhhLUC0XQw.jpg",
+     1662,
+     0
+    ],
+    [
+     "/rZZg4Fl6CCHq6yRsKQWfaPahjOw.jpg",
+     1660,
+     0
+    ],
+    [
+     "/oyO0ijUcqQ6OVlG7xxRDWCusJew.jpg",
+     1623,
+     0
+    ],
+    [
+     "/2RpauCK5QMWWg7jAsdQEDcwqDy6.jpg",
+     1653,
+     0
+    ],
+    [
+     "/qSydoQn7r1KyZ8VKEVpNTb4cKli.jpg",
+     1657,
+     0
+    ],
+    [
+     "/MM8aJcujfhIpZvwO0fgjdWoeKx.jpg",
+     1648,
+     0
+    ],
+    [
+     "/HYAK5e8abXcxzNkRURoh0AbxsV.jpg",
+     1660,
+     0
+    ],
+    [
+     "/sCii8yPkhnK1hS0LOgKAxUykZaN.jpg",
+     1650,
+     0
+    ],
+    [
+     "/ckCXTjKg5EdXxQZpf4YMnhw9Y9T.jpg",
+     1628,
+     0
+    ],
+    [
+     "/4Bx4d9JA6lqoKhbFXpRwCH14oo1.jpg",
+     1650,
+     0
+    ],
+    [
+     "/oRqpyT6lUKd8fPDP0R9J6jZGpJj.jpg",
+     3840,
+     0
+    ],
+    [
+     "/ir0qC0eSB0RCjayhkYdHgxLFtML.jpg",
+     3840,
+     0
+    ],
+    [
+     "/x2fDhSlle83nER9PS5LwF4aIq9i.jpg",
+     3840,
+     0
+    ],
+    [
+     "/sgm73lCropxMDHh4r2XOeeQJ12X.jpg",
+     1536,
+     0
+    ],
+    [
+     "/faRcbDdQZjoGCrzz03NNiV2xsyh.jpg",
+     1446,
+     0
+    ],
+    [
+     "/qRLSF1kwW1dbAkfrqRfGfQkHW6r.jpg",
+     1536,
+     0
+    ]
+   ]
+  },
+  "tesis": {
+   "tmdb": 9299,
+   "titulo": "Tesis",
+   "original": "Tesis",
+   "fecha": "1996-04-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1996-04-11T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sombra - Festival de Cine Fantástico Europeo",
+       "release_date": "2026-02-27T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "30 Aniversario",
+       "release_date": "2026-11-19T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 125,
+   "temporadas": [],
+   "generos": [
+    "Terror",
+    "Suspense"
+   ],
+   "sinopsis": "Ángela, licenciada en ciencias de la información, prepara su tesis sobre la violencia audiovisual. Su director, Figueroa, se compromete a buscarle películas, mientras que un amigo, Chema, la invita a su casa a una sesión de cine gore y pornográfico. Figueroa descubre en la videoteca de la Facultad unas galerías con cientos de videocintas. Poco después muere en extrañas circunstancias. Ángela descubre el cadáver y se da cuenta de que ha sufrido un infarto mientras veía una cinta de vídeo. Ángela se hace con la cinta y hace un terrible descubrimiento: se trata de una snuff movie, una película ilegal en la que se filma al asesinato real de gente inocente. La joven comienza a sospechar que en la Facultad existe una red de tráfico de este tipo de películas. Pero, ¿quién es el responsable de ella?",
+   "presupuesto": 0,
+   "taquilla": 2647055,
+   "direccion": [
+    "Alejandro Amenábar",
+    "Hans Burmann"
+   ],
+   "reparto": [
+    "Ana Torrent",
+    "Fele Martínez",
+    "Eduardo Noriega",
+    "Xabier Elorriaga",
+    "Miguel Picazo",
+    "Nieves Herranz",
+    "Rosa Campillo",
+    "Paco Hernández"
+   ],
+   "fondos": [
+    [
+     "/vqSnB2T6qgU3in8scPkAYqV7kBR.jpg",
+     1280,
+     3
+    ],
+    [
+     "/pqVNPjSwu1NsSjREl14HTbm3dXQ.jpg",
+     2627,
+     2
+    ],
+    [
+     "/sEucFf0zWKbuGLILYG808erJp63.jpg",
+     2000,
+     2
+    ],
+    [
+     "/8JxqXUOnDw7fuo1MzEW8hoFXamB.jpg",
+     2080,
+     1
+    ],
+    [
+     "/tIfPG7bobiLrkpGlgHf3AH0GI3P.jpg",
+     1845,
+     1
+    ],
+    [
+     "/n8uc7PdMpVyEbNvUiVFYiFY9wtg.jpg",
+     1845,
+     1
+    ],
+    [
+     "/gBgJkXEz01CwPbnGaXty2FcumRf.jpg",
+     1280,
+     1
+    ],
+    [
+     "/vjxKnfNRAF8uahC196HDyb7t9zs.jpg",
+     1280,
+     1
+    ],
+    [
+     "/unqrhRNjCD2N2gbjQKa9xhU5p4O.jpg",
+     1280,
+     1
+    ],
+    [
+     "/eA250pQRrZKQs1qEBPsKEnp0mKK.jpg",
+     1280,
+     1
+    ],
+    [
+     "/oqyCz2aeNggctzmT4y7ANzecuFr.jpg",
+     1280,
+     1
+    ],
+    [
+     "/eBkw3ucZi2NcEEP7gOLRozGmoXw.jpg",
+     1280,
+     1
+    ],
+    [
+     "/zjubAYx9JABJ9seZw64tWGM6y18.jpg",
+     1920,
+     0
+    ],
+    [
+     "/vf0Xi1iPxxbtgtEe58r2A1bhtQM.jpg",
+     1280,
+     0
+    ],
+    [
+     "/vyKorw67AS8obRJLZCPHyfZWU7n.jpg",
+     3840,
+     0
+    ],
+    [
+     "/8daOKkY415XVtESwIBPjBlMBRpc.jpg",
+     2080,
+     0
+    ],
+    [
+     "/3H0KYHvTgz8IDyZ0siZTUK4W2SA.jpg",
+     2080,
+     0
+    ],
+    [
+     "/pW1gwHyzBboKWYWvhvCf3b4F7X6.jpg",
+     2080,
+     0
+    ],
+    [
+     "/cZudRTJTCAzkVIyyLodc37786Wk.jpg",
+     1920,
+     0
+    ],
+    [
+     "/io3Q9SaUTewmXtl8MwCMgU0Tftm.jpg",
+     1845,
+     0
+    ],
+    [
+     "/as7GwVIPXi8YmGiyaQtp8PZNYZ5.jpg",
+     1845,
+     0
+    ],
+    [
+     "/gDYJaStoLs0hC8GeKeTh0f5K6Wj.jpg",
+     1845,
+     0
+    ],
+    [
+     "/eM6OTARkDJMgr7Rw1nbLFrUK9rH.jpg",
+     1845,
+     0
+    ],
+    [
+     "/bgLRNuzF9Bd3goUcCY4g0MAoIgm.jpg",
+     1845,
+     0
+    ],
+    [
+     "/bPcE8z1rQT1aAigyMINJeVAVukH.jpg",
+     1845,
+     0
+    ],
+    [
+     "/g1xq4REB8MPjZAo3umkD69zHy2W.jpg",
+     1845,
+     0
+    ],
+    [
+     "/mnvJ4tjKFryaP2dEaTf8sAuKJ8I.jpg",
+     1845,
+     0
+    ],
+    [
+     "/2gEDvCQI1ScphxJ0pYZW8JNecvP.jpg",
+     1845,
+     0
+    ],
+    [
+     "/zbmCfpkYbPxB6NJqqsfPTclq3Rv.jpg",
+     1280,
+     0
+    ],
+    [
+     "/nynkRYSuqFguwVWyY2Rm2Vjp7Lo.jpg",
+     1280,
+     0
+    ],
+    [
+     "/vMBjHl5G4SwkpiXFgoFneZl6PAj.jpg",
+     1280,
+     0
+    ],
+    [
+     "/2FC8Z4tbwneDRpJMBvjaewmEB1W.jpg",
+     1280,
+     0
+    ],
+    [
+     "/xx3jojna8y2fSAyHfqJlOq168OL.jpg",
+     1280,
+     0
+    ],
+    [
+     "/9MG0HYSMbOl6q7ZAsFdeIIWlFye.jpg",
+     3840,
+     0
+    ],
+    [
+     "/aUeB0eCu71dudSmIZ9M7o6lLhAY.jpg",
+     2851,
+     0
+    ],
+    [
+     "/AsAb7oOIFddC1o8A2V6hpOXAZQl.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "ninas": {
+   "tmdb": 541339,
+   "titulo": "Las Niñas Bien",
+   "original": "Las niñas bien",
+   "fecha": "2019-03-22",
+   "es": [],
+   "min": 99,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "En medio de casas de lujo, autos Grand Marquis y música de Julio Iglesias, Yuri y Menudo, Sofia  y un grupo de mujeres viven los devenires del clasismo, las buenas costumbres y las crisis económicas.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Alejandra Márquez Abella",
+    "Dariela Ludlow Deloya"
+   ],
+   "reparto": [
+    "Ilse Salas",
+    "Flavio Medina",
+    "Cassandra Ciangherotti",
+    "Paulina Gaitán",
+    "Johanna Murillo",
+    "Jimena Guerra",
+    "Claudia Lobo",
+    "Diego Jáuregui"
+   ],
+   "fondos": [
+    [
+     "/drAAmFWqWrYWuNJ50wa43kMCHTs.jpg",
+     2964,
+     4
+    ],
+    [
+     "/fQRwDBanuaw0voFVj72z4r9Bwjw.jpg",
+     3640,
+     2
+    ],
+    [
+     "/x92ReVeESMzXGkI50gTdD5dCPe9.jpg",
+     1920,
+     1
+    ],
+    [
+     "/3VSUEjXSF4rH50mDWn19JAiolrt.jpg",
+     1280,
+     1
+    ],
+    [
+     "/apH9WE3F54SrQmKWAynYTmbTstU.jpg",
+     1280,
+     0
+    ],
+    [
+     "/55kTfz46niZt2fdRrLvnj5iw2Gn.jpg",
+     1280,
+     0
+    ],
+    [
+     "/ot2VhbCG3SO7gicXBPKgp9dhYu9.jpg",
+     2560,
+     0
+    ],
+    [
+     "/wODWfSFFvev2phTw6dn7tNkIbk2.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mel9HZ0RDWmt3zfgs5MAACiNG4W.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "accion": {
+   "tmdb": 25466,
+   "titulo": "Acción mutante",
+   "original": "Acción mutante",
+   "fecha": "1993-02-03",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1993-02-03T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 93,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Comedia",
+    "Ciencia ficción",
+    "Suspense"
+   ],
+   "sinopsis": "Bilbao, año 2012. Una extraña banda terrorista, \"Acción Mutante\", siembra el terror en el país. Está formada por seres deformes que pretenden vengarse de los ricos y guapos. El cerebro del grupo es el malvado Ramón, un ser sin escrúpulos. La banda planea el secuestro de la hija de un conocido industrial, durante una boda.",
+   "presupuesto": 1804296,
+   "taquilla": 1089975,
+   "direccion": [
+    "Álex de la Iglesia",
+    "Carles Gusi"
+   ],
+   "reparto": [
+    "Antonio Resines",
+    "Álex Angulo",
+    "Frédérique Feder",
+    "Juan Viadas",
+    "Karra Elejalde",
+    "Saturnino García",
+    "Fernando Guillén",
+    "Jaime Blanch"
+   ],
+   "fondos": [
+    [
+     "/7lby3z4YtEINGiRmpSNUExesN7c.jpg",
+     1280,
+     4
+    ],
+    [
+     "/5Iz0LkexWuzozDWnuFa4mplhaiX.jpg",
+     1280,
+     3
+    ],
+    [
+     "/n7jIsZoAjY69DCs0BmZBEaEzg5R.jpg",
+     1403,
+     2
+    ],
+    [
+     "/mWYqSKZDqKAJb2HFQv27SLOlD3N.jpg",
+     3840,
+     1
+    ],
+    [
+     "/mVc3pk3MMeN2pyKcnmWwJCZa8l6.jpg",
+     1920,
+     0
+    ],
+    [
+     "/azNkm8qlywckrNPCkNFn2u1oOb4.jpg",
+     1280,
+     0
+    ],
+    [
+     "/gmXl3I0lHDNPxKz10zPGS6Ay2sV.jpg",
+     1280,
+     0
+    ],
+    [
+     "/1FNTUjIntraQscyp9EhqKmdzrwQ.jpg",
+     2830,
+     0
+    ],
+    [
+     "/4KgBUeMSuekeYiIaXW7ElC7Hovx.jpg",
+     2822,
+     0
+    ]
+   ]
+  },
+  "carmenlola": {
+   "tmdb": 519091,
+   "titulo": "Carmen y Lola",
+   "original": "Carmen y Lola",
+   "fecha": "2018-09-07",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2018-09-07T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 103,
+   "temporadas": [],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "sinopsis": "Carmen es una adolescente gitana que vive en el extrarradio de Madrid. Como cualquier otra gitana, está destinada a vivir una vida que se repite generación tras generación: casarse y criar a tantos niños como sea posible. Pero un día conoce a Lola, una gitana poco común que sueña con ir a la universidad, dibuja graffitis de pájaros y es diferente. Carmen desarrolla rápidamente una complicidad con Lola, y ambas tratarán de llevar hacia delante su romance, a pesar de los inconvenientes y discriminaciones sociales a las que tienen que verse sometidas por su familia.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Arantxa Echevarría",
+    "Pilar Sánchez Díaz"
+   ],
+   "reparto": [
+    "Rosy Rodriguez",
+    "Zaira Romero",
+    "Moreno Borja",
+    "Rafaela León",
+    "Carolina Yuste",
+    "Juan José Jiménez",
+    "Jacqueline Jiménez",
+    "Lucas Heredia"
+   ],
+   "fondos": [
+    [
+     "/bWo0AgCk2jmorzukllOElsOEh9p.jpg",
+     1280,
+     2
+    ],
+    [
+     "/yAnpRT21JTIqtBSEcKxi0HAPWrI.jpg",
+     1280,
+     2
+    ],
+    [
+     "/cakkiIVv0cMsklEkxG7fTsoYQYl.jpg",
+     1920,
+     2
+    ],
+    [
+     "/z6WoepiBM1C6kUfcLwW2bDLOMeO.jpg",
+     1280,
+     1
+    ],
+    [
+     "/80SvrtsGkN5WZBEtIA83UpDXgCy.jpg",
+     1600,
+     1
+    ],
+    [
+     "/umdpJ4u07mJH7wlU7WVJ8ag92kD.jpg",
+     1600,
+     1
+    ],
+    [
+     "/urqgqZE5J4Ju4GyF7aBMTaGBOej.jpg",
+     1280,
+     1
+    ],
+    [
+     "/bHKGugOkLcR65ESB9QYwV46r1hp.jpg",
+     1280,
+     1
+    ],
+    [
+     "/glA1uGU1jlAdYsDcrEv8aTeKOPN.jpg",
+     1280,
+     1
+    ],
+    [
+     "/1SdTPwIgdsh9lfjBHAReksSlpkz.jpg",
+     1280,
+     1
+    ],
+    [
+     "/bfpwbTvitsNqPXH6Tkxd3NtryuA.jpg",
+     1280,
+     1
+    ],
+    [
+     "/xOi5kexUAJ5KEvlhPkeyjpNH3Uf.jpg",
+     1280,
+     1
+    ],
+    [
+     "/wFcmJwMaTz0p9qqsnnpS9iHXF0M.jpg",
+     1281,
+     1
+    ],
+    [
+     "/rBzDRp5FJtMuc4nj607dtlrzJhd.jpg",
+     3840,
+     1
+    ],
+    [
+     "/69JM7gvPuqAhnS6E6VkJ2nyoMvO.jpg",
+     1283,
+     0
+    ],
+    [
+     "/xMwZl95P72G9Qbr9mFW6EjrlbIt.jpg",
+     1282,
+     0
+    ],
+    [
+     "/vOMnO26rNeSW6wVrpqi1uMHDmnE.jpg",
+     1280,
+     0
+    ],
+    [
+     "/aiShGkrxKdQotGKPNOETlkIkhIp.jpg",
+     1480,
+     0
+    ],
+    [
+     "/tCBSpBRFmE7TYM6twOsAg2QOOT9.jpg",
+     2445,
+     0
+    ],
+    [
+     "/7YFUVLAA7OOlF4QdmWCg50khw1q.jpg",
+     1440,
+     0
+    ],
+    [
+     "/uJU3f1bNGswVXTQV5FENwc5uzgN.jpg",
+     2000,
+     0
+    ],
+    [
+     "/4Lx2WRKGna4HZq53iBQQzOgwwrm.jpg",
+     1838,
+     0
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Digger",
+    1248832
+   ],
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Soldado fantasma",
+    1562642
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Las nuevas desventuras de Cliff Booth",
+    1457866
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Primetime",
+    1375441
+   ],
+   [
+    "Misiones cruzadas 2",
+    1579433
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "ఆకాశం లో ఒక తార",
+    1322273
+   ],
+   [
+    "किंग",
+    1145110
+   ]
+  ],
+  "tv": [
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "Eşref Tek",
+    337372
+   ],
+   [
+    "Los crímenes de Åre",
+    224021
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "A paso lento e intenso",
+    256726
+   ],
+   [
+    "スピリットサークル",
+    341099
+   ],
+   [
+    "El cuerpo",
+    291507
+   ],
+   [
+    "12 12 12",
+    254630
+   ],
+   [
+    "美顺与长生",
+    286160
+   ],
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Emily en París",
+    82596
+   ],
+   [
+    "Black Clover",
+    73223
+   ],
+   [
+    "Bichos raros",
+    343816
+   ],
+   [
+    "El Señor de los Anillos: Los Anillos de Poder",
+    84773
+   ],
+   [
+    "La caja azul",
+    207347
+   ],
+   [
+    "The Pitt",
+    250307
+   ],
+   [
+    "Ludwig",
+    243360
+   ],
+   [
+    "두번째 시그널",
+    347135
+   ],
+   [
+    "From",
+    124364
+   ]
+  ]
+ }
+}
