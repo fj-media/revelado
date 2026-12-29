@@ -1,0 +1,62 @@
+{
+ "aviso": {
+  "tipo": "aviso",
+  "ficha": "NUEVO EN EL PERFIL",
+  "titular": "Lo que llega en enero a las plataformas",
+  "nota": "Desliza hasta el final",
+  "img": "salida/enero-01.png",
+  "out": "salida/story-1-aviso"
+ },
+ "esta": {
+  "tipo": "esta_o_esta",
+  "pregunta": "¿Con cuál empiezas 2027?",
+  "opciones": [
+   {
+    "titulo": "La bola negra",
+    "img": "https://image.tmdb.org/t/p/original/9eAUFx2JjVZ6BGkBzYhVYFgPw9B.jpg",
+    "fx": 0.75
+   },
+   {
+    "titulo": "El gemelo",
+    "img": "https://image.tmdb.org/t/p/original/3i9qzjsDxG7PlXUwPsRvVgnMrbP.jpg",
+    "fx": 0.5
+   }
+  ],
+  "out": "salida/story-2-esta-o-esta"
+ },
+ "mas": {
+  "tipo": "mas_o_menos",
+  "pregunta": "¿Moonlight ganó más o menos?",
+  "opciones": [
+   {
+    "titulo": "La La Land",
+    "valor": "6 Óscar",
+    "img": "https://image.tmdb.org/t/p/original/hRBHmLny8ntncInmzCyREooTlIt.jpg",
+    "fx": 0.5
+   },
+   {
+    "titulo": "Moonlight",
+    "valor": "3 Óscar",
+    "img": "https://image.tmdb.org/t/p/original/wA9pognOHLebFBHOSPm7rzosD9u.jpg",
+    "fx": 0.5
+   }
+  ],
+  "out": "salida/story-3-mas-o-menos"
+ },
+ "pin_hero": {
+  "tipo": "pin_paleta",
+  "titulo": "Paleta de colores de Hero",
+  "datos": "Zhang Yimou · 2002",
+  "img": "https://image.tmdb.org/t/p/original/jDz6RYN3nKYtlo7J9IMvGoJit7B.jpg",
+  "fx": 0.3,
+  "out": "salida/pin-paleta-hero"
+ },
+ "pin_todo": {
+  "tipo": "pin_paleta",
+  "titulo": "Paleta de colores de Todo sobre mi madre",
+  "datos": "Pedro Almodóvar · 1999",
+  "img": "https://image.tmdb.org/t/p/original/u2CvJwAWDNk9w63gbOifmqd4W9r.jpg",
+  "fx": 0.66,
+  "out": "salida/pin-paleta-todo"
+ }
+}

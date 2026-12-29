@@ -1,0 +1,67 @@
+{
+ "out": "salida/enero",
+ "ficha": "QUÉ VER EN CASA",
+ "portada": {
+  "estilo": "marco",
+  "img": "https://image.tmdb.org/t/p/original/49ICWMcLaDqOdHhJGWqmaOuf5O3.jpg",
+  "fx": 0.5,
+  "etiqueta": "QUÉ VER EN CASA · ENERO",
+  "titulo": [
+   "Enero, en el sofá"
+  ],
+  "frase": "Un atraco, un hacker, dos gemelos y la película española del año."
+ },
+ "laminas": [
+  {
+   "tipo": "numerada",
+   "n": 1,
+   "nombre": "La bola negra",
+   "datos": "Movistar Plus+ · 1 ene · Película",
+   "img": "https://image.tmdb.org/t/p/original/lhjjaFaPuACmqyIIM6uEKZFisXG.jpg",
+   "fx": 0.74,
+   "texto": "Los Javis parten de la obra que Lorca dejó a medias, con Glenn Close en el reparto. Llega a casa con siete nominaciones a los Globos de Oro."
+  },
+  {
+   "tipo": "numerada",
+   "n": 2,
+   "nombre": "El gemelo",
+   "datos": "Netflix · 1 ene · 6 episodios",
+   "img": "https://image.tmdb.org/t/p/original/3i9qzjsDxG7PlXUwPsRvVgnMrbP.jpg",
+   "fx": 0.5,
+   "texto": "Jamie Dornan por partida doble: el marido de una boda sin amor y el gemelo que vuelve después de años. Sale de la serie noruega Twin y cabe en un día de resaca."
+  },
+  {
+   "tipo": "numerada",
+   "n": 3,
+   "nombre": "Criminal",
+   "datos": "Prime Video · 13 ene · Serie",
+   "img": "https://image.tmdb.org/t/p/original/zERDUNQUBhf4hignLKnW32rrD09.jpg",
+   "fx": 0.3,
+   "texto": "El cómic negro de Ed Brubaker y Sean Phillips por fin tiene serie. Charlie Hunnam, Adria Arjona y Emilia Clarke, en dos tandas de cuatro episodios: la segunda llega el 27."
+  },
+  {
+   "tipo": "numerada",
+   "n": 4,
+   "nombre": "Perspectiva",
+   "datos": "Netflix · 15 ene · Película",
+   "img": "https://image.tmdb.org/t/p/original/mdUR9YEiQ6KlGD8Zh1JHmpUwzJ7.jpg",
+   "fx": 0.3,
+   "texto": "Denzel Washington recluta a Robert Pattinson para robar el mayor banco de Manhattan. Dirige Fernando Meirelles, el de Ciudad de Dios, y todo se ve desde los ojos de uno solo."
+  },
+  {
+   "tipo": "numerada",
+   "n": 5,
+   "nombre": "Neuromante",
+   "datos": "Apple TV · 22 ene · 10 episodios",
+   "img": "https://image.tmdb.org/t/p/original/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg",
+   "fx": 0.55,
+   "texto": "La novela de William Gibson que popularizó la palabra «ciberespacio», por fin en imagen real. Callum Turner es Case, un hacker que ya no puede volver a conectarse."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/uXPKVzvC068ibOZ8i2mHZRz9xRI.jpg",
+  "fx": 0.5,
+  "titulo": "Enero no tiene prisa. Tu lista, tampoco.",
+  "pregunta": "¿Con cuál empiezas el año?"
+ }
+}
