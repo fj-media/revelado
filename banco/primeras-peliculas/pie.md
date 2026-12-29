@@ -13,4 +13,4 @@ TikTok: #CineEspañol #Tesis #Almodóvar #LasNiñas
 
 Threads: Cinco primeras películas del cine español: Pepi, Luci, Bom, Acción mutante, Tesis, Carmen y Lola y Las niñas. 🎬 ¿Qué debut te dejó con la boca abierta? #CineEspañol
 
-Primer comentario: Bom es Alaska, todavía adolescente, y la banda punk de la película es la suya 🎸
+Primer comentario: Alaska tenía 15 años cuando empezó el rodaje y 17 cuando terminó 🎸
