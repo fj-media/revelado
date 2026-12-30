@@ -1,0 +1,14 @@
+{"titulos":[
+ {"id":"dune1","tipo":"movie","buscar":"Dune","anio":2021},
+ {"id":"dune2","tipo":"movie","buscar":"Dune: Part Two","anio":2024},
+ {"id":"dune3","tipo":"movie","buscar":"Dune: Part Three","anio":2026},
+ {"id":"prophecy","tipo":"tv","buscar":"Dune: Prophecy","anio":2024},
+ {"id":"up","tipo":"movie","buscar":"Up","anio":2009},
+ {"id":"midsommar","tipo":"movie","buscar":"Midsommar","anio":2019},
+ {"id":"chihiro","tipo":"movie","buscar":"Spirited Away","anio":2001},
+ {"id":"sixfeet","tipo":"tv","buscar":"Six Feet Under","anio":2001},
+ {"id":"breaking","tipo":"tv","buscar":"Breaking Bad","anio":2008},
+ {"id":"leftovers","tipo":"tv","buscar":"The Leftovers","anio":2014},
+ {"id":"fleabag","tipo":"tv","buscar":"Fleabag","anio":2016},
+ {"id":"americans","tipo":"tv","buscar":"The Americans","anio":2013}
+],"tendencias":true}
