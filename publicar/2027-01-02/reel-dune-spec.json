@@ -1,0 +1,54 @@
+{
+ "stills": [
+  [
+   "https://image.tmdb.org/t/p/original/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+   0.45
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/kByx0kTIq0qDJkf582fEJ3j3p7S.jpg",
+   0.45
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/lDrlJzuLdg2bKcvek4ZpmN3Lo47.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/dhroRryMGr6V2JPAPQSvoVYVeG8.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/j1hFl2Svq0TMPELNBldISaTetL7.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
+   0.5
+  ]
+ ],
+ "wavs": [
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 01",
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 02",
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 03",
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 04",
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 05",
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 06",
+  "audio/2027-01-02-dune-maquinas (recorte manual de todo.wav: 0,2-5,45 / 6,5-7,8 / 8,85-14,65 / 15,9-25,5 / 26,45-35,5 / 36,8-44,8 / 45,8-fin) 07"
+ ],
+ "texts": [
+  "En Dune viajan entre planetas, pero no verás ni un solo ordenador.",
+  "Y no es un descuido.",
+  "Miles de años antes de Paul Atreides, la humanidad se rebeló contra las máquinas pensantes.",
+  "Aquella guerra se llamó la Yihad Butleriana, y dejó un mandamiento: no construirás una máquina a semejanza de la mente humana.",
+  "Por eso existen los mentats, personas entrenadas para calcular como un ordenador. Thufir Hawat es uno de ellos.",
+  "Y por eso la especia vale tanto: sin ella, los navegantes de la Cofradía no podrían guiar las naves entre las estrellas.",
+  "Dune: Parte tres sigue en cines. ¿Lo sabías?"
+ ],
+ "ficha": "DUNE · EL UNIVERSO",
+ "out": "publicar/2027-01-02/reel-dune-voz.mp4",
+ "musica": "musica.py misterio",
+ "portada": "https://image.tmdb.org/t/p/original/lzWHmYdfeFiMIY4JaMmtR7GEli3.jpg"
+}
