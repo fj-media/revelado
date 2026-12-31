@@ -1,0 +1,68 @@
+{
+ "out": "salida/deakins",
+ "ficha": "LA LUZ DE DEAKINS",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/cqa3sa4c4jevgnEJwq3CMF8UfTG.jpg",
+  "fx": 0.5,
+  "etiqueta": "LA LUZ DE… · ROGER DEAKINS",
+  "titulo": [
+   "Ganó a la",
+   "decimocuarta"
+  ],
+  "frase": "Trece nominaciones sin premio, y la luz siempre en su sitio."
+ },
+ "laminas": [
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "No es país para viejos",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/ycyjQkBbpJcArPVLkOMqVy7fvig.jpg",
+   "fx": 0.5,
+   "texto": "El paisaje de Texas pesa tanto como los personajes: cielo enorme y gente diminuta. Ese año competía contra sí mismo, nominado también por El asesinato de Jesse James. No ganó ninguna."
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "Skyfall",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/wxZZYc7kHObKymA6mx0PBqh8rRl.jpg",
+   "fx": 0.25,
+   "texto": "La pelea de Shanghái se ilumina casi solo con las pantallas LED de fuera de las ventanas, en un decorado de Pinewood. Fue el primer Bond rodado en digital."
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "Sicario",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/meeileDF37uB8ykIs4iFb713ABO.jpg",
+   "fx": 0.62,
+   "texto": "El equipo baja hacia la frontera con el último sol: solo siluetas contra el horizonte. Minutos después, la película se mete en un túnel y pasa a visión nocturna y térmica."
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "Blade Runner 2049",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/ilRyazdMJwN05exqhwK4tMKBYZs.jpg",
+   "fx": 0.5,
+   "texto": "Las Vegas es una nube naranja en la que apenas se distingue una figura. Con esta película ganó por fin el Óscar, en su nominación número catorce."
+  },
+  {
+   "tipo": "texto",
+   "n": 0,
+   "nombre": "1917",
+   "datos": "",
+   "img": "https://image.tmdb.org/t/p/original/3RarN70b6lohFJFVUdudXRQF6zi.jpg",
+   "fx": 0.3,
+   "texto": "Pensada para parecer un único plano, con tomas de hasta ocho minutos y medio y casi todo con un 40 mm. Rodaban con el cielo nublado para que la luz no cambiara de un corte a otro. Segundo Óscar."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/hGy9w1R9YOFx5eVVkNOGfV7VWwe.jpg",
+  "fx": 0.5,
+  "titulo": "La luz no se nota. Se nota cuando falta.",
+  "pregunta": "¿Cuál de las cinco recuerdas por su imagen?"
+ }
+}

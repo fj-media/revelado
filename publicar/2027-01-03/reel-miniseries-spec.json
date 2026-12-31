@@ -1,0 +1,60 @@
+{
+ "out": "publicar/2027-01-03/reel-miniseries.mp4",
+ "ficha": "MINISERIES DE FIN DE SEMANA",
+ "animo": "calido",
+ "semilla": 12,
+ "intro": {
+  "img": "https://image.tmdb.org/t/p/original/6IE1VKni3iKusK4Qp0vCT2CYpF3.jpg",
+  "fx": 0.45,
+  "titulo": "Cinco miniseries que caben en un fin de semana",
+  "sub": "Empiezan, terminan y no te dejan colgado"
+ },
+ "items": [
+  {
+   "n": 1,
+   "img": "https://image.tmdb.org/t/p/original/900tHlUYUkp7Ol04XFSoAaEIXcT.jpg",
+   "fx": 0.4,
+   "titulo": "Chernobyl",
+   "datos": "2019 · 5 EPISODIOS",
+   "texto": "Solo cinco episodios. Ganó 10 Emmy, entre ellos el de mejor miniserie."
+  },
+  {
+   "n": 2,
+   "img": "https://image.tmdb.org/t/p/original/7KplWFcstl85sLfiwI6NMIzemyF.jpg",
+   "fx": 0.88,
+   "titulo": "Gambito de dama",
+   "datos": "2020 · 7 EPISODIOS",
+   "texto": "Ajedrez filmado como un thriller. Netflix contó 62 millones de hogares en sus primeros 28 días."
+  },
+  {
+   "n": 3,
+   "img": "https://image.tmdb.org/t/p/original/tfZtbIBffTBPFh2EFmuFVsSdciY.jpg",
+   "fx": 0.92,
+   "titulo": "Mare of Easttown",
+   "datos": "2021 · 7 EPISODIOS",
+   "texto": "Un crimen en un pueblo donde todos se conocen. Kate Winslet ganó el Emmy a la mejor actriz de miniserie."
+  },
+  {
+   "n": 4,
+   "img": "https://image.tmdb.org/t/p/original/3wpamEL1Of1YzQsmVp0ZQz4SLBe.jpg",
+   "fx": 0.5,
+   "titulo": "Mi reno de peluche",
+   "datos": "2024 · 7 EPISODIOS",
+   "texto": "Media hora por capítulo. Richard Gadd convirtió su propio monólogo en serie y ganó el Emmy a la mejor miniserie."
+  },
+  {
+   "n": 5,
+   "img": "https://image.tmdb.org/t/p/original/jblR7ThHIRq2jITyNgPbSaFW3s2.jpg",
+   "fx": 0.4,
+   "titulo": "Patria",
+   "datos": "2020 · 8 EPISODIOS",
+   "texto": "La novela de Fernando Aramburu llevada a HBO: dos familias amigas que ETA parte en dos."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/ebCu57HZzdpkakiu4oWp19FAdAz.jpg",
+  "fx": 0.5,
+  "titulo": "¿Cuál empiezas hoy?",
+  "sub": "Guárdalo para el próximo domingo de sofá"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "aviso": {"tipo": "aviso", "ficha": "NUEVO EN EL PERFIL", "titular": "Así empezaron", "nota": "Cinco debuts del cine español", "img": "publicar/2027-01-03/primeras-01.jpg", "out": "publicar/2027-01-03/story-1-aviso"},
+ "revelado": {"tipo": "revelado", "pistas": ["Su rodaje en el mar estaba previsto para 55 días y acabó durando 159.", "Fue la película más taquillera de la historia hasta que llegó La guerra de las galaxias.", "«Vas a necesitar un barco más grande.»"], "respuesta": "Tiburón", "datos": "Steven Spielberg · 1975", "img": "https://image.tmdb.org/t/p/original/xGRVPFSP04aIdk2BAoeN6RklvNQ.jpg", "fx": 0.5, "out": "publicar/2027-01-03/story-2-revelado"},
+ "pin_barbie": {"tipo": "pin_paleta", "titulo": "Paleta de colores de Barbie", "datos": "Greta Gerwig · 2023", "img": "https://image.tmdb.org/t/p/original/tTfnd2VrlaZJSBD9HUbtSF3CqPJ.jpg", "fx": 0.5, "out": "publicar/2027-01-03/pin-paleta-barbie"},
+ "pin_joker": {"tipo": "pin_paleta", "titulo": "Paleta de colores de Joker", "datos": "Todd Phillips · 2019", "img": "https://image.tmdb.org/t/p/original/r0kZNywAeN6Ar75rxDqLlTP5RiJ.jpg", "fx": 0.5, "out": "publicar/2027-01-03/pin-paleta-joker"}
+}
