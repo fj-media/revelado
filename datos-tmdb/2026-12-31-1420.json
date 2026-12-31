@@ -1,0 +1,263 @@
+{
+ "titulos": {
+  "bola": {
+   "tmdb": 1422041,
+   "titulo": "La bola negra",
+   "original": "La bola negra",
+   "fecha": "2026-09-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2026-09-25T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastian International Film Festival",
+       "release_date": "2026-09-19T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "International Social Film Festival of Catalonia",
+       "release_date": "2026-10-31T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Sevilla European Film Festival",
+       "release_date": "2026-11-10T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Movistar+",
+       "release_date": "2027-01-01T00:00:00.000Z",
+       "type": 4
+      }
+     ]
+    }
+   ],
+   "min": 159,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Bélica"
+   ],
+   "sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+   "presupuesto": 10500000,
+   "taquilla": 53950116,
+   "direccion": [
+    "Javier Ambrossi",
+    "Javier Calvo",
+    "Gris Jordana"
+   ],
+   "reparto": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Lola Dueñas",
+    "Penélope Cruz",
+    "Glenn Close",
+    "Julio Torres"
+   ],
+   "fondos": [
+    [
+     "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+     3000,
+     20
+    ],
+    [
+     "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+     2048,
+     18
+    ],
+    [
+     "/8TzXngI47d60TFnM5i91PAlXdKo.jpg",
+     3840,
+     7
+    ],
+    [
+     "/3pU1CGpgpiez1S1xVFEoxUBW52T.jpg",
+     3520,
+     6
+    ],
+    [
+     "/g7NjHHMtNfuhRKBbo8fSFhsJepl.jpg",
+     3840,
+     5
+    ],
+    [
+     "/toaF7weZaKRmdpQyUY7xxN3X9ic.jpg",
+     1920,
+     4
+    ],
+    [
+     "/lhjjaFaPuACmqyIIM6uEKZFisXG.jpg",
+     3840,
+     3
+    ],
+    [
+     "/9eAUFx2JjVZ6BGkBzYhVYFgPw9B.jpg",
+     3840,
+     3
+    ],
+    [
+     "/8xXyZlq2VfDFYifKthbID5gvUeT.jpg",
+     3520,
+     3
+    ],
+    [
+     "/8nDHpgqVjFrpIw75OJvSENOQhY.jpg",
+     3840,
+     3
+    ],
+    [
+     "/xceDhTL3Swle7k7Z8f6cXOpHEVT.jpg",
+     3840,
+     2
+    ],
+    [
+     "/8eio4c1fJ4O57aNkxgqCIgWdXen.jpg",
+     3840,
+     2
+    ],
+    [
+     "/hVn6r7Fvm43v2QRnLbuqD8mIPML.jpg",
+     1280,
+     2
+    ],
+    [
+     "/t9Ya9subBogh06YljjfJyY0RAY4.jpg",
+     2560,
+     2
+    ],
+    [
+     "/qzHXqn4zCTlXM7nLMxONinCtbL8.jpg",
+     3687,
+     1
+    ],
+    [
+     "/nA0bMFS66n4Eac76dF7DiapH3eL.jpg",
+     2560,
+     1
+    ],
+    [
+     "/2Op9yZhuYPIFTWeS7R9vV6bxWLq.jpg",
+     1561,
+     1
+    ],
+    [
+     "/u95Y5P5Z9i4nKzIjehTloHx91K.jpg",
+     3840,
+     1
+    ],
+    [
+     "/hGnQjJIGrExi7okdsOZeqCL7uHg.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cTizj6hRjR5oIG2IDxaNhoBUatC.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2wPqdv3OtARaiXyZelnWvXVI2Bc.jpg",
+     3840,
+     1
+    ],
+    [
+     "/wY0OR5RfWZGNEJxzyk1kvonz7xT.jpg",
+     3840,
+     1
+    ],
+    [
+     "/yiKXE2hLuhe5RTDyqUUJBkWgjVr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/i7ov4AlyIY0xkDEjRcZzhb2QgQS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/kOOmtdsUgRzkWmXJufLvoBzLp7q.jpg",
+     3840,
+     1
+    ],
+    [
+     "/eQLokV0zAaj9lUdytbgraSvf6lb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/8Pk58eQj9wgyInmleu94Ml7IJBf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cbth5V1JfdsUqzdhyC7NJqi7wmB.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2U9hGpu1eoHTPXlsc3KMZ97qLIf.jpg",
+     3840,
+     1
+    ],
+    [
+     "/e8dKZO3hoh46CvAn3vEvQXhfqGb.jpg",
+     3840,
+     1
+    ],
+    [
+     "/6fveSIgvCWsikGXOoJCmbaz2VFh.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bIEQxNBmAlBLnUlgiuqrv5a4ufr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/cHgIA1mN8sqmCjaVRrzxTxp33JS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/rjdZc642Y2EW5meuOV1Co8CUcnz.jpg",
+     3840,
+     1
+    ],
+    [
+     "/2PW4Jt174Gw3Sdtwiriw81HLqE8.jpg",
+     3840,
+     1
+    ],
+    [
+     "/9sS9XtB0OZNrYCxxnys6axzgLby.jpg",
+     3840,
+     1
+    ]
+   ]
+  }
+ }
+}
