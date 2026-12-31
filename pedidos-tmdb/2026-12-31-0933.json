@@ -1,0 +1,15 @@
+{"titulos":[
+ {"id":"chernobyl","tipo":"tv","buscar":"Chernobyl","anio":2019},
+ {"id":"gambito","tipo":"tv","buscar":"The Queen's Gambit","anio":2020},
+ {"id":"mare","tipo":"tv","buscar":"Mare of Easttown","anio":2021},
+ {"id":"reno","tipo":"tv","buscar":"Baby Reindeer","anio":2024},
+ {"id":"patria","tipo":"tv","buscar":"Patria","anio":2020},
+ {"id":"tiburon","tipo":"movie","buscar":"Jaws","anio":1975},
+ {"id":"barbie","tipo":"movie","buscar":"Barbie","anio":2023},
+ {"id":"joker","tipo":"movie","buscar":"Joker","anio":2019},
+ {"id":"sicario","tipo":"movie","buscar":"Sicario","anio":2015},
+ {"id":"skyfall","tipo":"movie","buscar":"Skyfall","anio":2012},
+ {"id":"br2049","tipo":"movie","buscar":"Blade Runner 2049","anio":2017},
+ {"id":"m1917","tipo":"movie","buscar":"1917","anio":2019},
+ {"id":"nocountry","tipo":"movie","buscar":"No Country for Old Men","anio":2007}
+],"tendencias":true}
