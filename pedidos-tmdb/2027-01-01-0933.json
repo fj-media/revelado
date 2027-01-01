@@ -1,0 +1,11 @@
+{"titulos":[
+ {"id":"coco","tipo":"movie","buscar":"Coco","anio":2017},
+ {"id":"sonrisas","tipo":"movie","buscar":"The Sound of Music","anio":1965},
+ {"id":"quinto","tipo":"movie","buscar":"The Fifth Element","anio":1997},
+ {"id":"toystory","tipo":"movie","buscar":"Toy Story","anio":1995},
+ {"id":"shrek","tipo":"movie","buscar":"Shrek","anio":2001},
+ {"id":"corderos","tipo":"movie","buscar":"The Silence of the Lambs","anio":1991},
+ {"id":"comunidad","tipo":"movie","buscar":"The Lord of the Rings: The Fellowship of the Ring","anio":2001},
+ {"id":"torres","tipo":"movie","buscar":"The Lord of the Rings: The Two Towers","anio":2002},
+ {"id":"retorno","tipo":"movie","buscar":"The Lord of the Rings: The Return of the King","anio":2003}
+],"tendencias":true}
