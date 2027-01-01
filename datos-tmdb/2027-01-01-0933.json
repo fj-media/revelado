@@ -1,0 +1,2231 @@
+{
+ "titulos": {
+  "coco": {
+   "tmdb": 354912,
+   "titulo": "Coco",
+   "original": "Coco",
+   "fecha": "2017-10-27",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2017-12-01T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 105,
+   "temporadas": [],
+   "generos": [
+    "Familia",
+    "Animación",
+    "Música",
+    "Aventura"
+   ],
+   "sinopsis": "Un joven aspirante a músico llamado Miguel se embarca en un viaje extraordinario a la mágica tierra de sus ancestros. Allí, el encantador embaucador Héctor se convierte en su inesperado amigo y le ayuda a descubrir los misterios detrás de las historias y tradiciones de su familia.",
+   "presupuesto": 175000000,
+   "taquilla": 814641172,
+   "direccion": [
+    "Lee Unkrich",
+    "Matt Aspbury",
+    "Danielle Feinberg"
+   ],
+   "reparto": [
+    "Anthony Gonzalez",
+    "Gael García Bernal",
+    "Benjamin Bratt",
+    "Alanna Ubach",
+    "Renée Victor",
+    "Jaime Camil",
+    "Alfonso Arau",
+    "Herbert Siguenza"
+   ],
+   "fondos": [
+    [
+     "/askg3SMvhqEl4OL52YuvdtY40Yb.jpg",
+     3840,
+     21
+    ],
+    [
+     "/gKZAQ3b9yApxFunUBlS5Mp74QG4.jpg",
+     3276,
+     16
+    ],
+    [
+     "/bnkf3C2ZMF6i7MLOemWqEHDMqfh.jpg",
+     3840,
+     10
+    ],
+    [
+     "/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+     1920,
+     8
+    ],
+    [
+     "/gqk6fLXiJnuHRF3IC2sNAfnRJo6.jpg",
+     1920,
+     8
+    ],
+    [
+     "/pDUsu66LTidULuDQWlj3yOquNtL.jpg",
+     3840,
+     8
+    ],
+    [
+     "/wSJHuSD7ojzoXifWjOAjxV7UpEL.jpg",
+     3840,
+     8
+    ],
+    [
+     "/lxfCCC41yC4KEHBYtB7E0YsWA9c.jpg",
+     3840,
+     6
+    ],
+    [
+     "/u018zss2PloCHqXgrvKMsDDuVDd.jpg",
+     1920,
+     3
+    ],
+    [
+     "/hWGEEuYpT0KnjEVRUYmNijjQ6G8.jpg",
+     1920,
+     3
+    ],
+    [
+     "/4AwT5SCq8Pww71Ai0FIpIDZFCMS.jpg",
+     3840,
+     3
+    ],
+    [
+     "/lAbAlXWAoOQ9gOZ21P2TTwLhtS8.jpg",
+     3840,
+     2
+    ],
+    [
+     "/rYr391KuafR6Yql4hhpk5EPZFu7.jpg",
+     1920,
+     1
+    ],
+    [
+     "/ekGnVD29gg7T4BMbTiBur6pO4Gz.jpg",
+     1920,
+     1
+    ],
+    [
+     "/v1rUdgTXJ5Klx4WEfg3xhccUViY.jpg",
+     1280,
+     1
+    ],
+    [
+     "/q3ZlHNis5RHOVvj4iztQlDwoCzN.jpg",
+     2560,
+     0
+    ],
+    [
+     "/vtDTPH57wwE72mrJoqDEm8iVkHj.jpg",
+     3840,
+     0
+    ],
+    [
+     "/kwttsq9j7j3t0mngjgMVKq8Otuf.jpg",
+     3840,
+     0
+    ],
+    [
+     "/hEn1BZCetp0f2HJBvYGFDLWM8pC.jpg",
+     3840,
+     0
+    ],
+    [
+     "/e3BJlTasjKsqYuWhrT3ib21z0JY.jpg",
+     3840,
+     0
+    ],
+    [
+     "/6lSWFAjHBeGQFfgI1vkl5T3wvWQ.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mtvonzhFvR7JRTVdvYwB2dbVcQ2.jpg",
+     1920,
+     0
+    ],
+    [
+     "/mvL8JXc8gq27Nn29eNNqTh3F9af.jpg",
+     2364,
+     0
+    ],
+    [
+     "/9Fs9oONsUDi5Lr7sl8UgrzneLX4.jpg",
+     3038,
+     0
+    ],
+    [
+     "/6o2I1gWTMLo3onEv2FlsRTAE1Ex.jpg",
+     3038,
+     0
+    ],
+    [
+     "/llegXPBlXlKoodMXBu63FKpqUvX.jpg",
+     3328,
+     0
+    ],
+    [
+     "/6aZN7QlBg3eaRFTg4Tf3njLDIrz.jpg",
+     3038,
+     0
+    ],
+    [
+     "/BOkfNv65ttgOBCJxOPPB7tozrL.jpg",
+     1419,
+     0
+    ],
+    [
+     "/x6P1PAM9xne2mK0rj2HW0EjibRd.jpg",
+     1419,
+     0
+    ],
+    [
+     "/1N9PS4WtxHohTEwe2zyubJXbviQ.jpg",
+     1920,
+     0
+    ],
+    [
+     "/sSTdJ4pJpsOp1S8TohbsYmpinQf.jpg",
+     1920,
+     0
+    ],
+    [
+     "/66yrnMc0b6g9k2a1euEQhpXU9f9.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "sonrisas": {
+   "tmdb": 15121,
+   "titulo": "Sonrisas y lágrimas",
+   "original": "The Sound of Music",
+   "fecha": "1965-03-29",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid, Barcelona",
+       "release_date": "1965-12-20T00:00:00.000Z",
+       "type": 2
+      },
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Re-release",
+       "release_date": "2015-05-21T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 174,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Familia",
+    "Música",
+    "Romance"
+   ],
+   "sinopsis": "Austria, 1938. Maria es una alegre novicia que abandona la abadía de Salzburgo para convertirse en la institutriz de los siete hijos de un militar retirado, el capitán Von Trapp, viudo desde hace poco tiempo. La casa de los Von Trapp funciona como un cuartel, pero Maria consigue devolver la alegría a los niños y ganarse su respeto y cariño.",
+   "presupuesto": 8200000,
+   "taquilla": 286214286,
+   "direccion": [
+    "Robert Wise",
+    "Ted D. McCord"
+   ],
+   "reparto": [
+    "Julie Andrews",
+    "Christopher Plummer",
+    "Eleanor Parker",
+    "Richard Haydn",
+    "Peggy Wood",
+    "Charmian Carr",
+    "Nicholas Hammond",
+    "Heather Menzies"
+   ],
+   "fondos": [
+    [
+     "/m5n1nguLC3pTJLPKhN5Ek0aNT6E.jpg",
+     3840,
+     11
+    ],
+    [
+     "/ioQYjcRnU54ir5ltgyS7k53zw5x.jpg",
+     1920,
+     7
+    ],
+    [
+     "/y9M9xO78SHf43pK5TOgfOeQRHXj.jpg",
+     1920,
+     5
+    ],
+    [
+     "/i0Wr7Pw0BNrX33tZG5EiLcZkBnm.jpg",
+     1280,
+     4
+    ],
+    [
+     "/xAY2bzrNGavHI7YpiKZROnZVAfR.jpg",
+     1280,
+     4
+    ],
+    [
+     "/5D9wsIoGLbwbJ4wdvME6Gb6zJNK.jpg",
+     1920,
+     3
+    ],
+    [
+     "/u07CUPs3YvU7EGC7qivwy7u3Qxl.jpg",
+     1280,
+     3
+    ],
+    [
+     "/5MOthithlzilj8WkTV6ZrDOw0HH.jpg",
+     1920,
+     3
+    ],
+    [
+     "/AwE6RPhQSh6XSn6xCSU4eEggaiu.jpg",
+     1541,
+     3
+    ],
+    [
+     "/nugqIyvU8IxHBTrLuiRYYu9TYXQ.jpg",
+     1544,
+     2
+    ],
+    [
+     "/rTCaTMMSM2BiNqfffRlPJTJcm8Q.jpg",
+     2250,
+     2
+    ],
+    [
+     "/xTFCAMuZEKXcxpgAtwZEObYA0Yp.jpg",
+     1920,
+     1
+    ],
+    [
+     "/zz0LP8OIUL92EKA7RCzwIWcYNr8.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ybIWxsomO35js9BTEiJ3dOahP6y.jpg",
+     2050,
+     1
+    ],
+    [
+     "/6r4WKq4sSzwESXcux37wEsnZvaH.jpg",
+     3840,
+     1
+    ],
+    [
+     "/t25nDmCP6ZtyuK9dBEJw04nmCpW.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rd44smgub3l6ozbxj4em0QfS7En.jpg",
+     1920,
+     1
+    ],
+    [
+     "/2RrfUoxuB98WaIu8ChH0rg0cpcK.jpg",
+     2050,
+     1
+    ],
+    [
+     "/gePsXQt5Z8Ti0y4UNOOLMlxiu73.jpg",
+     1920,
+     0
+    ],
+    [
+     "/otnkNuD2Z98Bf1NMCBogjpSVJ6o.jpg",
+     1920,
+     0
+    ],
+    [
+     "/lOTgc2CAG1JFMZtGx40GJGCpvyr.jpg",
+     3840,
+     0
+    ],
+    [
+     "/yr7P2uP2UTGj6Mt4SOgGk2vfRMq.jpg",
+     3840,
+     0
+    ],
+    [
+     "/yJjImVYeo2ydysYZ2PcaqmuCEeW.jpg",
+     2546,
+     0
+    ],
+    [
+     "/emPSjRBxeBpDJmtpmgK4PJeGWV1.jpg",
+     2860,
+     0
+    ],
+    [
+     "/nl90h8eSCyYqUSqIN4nzwbCx89c.jpg",
+     3840,
+     0
+    ],
+    [
+     "/iYLrUGUGjcjGGFhtcG2ausM73KI.jpg",
+     2048,
+     0
+    ],
+    [
+     "/aiJCelODR3W0jqMV1iJsV0LqrA9.jpg",
+     2722,
+     0
+    ],
+    [
+     "/uebW3MDdzFyJIHd12KUxtTdNUPF.jpg",
+     2372,
+     0
+    ],
+    [
+     "/xPMiuaywiGAYbxVQik17QV1QV9U.jpg",
+     2060,
+     0
+    ],
+    [
+     "/hgcTGopsy56ElmB6N3oaGAwSSKs.jpg",
+     2560,
+     0
+    ],
+    [
+     "/wqOOEWN5dtiXmtHwmXSvJSGwcpz.jpg",
+     2400,
+     0
+    ],
+    [
+     "/hn2UGUp2Lpp5TLyZ8zWk0YZYA5T.jpg",
+     2048,
+     0
+    ],
+    [
+     "/ug6aCv788kdSk7pjRk3KJSDmQ1f.jpg",
+     2048,
+     0
+    ],
+    [
+     "/2hK86eXBLTGp3Zpew6jLUzRcPAw.jpg",
+     2400,
+     0
+    ],
+    [
+     "/9rbnr2SOF06HTHqNquaWoyq6r8I.jpg",
+     1962,
+     0
+    ],
+    [
+     "/mtf3D4z6o8uNJpcepioZAQnFeXL.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "quinto": {
+   "tmdb": 18,
+   "titulo": "El quinto elemento",
+   "original": "Le Cinquième Élément",
+   "fecha": "1997-05-02",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1997-05-30T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 127,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ],
+   "sinopsis": "Cada 5.000 años se abre una puerta entre las dimensiones. En una dimensión existe el Universo y la vida. En la otra dimensión existe un elemento que no está hecho ni de tierra, ni de fuego, ni de aire, ni de agua, sino que es una anti-energía, la anti-vida: es el quinto elemento.",
+   "presupuesto": 90000000,
+   "taquilla": 263920180,
+   "direccion": [
+    "Luc Besson",
+    "Thierry Arbogast",
+    "Nick Tebbet"
+   ],
+   "reparto": [
+    "Bruce Willis",
+    "Milla Jovovich",
+    "Gary Oldman",
+    "Ian Holm",
+    "Chris Tucker",
+    "Luke Perry",
+    "Brion James",
+    "Tommy Lister Jr."
+   ],
+   "fondos": [
+    [
+     "/dwN0kPGrLbFRxyL3F3J3t4ShQx.jpg",
+     1920,
+     19
+    ],
+    [
+     "/wgvc3PmjQGtYYDWaeuV867mnFDs.jpg",
+     1920,
+     15
+    ],
+    [
+     "/bx1W729hyWQqNQoiq9LsX30FBf.jpg",
+     2856,
+     9
+    ],
+    [
+     "/te8612S3Ln7pNNO1sSy8SQMx4y1.jpg",
+     3840,
+     9
+    ],
+    [
+     "/jW21PoKwqs79wk6bfiYezox63mK.jpg",
+     3840,
+     6
+    ],
+    [
+     "/cwBMFjJpTIGWoVwK192NlOXNAr8.jpg",
+     1920,
+     4
+    ],
+    [
+     "/cjFFNmp9ZXzxjvRR2ADxtKvQhyQ.jpg",
+     1920,
+     4
+    ],
+    [
+     "/xM3Skp43605TuoynmQ1tKjTMCHN.jpg",
+     2000,
+     4
+    ],
+    [
+     "/8a35VAcLRNk7YMCM0gcqnIQPGIq.jpg",
+     1920,
+     3
+    ],
+    [
+     "/iY0Wcjnaicd2vsrNqli5sMvqgRg.jpg",
+     3840,
+     3
+    ],
+    [
+     "/uIgcXq0y6cxMYFAglBGECOFVyPV.jpg",
+     3840,
+     3
+    ],
+    [
+     "/vKZ6VFTf6zhN0QfcygiE3eduo3r.jpg",
+     1280,
+     2
+    ],
+    [
+     "/8WI1AwshQcRAu1A5pIKbwTvhYvO.jpg",
+     1920,
+     2
+    ],
+    [
+     "/y7p9ucY8kSdWonALkd2yPYmMmSQ.jpg",
+     1920,
+     2
+    ],
+    [
+     "/6oooGiUCzxncmAKDA87UUAYYUpr.jpg",
+     3840,
+     2
+    ],
+    [
+     "/cHSNDB0WLqFgJKqSTAQ2vhGX5j1.jpg",
+     3840,
+     2
+    ],
+    [
+     "/cIuKVhTLio6BZql65ZETXLLK4WP.jpg",
+     1920,
+     2
+    ],
+    [
+     "/cvR2ToHfJeQ1v2EChBGdKXL1reu.jpg",
+     1672,
+     1
+    ],
+    [
+     "/wHMZSAVfNn1wqSLXZPaMv0i9Ye0.jpg",
+     1672,
+     1
+    ],
+    [
+     "/zTBPoCA4a7OjLYnNOiLYyI2Ao6L.jpg",
+     1920,
+     1
+    ],
+    [
+     "/dAOV7LIfb9sv8bqCbIbk37Bcisv.jpg",
+     2045,
+     1
+    ],
+    [
+     "/7wI5lpdE2hbxJb0P0T3OhIIbDWR.jpg",
+     3840,
+     1
+    ],
+    [
+     "/gUucB162FTVi8AjjkeFDqaDUwkc.jpg",
+     1920,
+     1
+    ],
+    [
+     "/drPKIJ56euFsPJknqUte4ebJDs9.jpg",
+     3840,
+     1
+    ],
+    [
+     "/7qy7SPxxj7IhFu4cJEf1vgPAuIB.jpg",
+     1280,
+     0
+    ],
+    [
+     "/7Z5er1kSnC6RfOzfk7QOSnlQIOk.jpg",
+     1280,
+     0
+    ],
+    [
+     "/kA3Uilvfns3DukwyfcYBPooM4kM.jpg",
+     1920,
+     0
+    ],
+    [
+     "/qPf2WYzWDJWWGai8uULvryuLASm.jpg",
+     3840,
+     0
+    ],
+    [
+     "/5gc2HSLYHFVsPWp64SwopT6UjhV.jpg",
+     3840,
+     0
+    ],
+    [
+     "/gvd0Gy7quhD3KrDQ5avlTDIvczK.jpg",
+     3840,
+     0
+    ],
+    [
+     "/6T82ZAfNT0F95iQiQVKZlbgIpwL.jpg",
+     1920,
+     0
+    ],
+    [
+     "/3LLhHo8UJgwQU36k4TOdAAdWdLd.jpg",
+     1280,
+     0
+    ],
+    [
+     "/gJLwHEsclcvozYIh8S2q0WaVNNa.jpg",
+     2740,
+     0
+    ],
+    [
+     "/dpMyCVEzaH86JIiTXv4D3SMzuAd.jpg",
+     2512,
+     0
+    ],
+    [
+     "/5YS6YC4POpUdhrFhbINoJFhCh6A.jpg",
+     3840,
+     0
+    ],
+    [
+     "/nbSwyE90WWvd7TSyXdmaxOI1zWy.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "toystory": {
+   "tmdb": 862,
+   "titulo": "Toy Story",
+   "original": "Toy Story",
+   "fecha": "1995-11-22",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "Ai",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1996-03-15T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "3D re-release",
+       "release_date": "2009-10-23T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 77,
+   "temporadas": [],
+   "generos": [
+    "Familia",
+    "Comedia",
+    "Animación",
+    "Aventura"
+   ],
+   "sinopsis": "Los juguetes de Andy, un niño de seis años, temen que haya llegado su hora y que un nuevo regalo de cumpleaños les sustituya en el corazón de su dueño. Woody, un vaquero que ha sido hasta ahora el juguete favorito de Andy, trata de tranquilizarlos hasta que aparece Buzz Lightyear, un héroe espacial dotado de todo tipo de avances tecnológicos. Woody es relegado a un segundo plano, pero su constante rivalidad se transformará en una gran amistad cuando ambos se pierden en la ciudad sin saber cómo volver a casa.",
+   "presupuesto": 30000000,
+   "taquilla": 401157969,
+   "direccion": [
+    "John Lasseter"
+   ],
+   "reparto": [
+    "Tom Hanks",
+    "Tim Allen",
+    "Don Rickles",
+    "Jim Varney",
+    "Wallace Shawn",
+    "John Ratzenberger",
+    "Annie Potts",
+    "John Morris"
+   ],
+   "fondos": [
+    [
+     "/3Rfvhy1Nl6sSGJwyjb0QiZzZYlB.jpg",
+     3840,
+     25
+    ],
+    [
+     "/lxD5ak7BOoinRNehOCA85CQ8ubr.jpg",
+     1920,
+     15
+    ],
+    [
+     "/bSoOThXLrbgtphS2eZjwy2xYwVt.jpg",
+     1920,
+     10
+    ],
+    [
+     "/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+     3840,
+     6
+    ],
+    [
+     "/fAfOiNG0t0Sn1wCGLcHOj62AZWU.jpg",
+     1280,
+     6
+    ],
+    [
+     "/1pFGRMwuVPcbk0fHeV5IFCj7w8W.jpg",
+     3840,
+     5
+    ],
+    [
+     "/8hhkIgAA6JDAbqqucsnuR7JlccV.jpg",
+     1280,
+     5
+    ],
+    [
+     "/XLwjO1NSCIaLznh58OQtmSFl0N.jpg",
+     1920,
+     5
+    ],
+    [
+     "/wXTMod0lcLMtQy6Tz9yBP2wF4F1.jpg",
+     1920,
+     4
+    ],
+    [
+     "/lsBVZG2y2reRzVi9aTQRWHk9Voj.jpg",
+     2560,
+     4
+    ],
+    [
+     "/e6bG3pp3cpImIDObC62bxmsarto.jpg",
+     1920,
+     4
+    ],
+    [
+     "/xEIGPk5QTxD9E5knNFSXggNxEAP.jpg",
+     1920,
+     3
+    ],
+    [
+     "/2lhpf6ymXxDHSPQ3TlcQFQrTDgK.jpg",
+     3840,
+     2
+    ],
+    [
+     "/m7mkW45uxEuWTOljRCaXlwkkomA.jpg",
+     3840,
+     2
+    ],
+    [
+     "/aNVNJKfDlK28dRSwa3HkXlW1h6f.jpg",
+     1920,
+     2
+    ],
+    [
+     "/d3rjUFzytkfy5Rw0rnJSPRtMIqV.jpg",
+     2560,
+     2
+    ],
+    [
+     "/8kcGmTOLdTmqdv78ToDVQQFD50S.jpg",
+     3840,
+     2
+    ],
+    [
+     "/gYyfVAoGfpDQjxCGQWgzgg3VmbX.jpg",
+     3840,
+     1
+    ],
+    [
+     "/ed5mA8kaM5hhVT1k0pmhPKwoVhu.jpg",
+     3840,
+     1
+    ],
+    [
+     "/kIuGWAJ13pqmKADnQ6CzM95hj7Q.jpg",
+     1732,
+     1
+    ],
+    [
+     "/7TuPIo1mJFiVdYaZKy5cCFVOG00.jpg",
+     3840,
+     1
+    ],
+    [
+     "/tOam1CRoxZmFVUouglRPFvV5Gq0.jpg",
+     1920,
+     1
+    ],
+    [
+     "/3ICg1xxeTHXmutpfi06sSTmy2gY.jpg",
+     1920,
+     1
+    ],
+    [
+     "/yarBuMXgUffnoNMJWaZuyaghIRq.jpg",
+     3840,
+     1
+    ],
+    [
+     "/w1xMRxUVDQ4tklyqPdXLf53rcsq.jpg",
+     3840,
+     1
+    ],
+    [
+     "/bIqPTQUj82JhAwWC6e71dqc8ZQ0.jpg",
+     3840,
+     0
+    ],
+    [
+     "/npzChb0QUK16uMWTZk5wiNUyxOs.jpg",
+     3840,
+     0
+    ],
+    [
+     "/etxucWWtDAKeeatj9qsvevTrt6s.jpg",
+     3840,
+     0
+    ],
+    [
+     "/md5ifsJa1Mqdvj4a2XsJjrD4kCa.jpg",
+     3840,
+     0
+    ],
+    [
+     "/bdTHB7F9ygghl8ieS6K2NjOTNLZ.jpg",
+     3840,
+     0
+    ],
+    [
+     "/5yF8PIURNSTXO0ETdNpGNch2uEE.jpg",
+     1920,
+     0
+    ],
+    [
+     "/oSqfUNL4Fh6jcGTY3B5VIWIStt.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zqgTw5dJlQV8pehFK8u9UKNM8kQ.jpg",
+     3840,
+     0
+    ],
+    [
+     "/bKDwZgO050C1dXuuJL2qw1uo1PD.jpg",
+     3840,
+     0
+    ],
+    [
+     "/eiQ9S1ngSUl2ERM6Nt9FEi9j92e.jpg",
+     3840,
+     0
+    ],
+    [
+     "/tU8yrS3M9ZAtRyKMJ0KFqrekqXE.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "shrek": {
+   "tmdb": 808,
+   "titulo": "Shrek",
+   "original": "Shrek",
+   "fecha": "2001-05-18",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "Ai",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "2001-07-13T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "Ai",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "25 Aniversario",
+       "release_date": "2026-05-29T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 92,
+   "temporadas": [],
+   "generos": [
+    "Animación",
+    "Comedia",
+    "Fantasía",
+    "Aventura",
+    "Familia"
+   ],
+   "sinopsis": "Hace mucho, mucho tiempo, en una lejanísima ciénaga vivía un intratable ogro llamado Shrek. Pero de repente, un día, su absoluta soledad se ve interrumpida por una invasión de sorprendentes personajes de cuento. Hay ratoncitos ciegos en su comida, un enorme y malísimo lobo en su cama, tres cerditos sin hogar y otros muchos seres increíbles que han sido deportados de su reino por el malvado Lord Farquaad. Para conseguir salvar su terreno, y de paso a sí mismo, Shrek hace un pacto con Farquaad y emprende viaje para conseguir que la preciosa princesa Fiona sea la novia del Lord. En tan importante misión le acompañan un burro chistoso, dispuesto a hacer cualquier cosa por Shrek. Todo, menos estarse calladito. Rescatar a la princesa de una dragona enamoradiza que suelta fuego al respirar va a resultar una tontería comparado con lo que ocurre cuando el oscuro secreto que la joven guardaba es revelado.",
+   "presupuesto": 60000000,
+   "taquilla": 489676241,
+   "direccion": [
+    "Andrew Adamson",
+    "Vicky Jenson"
+   ],
+   "reparto": [
+    "Mike Myers",
+    "Eddie Murphy",
+    "Cameron Diaz",
+    "John Lithgow",
+    "Vincent Cassel",
+    "Peter Dennis",
+    "Clive Pearse",
+    "Jim Cummings"
+   ],
+   "fondos": [
+    [
+     "/sRvXNDItGlWCqtO3j6wks52FmbD.jpg",
+     3000,
+     25
+    ],
+    [
+     "/w0eKUOEog2ImtktCHAMUZws8qif.jpg",
+     1920,
+     17
+    ],
+    [
+     "/40Wtp7kMG6mZ4d5T1jfrd8qrvD4.jpg",
+     3840,
+     16
+    ],
+    [
+     "/2l5UHZBcp9cx1PwKLdisJ0gV9jB.jpg",
+     1920,
+     16
+    ],
+    [
+     "/bNTHSd3UqqLzIVwbDOGPnx3ScfF.jpg",
+     1920,
+     14
+    ],
+    [
+     "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+     3840,
+     7
+    ],
+    [
+     "/hhcAdZBIUSaQ6T2Si5uPjavNXZ1.jpg",
+     1920,
+     7
+    ],
+    [
+     "/2at55O0N9cXwr5fW9bfM8WG5pAi.jpg",
+     3000,
+     7
+    ],
+    [
+     "/xFb2VglYrfqY01SBDmjhIqoY5GW.jpg",
+     3000,
+     7
+    ],
+    [
+     "/mh7ykIfHDwTwPmhEhbV7yJN8SnB.jpg",
+     1920,
+     6
+    ],
+    [
+     "/j46mGvyoGK9TBH2c1syEg6jGSAO.jpg",
+     3840,
+     6
+    ],
+    [
+     "/c0cqEKcvx6a9Hx0i9H1WjHOy51k.jpg",
+     1280,
+     5
+    ],
+    [
+     "/j3a8co7tex5rpTvTsolXp2814fF.jpg",
+     1920,
+     5
+    ],
+    [
+     "/mZAwhoGH8isko20oE7xIQeXLe13.jpg",
+     1920,
+     4
+    ],
+    [
+     "/aXFKBfPvZa4NFmqyvG8sno19A0k.jpg",
+     3840,
+     4
+    ],
+    [
+     "/zsEvEcdY40alcaPd3cBtr6ouD30.jpg",
+     3840,
+     4
+    ],
+    [
+     "/tCOb9aaLjOxS6thH1HJk79fayVo.jpg",
+     3840,
+     4
+    ],
+    [
+     "/jORfJltrM45MNeeelhVXgjtNcUj.jpg",
+     2048,
+     4
+    ],
+    [
+     "/b35pUxjNmqW4pkHlBXOdln3W6Mv.jpg",
+     3000,
+     3
+    ],
+    [
+     "/7uyRhOX012pZZzTTQCKxyImN1qB.jpg",
+     3000,
+     3
+    ],
+    [
+     "/yIgsIRloMxESFc9iH7uYDEbSYBH.jpg",
+     1920,
+     3
+    ],
+    [
+     "/ohGFczCHUGEQSkOnfgDxqw3Nkgj.jpg",
+     1920,
+     3
+    ],
+    [
+     "/k8u2H0GvPHbnEdIqqGZ31Ze1mfL.jpg",
+     3459,
+     2
+    ],
+    [
+     "/IVY93XfcTlCRt4MK0EF6MGbKYh.jpg",
+     1920,
+     2
+    ],
+    [
+     "/tJVKvEk7QxsH1wJfDlG9C8d58Wt.jpg",
+     3840,
+     2
+    ],
+    [
+     "/xVoGRXU7dLMGb8zR64dKGoHshMU.jpg",
+     1920,
+     2
+    ],
+    [
+     "/zmBgIAfGz4TlwL6wuD6g0taEAvb.jpg",
+     1920,
+     2
+    ],
+    [
+     "/qxeMaFHL57htamTtwdKOEb1tX6u.jpg",
+     3840,
+     1
+    ],
+    [
+     "/jSCo2nCV3uBKLjHe7oQ9uVlzdrC.jpg",
+     1280,
+     1
+    ],
+    [
+     "/rer4UYM9u21mSU7YkDfnanunsAr.jpg",
+     3840,
+     1
+    ],
+    [
+     "/7Y4SzxqbhbglUVHwtciSbGISJEq.jpg",
+     2999,
+     1
+    ],
+    [
+     "/out0nzxTPZ8fdfSeSwMzptBjhdv.jpg",
+     1920,
+     1
+    ],
+    [
+     "/9sOoSELwOPWBXLn7bVWFiSRcdm5.jpg",
+     2048,
+     0
+    ],
+    [
+     "/hosgEYM8EDvKGJRx3rUX1Zh4VDj.jpg",
+     3840,
+     0
+    ],
+    [
+     "/ibMOW9VYRp4OeBst94J9O4XoATv.jpg",
+     1920,
+     0
+    ],
+    [
+     "/plpMzEYlD6XRgWAd7FcZt8BdNfl.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "corderos": {
+   "tmdb": 274,
+   "titulo": "El silencio de los corderos",
+   "original": "The Silence of the Lambs",
+   "fecha": "1991-02-14",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1991-09-04T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Re-release",
+       "release_date": "2014-10-21T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 119,
+   "temporadas": [],
+   "generos": [
+    "Crimen",
+    "Suspense",
+    "Drama"
+   ],
+   "sinopsis": "Clarice Starling, del FBI, se aventura a una prisión de máxima seguridad para analizar el cerebro enfermo de Hannibal Lecter, un psiquiatra convertido en caníbal.",
+   "presupuesto": 19000000,
+   "taquilla": 272742922,
+   "direccion": [
+    "Tak Fujimoto",
+    "Jonathan Demme"
+   ],
+   "reparto": [
+    "Jodie Foster",
+    "Anthony Hopkins",
+    "Scott Glenn",
+    "Ted Levine",
+    "Anthony Heald",
+    "Brooke Smith",
+    "Diane Baker",
+    "Kasi Lemmons"
+   ],
+   "fondos": [
+    [
+     "/aYcnDyLMnpKce1FOYUpZrXtgUye.jpg",
+     3840,
+     19
+    ],
+    [
+     "/lDJx0ZKbfYbGoe8mwWmVKSQr0ub.jpg",
+     2565,
+     13
+    ],
+    [
+     "/pI9B4wppGflpsOD2T6rxgC5Clmz.jpg",
+     1500,
+     11
+    ],
+    [
+     "/5EqT0WyG7yYs8v7GdoS4R9P75Gz.jpg",
+     1920,
+     10
+    ],
+    [
+     "/pMYWiUFZmDu1wk7xWtaelIX9DVq.jpg",
+     1920,
+     8
+    ],
+    [
+     "/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+     3840,
+     6
+    ],
+    [
+     "/aViJxMtIxoL3IkHCauYmFv0oCXh.jpg",
+     1600,
+     5
+    ],
+    [
+     "/8HZgoLExCTFOVRPndUnW4FjZZLf.jpg",
+     1847,
+     5
+    ],
+    [
+     "/lO45dvI9kxJme9nlEegFTir9oTP.jpg",
+     1920,
+     4
+    ],
+    [
+     "/nvsseM5Ubp8383NtbfbLz0c18GS.jpg",
+     3840,
+     3
+    ],
+    [
+     "/yVYsSh2U5E4EaYL4tI6w3C5469a.jpg",
+     3840,
+     3
+    ],
+    [
+     "/jZoFYLy7VaH1XhPLSRoUmuO809f.jpg",
+     1920,
+     3
+    ],
+    [
+     "/58qPpBoe0E0PNNzRwUxjFvcQkEP.jpg",
+     1920,
+     3
+    ],
+    [
+     "/9bYwqry7inL135lIyZZGsGsSGdD.jpg",
+     1600,
+     3
+    ],
+    [
+     "/mW2hISHs00yihyYQBqahGYoCcHy.jpg",
+     3840,
+     2
+    ],
+    [
+     "/5XY6MsGlDVLoQqNH9AWllDRgu93.jpg",
+     3840,
+     2
+    ],
+    [
+     "/mAjSp3BGRY0Yl6iwMbDyA48kafu.jpg",
+     1824,
+     2
+    ],
+    [
+     "/lzx1ah4U8lEhKfpRK0Gs8XpuQTP.jpg",
+     3840,
+     2
+    ],
+    [
+     "/omRwB6Lx4LpN5NTzxe1AJfmvsHL.jpg",
+     3840,
+     2
+    ],
+    [
+     "/jouqsjgnYSP4GKbHfGlMck3H6hx.jpg",
+     1600,
+     1
+    ],
+    [
+     "/dO3q2FUDSi5qwi9eKMF2FWm5lSQ.jpg",
+     1920,
+     1
+    ],
+    [
+     "/jDT92ZJ1m7E3J4NFWK6WeMkHHLj.jpg",
+     3840,
+     1
+    ],
+    [
+     "/dqRrhzFPIyWgeVGmoZeaAoWtn0C.jpg",
+     3840,
+     1
+    ],
+    [
+     "/1scW9fADyQWlOa0AmLWClQ1mlaA.jpg",
+     1280,
+     1
+    ],
+    [
+     "/hJkPb3l3EtboZWN46A2fHGfUixV.jpg",
+     1821,
+     1
+    ],
+    [
+     "/4u1voEb2JKfRN91sFWmjCvnjC9q.jpg",
+     3840,
+     1
+    ],
+    [
+     "/oogOWiqfqyJ9363ounPmwdK52jP.jpg",
+     2884,
+     1
+    ],
+    [
+     "/2tcJe7D8i7jULY3G774X1l0UkEH.jpg",
+     1925,
+     1
+    ],
+    [
+     "/aBuaXxmyD92wXbHOF16IXTc4R0J.jpg",
+     3072,
+     1
+    ],
+    [
+     "/p7SQSB9ZTToUfp1kqPGdlzzgh48.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rcg00Uj3EtWLvdX7lx2n6J120Rx.jpg",
+     1920,
+     1
+    ],
+    [
+     "/b6vfaRVbLERXHEM4uwfqCpLKtAd.jpg",
+     1920,
+     1
+    ],
+    [
+     "/v78H7jXVKKOY5hcYeJ76LsieByT.jpg",
+     1600,
+     1
+    ],
+    [
+     "/hHEDxRJWvDwia6jcirH2LAc1ehc.jpg",
+     1600,
+     1
+    ],
+    [
+     "/rOYB0MQzKSAhZiWwj6K0Spul68.jpg",
+     1600,
+     1
+    ],
+    [
+     "/5PzSoOmkicXNZnl2MyHslfKjMuA.jpg",
+     1920,
+     1
+    ]
+   ]
+  },
+  "comunidad": {
+   "tmdb": 120,
+   "titulo": "El señor de los anillos: La comunidad del anillo",
+   "original": "The Lord of the Rings: The Fellowship of the Ring",
+   "fecha": "2001-12-18",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2001-12-19T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 179,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Acción"
+   ],
+   "sinopsis": "En la Tierra Media, el Señor Oscuro Saurón creó los Grandes Anillos de Poder, forjados por los herreros Elfos. Tres para los reyes Elfos, siete para los Señores Enanos, y nueve para los Hombres Mortales. Secretamente, Saurón también forjó un anillo maestro, el Anillo Único, que contiene en sí el poder para esclavizar a toda la Tierra Media. Con la ayuda de un grupo de amigos y de valientes aliados, Frodo emprende un peligroso viaje con la misión de destruir el Anillo Único. Pero el Señor Oscuro Sauron, quien creara el Anillo, envía a sus servidores para perseguir al grupo. Si Sauron lograra recuperar el Anillo, sería el final de la Tierra Media.",
+   "presupuesto": 93000000,
+   "taquilla": 871368364,
+   "direccion": [
+    "Peter Jackson",
+    "Andrew Lesnie"
+   ],
+   "reparto": [
+    "Elijah Wood",
+    "Ian McKellen",
+    "Viggo Mortensen",
+    "Sean Astin",
+    "Ian Holm",
+    "Liv Tyler",
+    "Christopher Lee",
+    "Sean Bean"
+   ],
+   "fondos": [
+    [
+     "/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
+     3840,
+     21
+    ],
+    [
+     "/a0lfia8tk8ifkrve0Tn8wkISUvs.jpg",
+     1920,
+     21
+    ],
+    [
+     "/x2RS3uTcsJJ9IfjNPcgDmukoEcQ.jpg",
+     3840,
+     21
+    ],
+    [
+     "/vRQnzOn4HjIMX4LBq9nHhFXbsSu.jpg",
+     1920,
+     21
+    ],
+    [
+     "/keyOZ8KcjHMTVH8p0owTXvw18Wf.jpg",
+     3840,
+     20
+    ],
+    [
+     "/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+     3840,
+     19
+    ],
+    [
+     "/tdmlSbLl84hfHx635AqHLB8Qh8M.jpg",
+     1920,
+     17
+    ],
+    [
+     "/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+     1920,
+     16
+    ],
+    [
+     "/zzIdXP769uYxQq6rK9plfeoVdTo.jpg",
+     1737,
+     15
+    ],
+    [
+     "/dUVbWINfRMGojGZRcO6GF1Z2nV8.jpg",
+     3179,
+     15
+    ],
+    [
+     "/ssKTgmA1S7GLiPe83tVoitk7Nqd.jpg",
+     2048,
+     12
+    ],
+    [
+     "/skVTWsoQvFGLUnOo1Wv3coAsARw.jpg",
+     3200,
+     12
+    ],
+    [
+     "/tqj7NKj11keFuLzPsBDMUq2dOUO.jpg",
+     1920,
+     11
+    ],
+    [
+     "/9ilNwwf9YzDV2lNJ3JUKGgXvHP7.jpg",
+     1920,
+     5
+    ],
+    [
+     "/xbfT7B4lYZvVA9TZCZLrG1QPHaT.jpg",
+     3840,
+     4
+    ],
+    [
+     "/t4y9kh5pRyVmdPbCcZ9RtDOLv6N.jpg",
+     3840,
+     3
+    ],
+    [
+     "/8VMyk8qcOhEwAzAtIjx0WoQmBZg.jpg",
+     3350,
+     3
+    ],
+    [
+     "/29t27rSQel2Ao8I7OwUkUF66RVB.jpg",
+     1920,
+     3
+    ],
+    [
+     "/uoNvZsmJYm1s3KdMxjOXKhU2Jta.jpg",
+     3840,
+     3
+    ],
+    [
+     "/jM7yHa6eorVTMVmgxH3MPQx7gHO.jpg",
+     3840,
+     2
+    ],
+    [
+     "/cjThOe6Z16E2EgmhUKjKCdZynQt.jpg",
+     2963,
+     2
+    ],
+    [
+     "/arZzjU9SV8ZT3wc0tNHobEZdiPZ.jpg",
+     1920,
+     2
+    ],
+    [
+     "/5PqKgzkKVkQhHlbJsBr9UDhWuP0.jpg",
+     3840,
+     2
+    ],
+    [
+     "/pIC4DHmIiSgg5X5ahvHVu1LmTuS.jpg",
+     3840,
+     2
+    ],
+    [
+     "/A4CsUJaJOzwRkE1WkqSVlclIInM.jpg",
+     3840,
+     2
+    ],
+    [
+     "/d3wOfpqtt8RYZWEVcDgvCesrvCO.jpg",
+     1991,
+     2
+    ],
+    [
+     "/xXrX7u37Mcju6mfuoPxkOWMTY20.jpg",
+     3840,
+     2
+    ],
+    [
+     "/3VlO9ITWgk4myXEXj9rixcOdc9Q.jpg",
+     3840,
+     1
+    ],
+    [
+     "/5oHbuqjuZfqv9sulSn1wBQnR5xe.jpg",
+     3840,
+     1
+    ],
+    [
+     "/s1VgSs70vAB0Ri4hjHBgveyBHSG.jpg",
+     3840,
+     1
+    ],
+    [
+     "/lqfPg1CAJezp3iwtQghl0skDwbm.jpg",
+     1920,
+     1
+    ],
+    [
+     "/rwxo6dfeNXxzvBaMGzIEJiS3H98.jpg",
+     2000,
+     1
+    ],
+    [
+     "/2byhaWq6pLGkXYX49xdbIHjqztJ.jpg",
+     2000,
+     1
+    ],
+    [
+     "/262D8ZLBDw7Kx44amrSTHVXsyfz.jpg",
+     2048,
+     1
+    ],
+    [
+     "/cTInYe33iCkHqTSvyvEWGrDLzaY.jpg",
+     2560,
+     1
+    ],
+    [
+     "/k14FKUpgcEzPOMwLm9lfh2L0tXK.jpg",
+     3840,
+     1
+    ]
+   ]
+  },
+  "torres": {
+   "tmdb": 121,
+   "titulo": "El señor de los anillos: Las dos torres",
+   "original": "The Lord of the Rings: The Two Towers",
+   "fecha": "2002-12-18",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2002-12-18T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 180,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Acción"
+   ],
+   "sinopsis": "La Compañía del Anillo se ha disuelto. El portador del anillo Frodo y su fiel amigo Sam se dirigen hacia Mordor para destruir el Anillo Único y acabar con el poder de Sauron. Mientras, y tras la dura batalla contra los orcos donde cayó Boromir, el hombre Aragorn, el elfo Legolas y el enano Gimli intentan rescatar a los medianos Merry y Pipin, secuestrados por los ogros de Mordor. Por su parte, Saurón y el traidor Sarumán continúan con sus planes en Mordor, en espera de la guerra contra las razas libres de la Tierra Media.",
+   "presupuesto": 79000000,
+   "taquilla": 926287400,
+   "direccion": [
+    "Andrew Lesnie",
+    "Peter Jackson"
+   ],
+   "reparto": [
+    "Elijah Wood",
+    "Ian McKellen",
+    "Viggo Mortensen",
+    "Sean Astin",
+    "Andy Serkis",
+    "John Rhys-Davies",
+    "Orlando Bloom",
+    "Bernard Hill"
+   ],
+   "fondos": [
+    [
+     "/9BUvLUz1GhbNpcyQRyZm1HNqMq4.jpg",
+     1368,
+     25
+    ],
+    [
+     "/7tNTPZMb13W0AhkcuoL6myRrNRr.jpg",
+     1920,
+     23
+    ],
+    [
+     "/7ABgKch4hBX4qwCujRKM58fKsoG.jpg",
+     2480,
+     21
+    ],
+    [
+     "/kWYfW2Re0rUDE6IHhy4CRuKWeFr.jpg",
+     1920,
+     19
+    ],
+    [
+     "/zcc0My3G4SYR72VuEYHNcUWkkW0.jpg",
+     3840,
+     16
+    ],
+    [
+     "/6G73mNyooWAEQTpckPSnFxFoNmc.jpg",
+     3840,
+     15
+    ],
+    [
+     "/nOFLk8Pbd1FWxJI4QqNKYhFFvkN.jpg",
+     1920,
+     8
+    ],
+    [
+     "/58xrLn8VXDJSMntMESUyG4Pe1Ro.jpg",
+     3840,
+     6
+    ],
+    [
+     "/vniNIpJriu9WyWAdOF2vFIjM3eH.jpg",
+     1920,
+     5
+    ],
+    [
+     "/4UZ9JGRTfeQGQollirsfGjvQkPw.jpg",
+     2560,
+     4
+    ],
+    [
+     "/sYmSrG79Hqv0dpkAqRXT60wug0B.jpg",
+     2400,
+     4
+    ],
+    [
+     "/5lXuOz9xOSFqlGRY8XlE6Em929j.jpg",
+     1920,
+     3
+    ],
+    [
+     "/iuUQEADTIxf10Y0hBGRd1jLmmu4.jpg",
+     3840,
+     3
+    ],
+    [
+     "/66Z1kiPyXTMZX04WJF92MvEad4A.jpg",
+     1920,
+     2
+    ],
+    [
+     "/3c1AZHFil1M3HbGepQIc9qco3EZ.jpg",
+     1920,
+     2
+    ],
+    [
+     "/zeOqUXYJvjJZmEcU9kciwR0GNkC.jpg",
+     1920,
+     2
+    ],
+    [
+     "/isGnd3f88EcznY2VdbMXExrbzvS.jpg",
+     3840,
+     1
+    ],
+    [
+     "/jJDE4W4eyMjllV7wLZuWOqDYjh6.jpg",
+     3840,
+     1
+    ],
+    [
+     "/sUIrCgP8a1PQuCUDcAoCKSxBgnV.jpg",
+     3840,
+     1
+    ],
+    [
+     "/4NLCdrX4uDzdO442OGoeLyB5thv.jpg",
+     1920,
+     1
+    ],
+    [
+     "/sFB2g6svd5tzHKAIabokg3LyHB7.jpg",
+     2844,
+     1
+    ],
+    [
+     "/oR0JRhH9QFlTLXCyB2nUFQ02XVv.jpg",
+     2844,
+     1
+    ],
+    [
+     "/klQMtFdqLmPJHZt8hwIAKgcAWh5.jpg",
+     2844,
+     1
+    ],
+    [
+     "/7uHrDE4g4pUBlRJmu07iCEQkvZR.jpg",
+     2844,
+     1
+    ],
+    [
+     "/kUdrF5ARZLaklEdAoJesnY8irKF.jpg",
+     2844,
+     1
+    ],
+    [
+     "/okRwch5zIzhjPqcc29FAddp78hg.jpg",
+     1920,
+     1
+    ],
+    [
+     "/6hqRs43s9F5BLz1LVEe8fvJYYtg.jpg",
+     2560,
+     1
+    ],
+    [
+     "/dyG8DYlLO7Gza3FJbC1CERFzpVg.jpg",
+     1280,
+     0
+    ],
+    [
+     "/gelbUHRepbrg6jJwvZyegJHZLyQ.jpg",
+     1420,
+     0
+    ],
+    [
+     "/e8vDEC7LBwTg9i4hMBMlk6RlVzp.jpg",
+     1424,
+     0
+    ],
+    [
+     "/9LBXPa5UltlYivnY3qNNjnnmZ7t.jpg",
+     1419,
+     0
+    ],
+    [
+     "/23dK0N20bPv1S7whpEb9L1zES9Q.jpg",
+     1413,
+     0
+    ],
+    [
+     "/wBO1HTTZBado3bhmDON22mCIyky.jpg",
+     1920,
+     0
+    ],
+    [
+     "/jWWNup4NmMT79Y4btfe8atIyGbZ.jpg",
+     1920,
+     0
+    ],
+    [
+     "/ypu5G7ZUh9In1VIBct3SrBDt8Fv.jpg",
+     1419,
+     0
+    ],
+    [
+     "/dUssZAriBKjZ7CnodwVaeeCSZ73.jpg",
+     2048,
+     0
+    ]
+   ]
+  },
+  "retorno": {
+   "tmdb": 122,
+   "titulo": "El señor de los anillos: El retorno del rey",
+   "original": "The Lord of the Rings: The Return of the King",
+   "fecha": "2003-12-17",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2003-12-17T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 202,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Acción"
+   ],
+   "sinopsis": "Las fuerzas de Saruman han sido destruidas, y su fortaleza sitiada. Ha llegado el momento de que se decida el destino de la Tierra Media, y por primera vez en mucho tiempo, parece que hay una pequeña esperanza. La atención del señor oscuro Sauron se centra ahora en Gondor, el último reducto de los hombres, y del cual Aragorn tendrá que reclamar el trono para ocupar su puesto de rey. Pero las fuerzas de Sauron ya se preparan para lanzar el último y definitivo ataque contra el reino de Gondor, la batalla que decidirá el destino de todos. Mientras tanto, Frodo y Sam continuan su camino hacia Mordor, a la espera de que Sauron no repare en que dos pequeños Hobbits se acercan cada día más al final de su camino, el Monte del Destino.",
+   "presupuesto": 94000000,
+   "taquilla": 1118888979,
+   "direccion": [
+    "Andrew Lesnie",
+    "Peter Jackson"
+   ],
+   "reparto": [
+    "Elijah Wood",
+    "Ian McKellen",
+    "Viggo Mortensen",
+    "Sean Astin",
+    "Andy Serkis",
+    "Dominic Monaghan",
+    "Billy Boyd",
+    "John Noble"
+   ],
+   "fondos": [
+    [
+     "/2u7zbn8EudG6kLlBzUYqP8RyFU4.jpg",
+     3840,
+     31
+    ],
+    [
+     "/9DeGfFIqjph5CBFVQrD6wv9S7rR.jpg",
+     2505,
+     26
+    ],
+    [
+     "/9xOmYwIKLX8pTlDaLKdrvkao8Ju.jpg",
+     2624,
+     16
+    ],
+    [
+     "/z9Yp7Tcf4ehKcCiH3aVta4kW5tP.jpg",
+     2544,
+     16
+    ],
+    [
+     "/5JrZAtyk3LwiiAWLW0kwz41XZJC.jpg",
+     3840,
+     16
+    ],
+    [
+     "/tvzlqpf7FgtBBBosJZIoRKtx6UZ.jpg",
+     2505,
+     14
+    ],
+    [
+     "/a7p3RuCocDAwurgu2bJbAEhJagf.jpg",
+     1920,
+     14
+    ],
+    [
+     "/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg",
+     3840,
+     13
+    ],
+    [
+     "/pm0RiwNpSja8gR0BTWpxo5a9Bbl.jpg",
+     1920,
+     12
+    ],
+    [
+     "/bpeiV13Lix5oGzUmGKFdKf9h0RP.jpg",
+     2700,
+     11
+    ],
+    [
+     "/rOmd5Beem8FNcEA2DrmlBMjf6v5.jpg",
+     2722,
+     10
+    ],
+    [
+     "/veil9soyCyCy7ovAkyg1h3IYW8q.jpg",
+     1920,
+     7
+    ],
+    [
+     "/g6DMMWXa69MIhSxbBnA6joKWOXd.jpg",
+     1920,
+     6
+    ],
+    [
+     "/ofbDlBPeZLs6spmOjQ8iaeZDosu.jpg",
+     3840,
+     5
+    ],
+    [
+     "/5daoHVyAAvJsusr6AowCFOasQQT.jpg",
+     2400,
+     5
+    ],
+    [
+     "/yPeiLCEtOfsBLc7vkUwOe58r6HD.jpg",
+     1920,
+     5
+    ],
+    [
+     "/39qSE0gIgbYHIhIgWgWytfFicXb.jpg",
+     3840,
+     4
+    ],
+    [
+     "/7dSU6LL7PXC1I318goxQfztBbpo.jpg",
+     2400,
+     4
+    ],
+    [
+     "/fPpm4fWHiCHmxW325HZqn2OiDYA.jpg",
+     2505,
+     4
+    ],
+    [
+     "/g94sSFE5nchsRI4aOQiGCuanzDQ.jpg",
+     1417,
+     3
+    ],
+    [
+     "/kUm5B8JzpShODkAZ3qHy8vdPDcK.jpg",
+     2496,
+     3
+    ],
+    [
+     "/iCOU5UfrVi9rpmy0l1XuBWdrrEA.jpg",
+     2514,
+     3
+    ],
+    [
+     "/Ae9EYFrxur2QMYWNUq8kTMAFBdt.jpg",
+     2514,
+     3
+    ],
+    [
+     "/vMWwOiwwQY2Q9j2MWR4OFYpACm2.jpg",
+     1280,
+     3
+    ],
+    [
+     "/wlyoUS8SSpeGVWV6J0QK2bcQ7b6.jpg",
+     1920,
+     3
+    ],
+    [
+     "/1v7PsM3LrAfNIYNn1Cg7YU0LtTJ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/5HdbXdgSle4TIlapT08fiafocm6.jpg",
+     1920,
+     3
+    ],
+    [
+     "/c1zcZDruzyUSuh22h8U5EiYBwyQ.jpg",
+     1920,
+     3
+    ],
+    [
+     "/eHvyNjogDkIRnezhPJKWAQ7WhAp.jpg",
+     1920,
+     3
+    ],
+    [
+     "/6bqeDKvD6ivRPjINok5uSufLYIg.jpg",
+     1920,
+     3
+    ],
+    [
+     "/q5W94TjRKRoEjgPpZ5wHPaMhmZb.jpg",
+     1920,
+     2
+    ],
+    [
+     "/z3mwFvgIAvciGbaFGubxvTuSMWm.jpg",
+     3840,
+     2
+    ],
+    [
+     "/j83zIRymKMlKX1bLh9JkCRDv1JJ.jpg",
+     1920,
+     2
+    ],
+    [
+     "/2XMpKyi8rOryRtwYvA9EoP4ekux.jpg",
+     1920,
+     2
+    ],
+    [
+     "/ufm1AuDhJLYKShE2R5SLg79Vaqk.jpg",
+     2048,
+     2
+    ],
+    [
+     "/9DpSRckbHj9SYzfHC8aaoWM3QYT.jpg",
+     2249,
+     2
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Digger",
+    1248832
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Ahora los suegros son ellos",
+    1400336
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "Godzilla Minus Zero",
+    1381071
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "Proyecto Salvación",
+    687163
+   ],
+   [
+    "Primetime",
+    1375441
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "La invitación",
+    950028
+   ],
+   [
+    "Clayface",
+    1400940
+   ],
+   [
+    "Puedes verlo todo",
+    1765072
+   ]
+  ],
+  "tv": [
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "The Day",
+    339650
+   ],
+   [
+    "Monogatari",
+    46195
+   ],
+   [
+    "すだちの魔王城",
+    337733
+   ],
+   [
+    "Vivimos en Nanjing",
+    290897
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "Señal",
+    64840
+   ],
+   [
+    "Xing Men",
+    281235
+   ],
+   [
+    "Ahsoka",
+    114461
+   ],
+   [
+    "VisionQuest",
+    213375
+   ],
+   [
+    "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+    306120
+   ],
+   [
+    "Black Clover",
+    73223
+   ],
+   [
+    "Black Snow",
+    210178
+   ],
+   [
+    "From",
+    124364
+   ],
+   [
+    "The Pitt",
+    250307
+   ],
+   [
+    "El cuerpo",
+    291507
+   ],
+   [
+    "Los Simpson",
+    456
+   ],
+   [
+    "두번째 시그널",
+    347135
+   ],
+   [
+    "Sticks: Cracks del golf",
+    248830
+   ],
+   [
+    "El caballero de los Siete Reinos",
+    224372
+   ]
+  ]
+ }
+}
