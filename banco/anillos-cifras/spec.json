@@ -1,0 +1,71 @@
+{
+ "ficha": "EL SEÑOR DE LOS ANILLOS EN CIFRAS",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/t4y9kh5pRyVmdPbCcZ9RtDOLv6N.jpg",
+  "fx": 0.5,
+  "etiqueta": "EN CIFRAS",
+  "titulo": [
+   "El señor",
+   "de los anillos"
+  ],
+  "frase": "Las cifras de la trilogía que se rodó de una sola tacada."
+ },
+ "laminas": [
+  {
+   "tipo": "cifra",
+   "cifra": "14",
+   "nombre": "meses de rodaje",
+   "img": "https://image.tmdb.org/t/p/original/ua5EHfleb44L5hfHPs2BPqRAove.jpg",
+   "fx": 0.5,
+   "texto": "De octubre de 1999 a diciembre de 2000, en Nueva Zelanda. Peter Jackson rodó las tres películas a la vez, con varios equipos trabajando al mismo tiempo."
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "19.000",
+   "nombre": "trajes",
+   "img": "https://image.tmdb.org/t/p/original/4UZ9JGRTfeQGQollirsfGjvQkPw.jpg",
+   "fx": 0.5,
+   "texto": "Cada pueblo de la Tierra Media tiene su tela, su corte y su color. Los de los protagonistas se cosían varias veces, porque había dobles de acción, de escala y de cuerpo."
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "48.000",
+   "nombre": "piezas entre armas y armaduras",
+   "img": "https://image.tmdb.org/t/p/original/tvzlqpf7FgtBBBosJZIoRKtx6UZ.jpg",
+   "fx": 0.5,
+   "texto": "Espadas, escudos, hachas y armaduras salieron del taller de Weta, en Wellington. Por eso los ejércitos de Rohan y Gondor pesan en pantalla."
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "17",
+   "nombre": "Óscar de 30 nominaciones",
+   "img": "https://image.tmdb.org/t/p/original/zeOqUXYJvjJZmEcU9kciwR0GNkC.jpg",
+   "fx": 0.5,
+   "texto": "La comunidad del anillo ganó 4, Las dos torres 2 y El retorno del rey 11. Las tres se llevaron el de efectos visuales, una detrás de otra."
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "11 de 11",
+   "nombre": "El retorno del rey",
+   "img": "https://image.tmdb.org/t/p/original/9ilNwwf9YzDV2lNJ3JUKGgXvHP7.jpg",
+   "fx": 0.5,
+   "texto": "Ganó todas las estatuillas a las que optaba, mejor película incluida. Igualó el récord de Ben-Hur y Titanic y fue la primera película de fantasía en llevarse el premio gordo."
+  },
+  {
+   "tipo": "cifra",
+   "cifra": "1.000 M$",
+   "nombre": "en taquilla",
+   "img": "https://image.tmdb.org/t/p/original/fPpm4fWHiCHmxW325HZqn2OiDYA.jpg",
+   "fx": 0.5,
+   "texto": "El retorno del rey fue la segunda película de la historia en pasar de los mil millones de dólares en todo el mundo. Solo Titanic lo había conseguido antes."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/nOFLk8Pbd1FWxJI4QqNKYhFFvkN.jpg",
+  "titulo": "Tres películas, un solo rodaje y once Óscar en una noche.",
+  "pregunta": "¿Cuál de las tres es tu favorita?",
+  "fx": 0.5
+ },
+ "out": "banco/anillos-cifras/tmp"
+}
