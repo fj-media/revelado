@@ -1,0 +1,13 @@
+{"titulos":[
+ {"id":"alien","tipo":"movie","buscar":"Alien","anio":1979},
+ {"id":"oz","tipo":"movie","buscar":"The Wizard of Oz","anio":1939},
+ {"id":"bladerunner","tipo":"movie","buscar":"Blade Runner","anio":1982},
+ {"id":"ran","tipo":"movie","buscar":"Ran","anio":1985},
+ {"id":"avatar","tipo":"movie","buscar":"Avatar","anio":2009},
+ {"id":"titanic","tipo":"movie","buscar":"Titanic","anio":1997},
+ {"id":"marshall","tipo":"movie","buscar":"Bienvenido, Mister Marshall","anio":1953},
+ {"id":"placido","tipo":"movie","buscar":"Plácido","anio":1961},
+ {"id":"verdugo","tipo":"movie","buscar":"El verdugo","anio":1963},
+ {"id":"escopeta","tipo":"movie","buscar":"La escopeta nacional","anio":1978},
+ {"id":"vaquilla","tipo":"movie","buscar":"La vaquilla","anio":1985}
+],"tendencias":true}
