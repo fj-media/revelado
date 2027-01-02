@@ -1,0 +1,239 @@
+{
+ "titulos": {
+  "suenos": {
+   "tmdb": 12516,
+   "titulo": "Los sueños de Akira Kurosawa",
+   "original": "夢",
+   "fecha": "1990-05-11",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "DVD",
+       "release_date": "2011-07-05T00:00:00.000Z",
+       "type": 5
+      },
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Blu-ray",
+       "release_date": "2020-07-29T00:00:00.000Z",
+       "type": 5
+      }
+     ]
+    }
+   ],
+   "min": 119,
+   "temporadas": [],
+   "generos": [
+    "Fantasía",
+    "Drama"
+   ],
+   "sinopsis": "Película compuesta de ocho cortometrajes de veinte minutos cada uno. Son ensoñaciones dispersas, independientes, pero engarzadas entre sí por deseos, angustias y añoranzas. La historia de Yo, desde su infancia hasta su vejez, sirve para mostrar las relaciones del hombre con el mundo, el arte, la espiritualidad, la muerte. Los ocho relatos (extraídos de sueños de Kurosawa) reflejan lo cambios experimentados por Japón a lo largo de un siglo.",
+   "presupuesto": 12000000,
+   "taquilla": 2970161,
+   "direccion": [
+    "Akira Kurosawa",
+    "斎藤孝雄",
+    "上田正治"
+   ],
+   "reparto": [
+    "寺尾聰",
+    "倍賞美津子",
+    "Toshie Negishi",
+    "原田美枝子",
+    "伊崎充則",
+    "Toshihiko Nakano",
+    "頭師佳孝",
+    "井川比佐志"
+   ],
+   "fondos": [
+    [
+     "/tl7BDgD7uOLyoiCaHaWjdpVylXT.jpg",
+     1600,
+     5
+    ],
+    [
+     "/1La7x5ker41ZWUu4PJCWTBI5xxS.jpg",
+     1920,
+     4
+    ],
+    [
+     "/k1SYMrYK5hBEO9S1c8ET5EXedg1.jpg",
+     1920,
+     4
+    ],
+    [
+     "/VMIvw518a5HT7KqdaRdVQ9v0pP.jpg",
+     3840,
+     4
+    ],
+    [
+     "/g2Y4A9qgkHhecPBnYMaAIzTlmcN.jpg",
+     3840,
+     3
+    ],
+    [
+     "/d2o8LU0EAjvkZVJkTMfyjiva42F.jpg",
+     3424,
+     2
+    ],
+    [
+     "/c0DMcvvhFs4oCLhDmrI5QDlQ7g1.jpg",
+     1280,
+     2
+    ],
+    [
+     "/8O1vwBbmKubNDkpXpwGUTWaoKgV.jpg",
+     2560,
+     2
+    ],
+    [
+     "/9OCRr9EIqdvIxGLBrAZqhDnjslF.jpg",
+     2560,
+     1
+    ],
+    [
+     "/pZSWMjkdc68lmkmLFisVAehNl2q.jpg",
+     1920,
+     1
+    ],
+    [
+     "/5umq9P6ZxRoRxHTYmEsCiuHmNP9.jpg",
+     1600,
+     0
+    ],
+    [
+     "/nQIwOSE01lVlCPQgQMVCfWFLkM8.jpg",
+     1600,
+     0
+    ],
+    [
+     "/rLZTY9AgXrevpMCIqheJTR9O0nh.jpg",
+     1600,
+     0
+    ],
+    [
+     "/z5hEeY1nvOJ4gGo3TmR2QEQ7Exa.jpg",
+     2560,
+     0
+    ],
+    [
+     "/nEpZ4NaloClk7nBBNq3iFqzhZLI.jpg",
+     1920,
+     0
+    ],
+    [
+     "/73jgDotyuTs775p3X8aBPMXU4ra.jpg",
+     1600,
+     0
+    ],
+    [
+     "/cvEXo3B2xecxBwZ8Pnn7ONHhxaB.jpg",
+     1598,
+     0
+    ],
+    [
+     "/ndD03T7W2jDIplMD3DCJ07vmzVh.jpg",
+     2764,
+     0
+    ],
+    [
+     "/2Sw6WWG8FR4HaINpiYrlXVAaU2w.jpg",
+     2764,
+     0
+    ],
+    [
+     "/bJcvnbSEeg45rGGkkPe29kpZcpP.jpg",
+     2764,
+     0
+    ],
+    [
+     "/zwyWwuuS2aY5VYtg54eA69ogJcq.jpg",
+     2764,
+     0
+    ],
+    [
+     "/fpiVMsVlbarFbfqm6vRcBxeg37Y.jpg",
+     2764,
+     0
+    ],
+    [
+     "/oN3y61RyCciuanxe0gtMFIuJhyA.jpg",
+     2764,
+     0
+    ],
+    [
+     "/bSU5pidNOrVLQRImJ7M0KjgmYyd.jpg",
+     2764,
+     0
+    ],
+    [
+     "/41edmpAkc8fqVsEAz1CjE8wRVRh.jpg",
+     2764,
+     0
+    ],
+    [
+     "/4gLx4WZEp3E8RSCaWrfXAW6emWw.jpg",
+     2764,
+     0
+    ],
+    [
+     "/xpiPI8RMRWOTtUHtnqdayFYEnkl.jpg",
+     2764,
+     0
+    ],
+    [
+     "/3rZWyRzwyau1RrqDeWm6wPn5Tjw.jpg",
+     2764,
+     0
+    ],
+    [
+     "/2w751bxuSUIVtlEYmxBkudb42LO.jpg",
+     2764,
+     0
+    ],
+    [
+     "/A4YEm1j37mMysG4CB4CLcMDG4uN.jpg",
+     2764,
+     0
+    ],
+    [
+     "/qZvufUSYWbhJyTIluDJngJG9qPj.jpg",
+     2764,
+     0
+    ],
+    [
+     "/m6OO9n1dUdMQetaYV7pnddQ6Y3z.jpg",
+     2764,
+     0
+    ],
+    [
+     "/6FaIJJvsAIFQJQP92jiUYdQb9wh.jpg",
+     2764,
+     0
+    ],
+    [
+     "/6CRePiizwctpx3ORh27iMjII1Id.jpg",
+     2764,
+     0
+    ],
+    [
+     "/s7szII0XL01CaCOOoUovQrsutOn.jpg",
+     2764,
+     0
+    ],
+    [
+     "/v48q1rItFynrSCZVbsAivvAS5ZC.jpg",
+     3661,
+     0
+    ]
+   ]
+  }
+ }
+}
