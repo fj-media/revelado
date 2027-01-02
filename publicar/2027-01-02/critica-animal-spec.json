@@ -1,0 +1,78 @@
+{
+ "out": "publicar/2027-01-02/critica-animal",
+ "ficha": "CRÍTICA · ANIMAL · T2",
+ "datos": "2027 · NETFLIX · VÍCTOR GARCÍA LEÓN",
+ "final": 4.5,
+ "portada": {
+  "img": "https://image.tmdb.org/t/p/original/5vek3dEqnrAQP6gWFglAfXB4Jpf.jpg",
+  "fx": 0.72,
+  "titulo": [
+   "Animal",
+   "Temporada 2"
+  ],
+  "frase": "Un veterinario gruñón, una etóloga y un negocio que huele raro."
+ },
+ "apartados": [
+  {
+   "nombre": "Luis Zahera",
+   "nota": 5,
+   "img": "https://image.tmdb.org/t/p/original/qpufLjLL648nvcu7IGaHbtyL7xG.jpg",
+   "fx": 0.62,
+   "texto": "Antón sigue siendo el gruñón que adora a los animales más que a la gente, y Zahera hace que lo quieras igual. Cada bufido suyo es media escena."
+  },
+  {
+   "nombre": "Antón y Uxía",
+   "nota": 4.5,
+   "img": "https://image.tmdb.org/t/p/original/dD6RBmO4NFkOAIYFMQxAWCCTySE.jpg",
+   "fx": 0.22,
+   "texto": "Él busca la dolencia física y ella, la emocional. Ese choque de diagnósticos entre tío y sobrina es el gran motor cómico de la temporada."
+  },
+  {
+   "nombre": "El guion",
+   "nota": 4.5,
+   "img": "https://image.tmdb.org/t/p/original/y79gPflHl4n7mBgZvf5RzMh7WSQ.jpg",
+   "fx": 0.4,
+   "texto": "Mantiene el caso de la semana y suma una trama de fondo: un negocio de entierros de mascotas que trae dinero a Topomorto. Engancha de principio a fin."
+  },
+  {
+   "nombre": "El humor",
+   "nota": 4.5,
+   "img": "https://image.tmdb.org/t/p/original/y9HUtFNuJBWxAlmrRHdj1jmqE61.jpg",
+   "fx": 0.78,
+   "texto": "Sale de lo cotidiano y de lo absurdo a la vez. Mascotas tratadas como personas, un cerdo influencer en la clínica y la obsesión por vender de Mike, el nuevo jefe."
+  },
+  {
+   "nombre": "El ritmo",
+   "nota": 4.5,
+   "img": "https://image.tmdb.org/t/p/original/6jp1m4oddQnczYYxQqjp5AlxxNS.jpg",
+   "fx": 0.55,
+   "texto": "Episodios de media hora que no se hacen largos y se encadenan solos. Es de esas temporadas que empiezas un día y acabas al siguiente."
+  }
+ ],
+ "resumen": {
+  "img": "https://image.tmdb.org/t/p/original/iqgFy8ZtRtiGNeLvFTb77eGbiXd.jpg",
+  "fx": 0.5
+ },
+ "tabla": [
+  [
+   "Interpretaciones",
+   5
+  ],
+  [
+   "Guion",
+   4.5
+  ],
+  [
+   "Humor",
+   4.5
+  ],
+  [
+   "Ritmo",
+   4.5
+  ],
+  [
+   "Personajes",
+   4.5
+  ]
+ ]
+}
