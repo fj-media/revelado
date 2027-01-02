@@ -1,5 +1,5 @@
 """Consulta TMDB (solo dentro de GitHub Actions, que es quien tiene el token).
-Lee pedidos-tmdb/ID.json: {"titulos":[{"id":clave,"tipo":"movie|tv","buscar":texto,"anio":2020,"tmdb":id opcional}], "tendencias":true}
+Lee pedidos-tmdb/ID.json: {"titulos":[{"id":clave,"tipo":"movie|tv","buscar":texto,"anio":2020,"tmdb":id opcional,"temporada":n opcional (solo tv: fotogramas de sus episodios)}], "tendencias":true}
 y escribe datos-tmdb/ID.json con ficha, fechas en España y rutas de fotogramas SIN texto (iso_639_1 nulo).
 Las imágenes se bajan después de https://image.tmdb.org/t/p/original/RUTA (no necesita token)."""
 import json,glob,os,urllib.request,urllib.parse
@@ -30,6 +30,16 @@ for f in sorted(glob.glob('pedidos-tmdb/*.json')):
               'generos':[g['name'] for g in d['genres']],'sinopsis':d['overview'],'presupuesto':d.get('budget'),'taquilla':d.get('revenue'),
               'direccion':[c['name'] for c in d['credits']['crew'] if c['job'] in('Director','Director of Photography')][:6] or [c['name'] for c in d.get('created_by',[])],
               'reparto':[c['name'] for c in d['credits']['cast'][:8]],'fondos':[[b['file_path'],b['width'],b['vote_count']] for b in B[:36]]}
+            if tp=='tv' and t.get('temporada'):
+                # fotogramas de episodios (still_path y las imágenes de cada episodio), sin texto
+                n=t['temporada']; S=get(f'tv/{i}/season/{n}'); E=[]
+                for ep in S.get('episodes',[]):
+                    fs=[]
+                    try: fs=[s['file_path'] for s in get(f"tv/{i}/season/{n}/episode/{ep['episode_number']}/images",include_image_language='null')['stills']]
+                    except Exception as e: print('sin stills',ep['episode_number'],e)
+                    if ep.get('still_path') and ep['still_path'] not in fs: fs.insert(0,ep['still_path'])
+                    E.append({'ep':ep['episode_number'],'titulo':ep.get('name'),'fecha':ep.get('air_date'),'min':ep.get('runtime'),'stills':fs})
+                R['titulos'][t['id']]['episodios']=E
             print('ok',t['id'],i,len(B))
         except Exception as e: print('error',t,type(e).__name__,e)
     if P.get('tendencias'):
