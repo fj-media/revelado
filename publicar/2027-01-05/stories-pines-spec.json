@@ -1,0 +1,53 @@
+{
+ "aviso": {
+  "tipo": "aviso",
+  "ficha": "NUEVO EN EL PERFIL",
+  "titular": "Saber terminar",
+  "nota": "Cinco finales, sin spoilers",
+  "img": "publicar/2027-01-05/finales-01.jpg",
+  "out": "publicar/2027-01-05/story-1-aviso"
+ },
+ "paleta": {
+  "tipo": "paleta",
+  "respuesta": "El mago de Oz",
+  "datos": "Victor Fleming · 1939",
+  "img": "https://image.tmdb.org/t/p/original/zvs15AQVDN0EvXddHyRwWW1kLH4.jpg",
+  "fx": 0.5,
+  "out": "publicar/2027-01-05/story-2-paleta"
+ },
+ "mas": {
+  "tipo": "mas_o_menos",
+  "pregunta": "¿Titanic recaudó más o menos?",
+  "opciones": [
+   {
+    "titulo": "Avatar",
+    "valor": "2.923 M$",
+    "img": "https://image.tmdb.org/t/p/original/xMMrBziwJqrgjerqpNeQvwuwiUp.jpg",
+    "fx": 0.5
+   },
+   {
+    "titulo": "Titanic",
+    "valor": "Más de 2.200 M$",
+    "img": "https://image.tmdb.org/t/p/original/uaK5o05LC37nPxJccitp02Mi5rp.jpg",
+    "fx": 0.4
+   }
+  ],
+  "out": "publicar/2027-01-05/story-3-mas-o-menos"
+ },
+ "pin_blade": {
+  "tipo": "pin_paleta",
+  "titulo": "Paleta de colores de Blade Runner",
+  "datos": "Ridley Scott · 1982",
+  "img": "https://image.tmdb.org/t/p/original/nuoMg4JXwcwLDay70kFsKjUKO8f.jpg",
+  "fx": 0.5,
+  "out": "publicar/2027-01-05/pin-paleta-blade-runner"
+ },
+ "pin_ran": {
+  "tipo": "pin_paleta",
+  "titulo": "Paleta de colores de Ran",
+  "datos": "Akira Kurosawa · 1985",
+  "img": "https://image.tmdb.org/t/p/original/wYcE6HVf5g2oeyPdtUNjXm0ZNbZ.jpg",
+  "fx": 0.45,
+  "out": "publicar/2027-01-05/pin-paleta-ran"
+ }
+}

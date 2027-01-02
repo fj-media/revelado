@@ -1,0 +1,55 @@
+{
+ "stills": [
+  [
+   "https://image.tmdb.org/t/p/original/7JvTZ1SJGnBUBLShQDtkrz89Ocs.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/g83K6PGg0F8BWOahx0ChcrkXCUw.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/eoEiFDW9trON5ZA5CEnPwHa3UEe.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/86S5OjV7jmCUj8g3UlhoNB2bVvM.jpg",
+   0.45
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/zUYFrUA9s9kmE8ngDm3NsVRXtn7.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/okuvlpeEriAFLjET4kZK9krzTep.jpg",
+   0.5
+  ],
+  [
+   "https://image.tmdb.org/t/p/original/q6e4mEBze2z79zBrvgBtYzM3Ux0.jpg",
+   0.45
+  ]
+ ],
+ "wavs": [
+  "/tmp/claude-0/alien/01.wav",
+  "/tmp/claude-0/alien/02.wav",
+  "/tmp/claude-0/alien/03.wav",
+  "/tmp/claude-0/alien/04.wav",
+  "/tmp/claude-0/alien/05.wav",
+  "/tmp/claude-0/alien/06.wav",
+  "/tmp/claude-0/alien/07.wav"
+ ],
+ "nota_wavs": "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios: 2,1-9,75 / 10,25-14,45 / 15,65-21,95 / 22,9-31,95 / 32,9-41,95 / 42,3-48,2 / 49,2-54,55): el workflow cortó mal 05, 06 y 07",
+ "texts": [
+  "En el rodaje de Alien, el octavo pasajero, los actores sabían que algo iba a salir del pecho de John Hurt.",
+  "Lo que no sabían era cuánta sangre iba a saltar.",
+  "Un chorro alcanzó de lleno a Veronica Cartwright, y su grito de verdad se quedó en la película.",
+  "En el primer guion, ningún papel tenía sexo fijo. Fueron los productores quienes decidieron que Ripley fuera una mujer.",
+  "Dentro del traje iba Bolaji Badejo, un estudiante nigeriano de más de dos metros al que encontraron en un pub de Londres.",
+  "Tomó clases de mímica para moverse como la criatura que había dibujado el artista suizo Giger.",
+  "La película ganó el Óscar a los mejores efectos visuales. ¿Lo sabías?"
+ ],
+ "ficha": "ALIEN · DETRÁS DE LA PELÍCULA",
+ "out": "publicar/2027-01-05/reel-alien-voz.mp4",
+ "musica": "musica.py misterio",
+ "portada": "https://image.tmdb.org/t/p/original/3epzWQQbtQWWY8Lq8tJ0GTrhjls.jpg"
+}
