@@ -30,13 +30,13 @@
   ]
  ],
  "wavs": [
-  "/tmp/claude-0/alien/01.wav",
-  "/tmp/claude-0/alien/02.wav",
-  "/tmp/claude-0/alien/03.wav",
-  "/tmp/claude-0/alien/04.wav",
-  "/tmp/claude-0/alien/05.wav",
-  "/tmp/claude-0/alien/06.wav",
-  "/tmp/claude-0/alien/07.wav"
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 01",
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 02",
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 03",
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 04",
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 05",
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 06",
+  "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios) 07"
  ],
  "nota_wavs": "audio/2027-01-05-alien (recorte manual de todo.wav por los silencios: 2,1-9,75 / 10,25-14,45 / 15,65-21,95 / 22,9-31,95 / 32,9-41,95 / 42,3-48,2 / 49,2-54,55): el workflow cortó mal 05, 06 y 07",
  "texts": [
