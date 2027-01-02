@@ -1,0 +1,58 @@
+{
+ "out": "banco/paleta-kurosawa/k",
+ "ficha": "LA PALETA · AKIRA KUROSAWA",
+ "portada": {
+  "estilo": "oscura",
+  "img": "https://image.tmdb.org/t/p/original/gNkRKkqqlOj06dDcQyHLbI1h107.jpg",
+  "fx": 0.5,
+  "etiqueta": "LA PALETA · AKIRA KUROSAWA",
+  "titulo": [
+   "Kurosawa,",
+   "en color"
+  ],
+  "frase": "Empezó a rodar en color a los sesenta años. Y pintó hasta el suelo."
+ },
+ "laminas": [
+  {
+   "tipo": "paleta",
+   "nombre": "Dodes'ka-den",
+   "img": "https://image.tmdb.org/t/p/original/3kDRczW4XRXFcGJw0tlXedCyT0u.jpg",
+   "fx": 0.5,
+   "texto": "Su primera película en color. No se fiaba de la película virgen y mandó pintar el suelo y los decorados."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Dersu Uzala",
+   "img": "https://image.tmdb.org/t/p/original/nE2hgDAQv3b3oxJQpjqoO8zsW34.jpg",
+   "fx": 0.5,
+   "texto": "Los ocres del otoño en la taiga. La rodó en la Unión Soviética y ganó el Óscar a la mejor película extranjera."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Kagemusha",
+   "img": "https://image.tmdb.org/t/p/original/9MALSAJ0j0PzpxE5iNhZd7KxaEy.jpg",
+   "fx": 0.5,
+   "texto": "Estandartes rojos contra verdes: el color dice quién es quién. Ganó la Palma de Oro de Cannes en 1980."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Ran",
+   "img": "https://image.tmdb.org/t/p/original/y9nf70rwRLPUo1u4EN79JcTuWio.jpg",
+   "fx": 0.5,
+   "texto": "Se hicieron a mano 1.400 armaduras y trajes. Emi Wada ganó el Óscar al mejor vestuario."
+  },
+  {
+   "tipo": "paleta",
+   "nombre": "Los sueños",
+   "img": "https://image.tmdb.org/t/p/original/oN3y61RyCciuanxe0gtMFIuJhyA.jpg",
+   "fx": 0.5,
+   "texto": "Ocho sueños, y en uno Martin Scorsese hace de Van Gogh. Kurosawa fue pintor antes que cineasta."
+  }
+ ],
+ "cierre": {
+  "img": "https://image.tmdb.org/t/p/original/3rZWyRzwyau1RrqDeWm6wPn5Tjw.jpg",
+  "fx": 0.5,
+  "titulo": "Pintó con la cámara hasta el final.",
+  "pregunta": "¿Con qué paleta te quedas?"
+ }
+}
