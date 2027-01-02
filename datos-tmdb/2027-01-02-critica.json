@@ -1,0 +1,65 @@
+{
+ "titulos": {
+  "animal": {
+   "tmdb": 243200,
+   "titulo": "Animal",
+   "original": "Animal",
+   "fecha": "2025-10-03",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     9,
+     "2025-10-03"
+    ],
+    [
+     "Temporada 2",
+     10,
+     "2027-01-01"
+    ],
+    [
+     "Temporada 3",
+     0,
+     null
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Antón, un veterinario sin un duro, acepta trabajar en una tienda de mascotas de lujo y pasa de cuidar animales en el campo a vender cucaditas y caprichos para perros mimados.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Víctor García León"
+   ],
+   "reparto": [
+    "Luis Zahera",
+    "Lucía Caraballo",
+    "Carmen Ruiz",
+    "Antonio 'Morris' Durán",
+    "Nuno Gallego",
+    "Darío Loureiro",
+    "Adrián Viador",
+    "Sergio Abelaira"
+   ],
+   "fondos": [
+    [
+     "/uC7wH88NT3CXRrKGZb919YDGFIF.jpg",
+     2048,
+     2
+    ],
+    [
+     "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+     3840,
+     1
+    ],
+    [
+     "/94ISnUYIjZnEyo3YPzBd0nHL371.jpg",
+     1280,
+     1
+    ]
+   ]
+  }
+ }
+}
