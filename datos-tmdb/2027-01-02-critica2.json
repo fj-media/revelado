@@ -1,0 +1,157 @@
+{
+ "titulos": {
+  "animal": {
+   "tmdb": 243200,
+   "titulo": "Animal",
+   "original": "Animal",
+   "fecha": "2025-10-03",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     9,
+     "2025-10-03"
+    ],
+    [
+     "Temporada 2",
+     10,
+     "2027-01-01"
+    ],
+    [
+     "Temporada 3",
+     0,
+     null
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Antón, un veterinario sin un duro, acepta trabajar en una tienda de mascotas de lujo y pasa de cuidar animales en el campo a vender cucaditas y caprichos para perros mimados.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Víctor García León"
+   ],
+   "reparto": [
+    "Luis Zahera",
+    "Lucía Caraballo",
+    "Carmen Ruiz",
+    "Antonio 'Morris' Durán",
+    "Nuno Gallego",
+    "Darío Loureiro",
+    "Adrián Viador",
+    "Sergio Abelaira"
+   ],
+   "fondos": [
+    [
+     "/uC7wH88NT3CXRrKGZb919YDGFIF.jpg",
+     2048,
+     2
+    ],
+    [
+     "/jeua3sqZS9JQkOIBToLm6rvNUn9.jpg",
+     3840,
+     1
+    ],
+    [
+     "/94ISnUYIjZnEyo3YPzBd0nHL371.jpg",
+     1280,
+     1
+    ]
+   ],
+   "episodios": [
+    {
+     "ep": 1,
+     "titulo": "La cobaya triste",
+     "fecha": "2027-01-01",
+     "min": 33,
+     "stills": [
+      "/iqgFy8ZtRtiGNeLvFTb77eGbiXd.jpg"
+     ]
+    },
+    {
+     "ep": 2,
+     "titulo": "El paseo final",
+     "fecha": "2027-01-01",
+     "min": 33,
+     "stills": [
+      "/qpufLjLL648nvcu7IGaHbtyL7xG.jpg"
+     ]
+    },
+    {
+     "ep": 3,
+     "titulo": "Corre, Oli, corre",
+     "fecha": "2027-01-01",
+     "min": 34,
+     "stills": [
+      "/6jp1m4oddQnczYYxQqjp5AlxxNS.jpg"
+     ]
+    },
+    {
+     "ep": 4,
+     "titulo": "La monta",
+     "fecha": "2027-01-01",
+     "min": 31,
+     "stills": [
+      "/5vek3dEqnrAQP6gWFglAfXB4Jpf.jpg"
+     ]
+    },
+    {
+     "ep": 5,
+     "titulo": "Fodechinchos",
+     "fecha": "2027-01-01",
+     "min": 29,
+     "stills": [
+      "/y79gPflHl4n7mBgZvf5RzMh7WSQ.jpg"
+     ]
+    },
+    {
+     "ep": 6,
+     "titulo": "Verde, amarillo, rojo",
+     "fecha": "2027-01-01",
+     "min": 29,
+     "stills": [
+      "/pJYShu2r0jS9W8wj0eQJ8d2AB5J.jpg"
+     ]
+    },
+    {
+     "ep": 7,
+     "titulo": "#KawandaAdopta",
+     "fecha": "2027-01-01",
+     "min": 31,
+     "stills": [
+      "/dD6RBmO4NFkOAIYFMQxAWCCTySE.jpg"
+     ]
+    },
+    {
+     "ep": 8,
+     "titulo": "Lo que pasa en Ourense...",
+     "fecha": "2027-01-01",
+     "min": 32,
+     "stills": [
+      "/y9HUtFNuJBWxAlmrRHdj1jmqE61.jpg"
+     ]
+    },
+    {
+     "ep": 9,
+     "titulo": "Adiós, Topomorto, adiós",
+     "fecha": "2027-01-01",
+     "min": 28,
+     "stills": [
+      "/kQJ9JzNL6mLFuuc26RB0OWvQ7jU.jpg"
+     ]
+    },
+    {
+     "ep": 10,
+     "titulo": "Se chove, que chova",
+     "fecha": "2027-01-01",
+     "min": 27,
+     "stills": [
+      "/lW2HX1G62eq4QGDSWE47FpN5K47.jpg"
+     ]
+    }
+   ]
+  }
+ }
+}
