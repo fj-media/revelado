@@ -1,0 +1,589 @@
+{
+ "titulos": {
+  "poquitafe": {
+   "tmdb": 226469,
+   "titulo": "Poquita fe",
+   "original": "Poquita fe",
+   "fecha": "2023-07-04",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     12,
+     "2023-07-04"
+    ],
+    [
+     "Temporada 2",
+     8,
+     "2025-09-25"
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "La serie se centra en un año de las vidas de Berta y José Ramón, quienes viven sus vidas lo mejor que pueden a pesar de que sus emociones, esperanzas y pasiones están atenuadas por el constante ruido de su día a día.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Pepón Montero",
+    "Juan Maidagán"
+   ],
+   "reparto": [
+    "Raúl Cimas",
+    "Esperanza Pedreño",
+    "Chani Martín",
+    "Julia de Castro",
+    "María Jesús Hoyos",
+    "Juan Lombardero",
+    "Marta Fernández Muro",
+    "Pilar Gómez"
+   ],
+   "fondos": [
+    [
+     "/nUczCNrNUi4uxOddutrk6CkR6EA.jpg",
+     3840,
+     3
+    ],
+    [
+     "/58YtSbS4gEZaIULU37KeZt6qN4Z.jpg",
+     2560,
+     1
+    ]
+   ],
+   "episodios": [
+    {
+     "ep": 1,
+     "titulo": "Enero",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/pscMth4OVZrQ1nyvMiKVIEcvzkG.jpg"
+     ]
+    },
+    {
+     "ep": 2,
+     "titulo": "Febrero",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/lPzCLRThHLIqo1lxCC3fli1XpCa.jpg"
+     ]
+    },
+    {
+     "ep": 3,
+     "titulo": "Marzo",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/jh3Ygr80vvZpUgT5Gl7qo1tXFE0.jpg"
+     ]
+    },
+    {
+     "ep": 4,
+     "titulo": "Abril",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/zvm0aHl5MnoIy8E499VrTTR1Jyx.jpg"
+     ]
+    },
+    {
+     "ep": 5,
+     "titulo": "Mayo",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/38A0H3vEXBE5Ju4YKsCQQEC8LMW.jpg"
+     ]
+    },
+    {
+     "ep": 6,
+     "titulo": "Junio",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/2UoYxrPxVBuBzrwHPS7cJ7wpSYI.jpg"
+     ]
+    },
+    {
+     "ep": 7,
+     "titulo": "Julio",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/mZt0YwlD1TV69XY4Hg7kfJMVTDB.jpg"
+     ]
+    },
+    {
+     "ep": 8,
+     "titulo": "Agosto",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/jVyLjWO7NP1HePm8J0i5001Zt1L.jpg"
+     ]
+    },
+    {
+     "ep": 9,
+     "titulo": "Septiembre",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/oC8O9zxWolqW5Gb2fUE9pEHchON.jpg"
+     ]
+    },
+    {
+     "ep": 10,
+     "titulo": "Octubre",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/4vCFV7nwd99R7hhtam2OmOr4pmo.jpg"
+     ]
+    },
+    {
+     "ep": 11,
+     "titulo": "Noviembre",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/u5C50PqQq2e8AeErHVxJI2fqj9e.jpg"
+     ]
+    },
+    {
+     "ep": 12,
+     "titulo": "Diciembre",
+     "fecha": "2023-07-04",
+     "min": 15,
+     "stills": [
+      "/4VzOiKiFsXyXOyKSjeecyEKUT9J.jpg"
+     ]
+    }
+   ]
+  },
+  "poquitafe2": {
+   "tmdb": 226469,
+   "titulo": "Poquita fe",
+   "original": "Poquita fe",
+   "fecha": "2023-07-04",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     12,
+     "2023-07-04"
+    ],
+    [
+     "Temporada 2",
+     8,
+     "2025-09-25"
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "La serie se centra en un año de las vidas de Berta y José Ramón, quienes viven sus vidas lo mejor que pueden a pesar de que sus emociones, esperanzas y pasiones están atenuadas por el constante ruido de su día a día.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Pepón Montero",
+    "Juan Maidagán"
+   ],
+   "reparto": [
+    "Raúl Cimas",
+    "Esperanza Pedreño",
+    "Chani Martín",
+    "Julia de Castro",
+    "María Jesús Hoyos",
+    "Juan Lombardero",
+    "Marta Fernández Muro",
+    "Pilar Gómez"
+   ],
+   "fondos": [
+    [
+     "/nUczCNrNUi4uxOddutrk6CkR6EA.jpg",
+     3840,
+     3
+    ],
+    [
+     "/58YtSbS4gEZaIULU37KeZt6qN4Z.jpg",
+     2560,
+     1
+    ]
+   ],
+   "episodios": [
+    {
+     "ep": 1,
+     "titulo": "Nos quedamos cuatro mierdas",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/zQdra9M338E1Yr6LJwubDT9okG8.jpg"
+     ]
+    },
+    {
+     "ep": 2,
+     "titulo": "Teñido",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/1FeOW5qSbM3YcAA8St52Da1U10e.jpg"
+     ]
+    },
+    {
+     "ep": 3,
+     "titulo": "Hermana en todas partes",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/eTpKubAeyGSut0uSgJBgex70X4B.jpg"
+     ]
+    },
+    {
+     "ep": 4,
+     "titulo": "La madre de José Ramón",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/mE8JGmrA3E6fl7GTDpJkYH3xy9k.jpg"
+     ]
+    },
+    {
+     "ep": 5,
+     "titulo": "La hermana friega",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/7nMmEjDGNumx6RPsRthm7bZYlEL.jpg"
+     ]
+    },
+    {
+     "ep": 6,
+     "titulo": "Amiga en terapia",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/86XAFZChGG4tn4WGZvzvwM1dpFN.jpg"
+     ]
+    },
+    {
+     "ep": 7,
+     "titulo": "El novio oso",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/vBBqwPQiB34Ft5eRq0Jcs4dJxut.jpg"
+     ]
+    },
+    {
+     "ep": 8,
+     "titulo": "Un enfadado",
+     "fecha": "2025-09-25",
+     "min": 15,
+     "stills": [
+      "/hO5yxgIJUCT3sQai8eLEIZp9qnG.jpg"
+     ]
+    }
+   ]
+  },
+  "muchachada": {
+   "tmdb": 7664,
+   "titulo": "Muchachada Nui",
+   "original": "Muchachada Nui",
+   "fecha": "2007-09-19",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Especiales",
+     3,
+     null
+    ],
+    [
+     "Temporada 1",
+     13,
+     "2007-09-19"
+    ],
+    [
+     "Temporada 2",
+     13,
+     "2008-04-09"
+    ],
+    [
+     "Temporada 3",
+     13,
+     "2009-02-19"
+    ],
+    [
+     "Temporada 4",
+     13,
+     "2010-01-13"
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Serie de TV de 52 episodios (2007-2010).. 'Muchachada Nui' es un programa de televisión de humor absurdo y surrealista que se emitió en La 2 de Televisión Española. Es una continuación del programa 'La Hora Chanante' emitido en Paramount Comedy.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Joaquín Reyes"
+   ],
+   "reparto": [
+    "Joaquín Reyes"
+   ],
+   "fondos": []
+  },
+  "chanante": {
+   "tmdb": 13581,
+   "titulo": "La Hora Chanante",
+   "original": "La Hora Chanante",
+   "fecha": "2002-05-01",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Especiales",
+     9,
+     null
+    ],
+    [
+     "Temporada 1",
+     8,
+     "2002-05-01"
+    ],
+    [
+     "Temporada 2",
+     11,
+     "2003-01-01"
+    ],
+    [
+     "Temporada 3",
+     11,
+     "2004-01-01"
+    ],
+    [
+     "Temporada 4",
+     11,
+     "2005-01-01"
+    ],
+    [
+     "Temporada 5",
+     10,
+     "2006-01-01"
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Serie de TV (2002-2005). 50 episodios. Programa mensual de humor que se emitía en España por la cadena por cable/satélite Paramount Comedy. Se componía de varias secciones, con sketches y animaciones, caracterizándose por el humor absurdo y surrealista.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Joaquín Reyes",
+    "Santiago De Lucas"
+   ],
+   "reparto": [
+    "Carlos Areces",
+    "Ernesto Sevilla",
+    "Joaquín Reyes",
+    "Julián López",
+    "Pablo Chiapella",
+    "Ignatius Farray",
+    "Raúl Cimas"
+   ],
+   "fondos": [
+    [
+     "/8Sg1DqloHdULeIAW0CVBNqnPLSB.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "ilustres": {
+   "tmdb": 64372,
+   "titulo": "Ilustres Ignorantes",
+   "original": "Ilustres Ignorantes",
+   "fecha": "2008-11-01",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Especiales",
+     4,
+     "2016-09-12"
+    ],
+    [
+     "Temporada 1 (2008/09)",
+     9,
+     "2008-11-01"
+    ],
+    [
+     "Temporada 2 (2009/10)",
+     19,
+     "2009-09-19"
+    ],
+    [
+     "Temporada 3 (2010/11)",
+     21,
+     "2010-09-08"
+    ],
+    [
+     "Temporada 4 (2011/12)",
+     21,
+     "2011-11-02"
+    ],
+    [
+     "Temporada 5 (2012/13)",
+     21,
+     "2012-10-31"
+    ],
+    [
+     "Temporada 6 (2013/14)",
+     21,
+     "2013-11-01"
+    ],
+    [
+     "Temporada 7 (2014/15)",
+     21,
+     "2014-10-31"
+    ],
+    [
+     "Temporada 8 (2015/16)",
+     20,
+     "2015-10-30"
+    ],
+    [
+     "Temporada 9 (2016)",
+     20,
+     "2016-04-29"
+    ],
+    [
+     "Temporada 10 (2016/17)",
+     38,
+     "2016-09-12"
+    ],
+    [
+     "Temporada 11 (2017/2018)",
+     41,
+     "2017-09-12"
+    ],
+    [
+     "Temporada 12 (2018/2019)",
+     40,
+     "2018-09-11"
+    ],
+    [
+     "Temporada 13",
+     40,
+     "2019-09-10"
+    ],
+    [
+     "Temporada 14",
+     40,
+     "2020-09-15"
+    ],
+    [
+     "Temporada 15",
+     40,
+     "2021-09-14"
+    ],
+    [
+     "Temporada 16",
+     39,
+     "2022-09-13"
+    ],
+    [
+     "Temporada 17",
+     41,
+     "2023-09-12"
+    ],
+    [
+     "Temporada 18",
+     41,
+     "2024-09-10"
+    ],
+    [
+     "Temporada 19",
+     45,
+     "2025-09-09"
+    ],
+    [
+     "Temporada 20",
+     10,
+     "2026-09-08"
+    ]
+   ],
+   "generos": [
+    "Comedia",
+    "Reality"
+   ],
+   "sinopsis": "Ilustres ignorantes es un programa de televisión español presentado por Javier Coronas y con los colaboradores habituales Javier Cansado y Pepe Colubi. Actualmente se emite en Canal+ 1 aproximadamente de forma bimensual y se graba habitualmente en la sala Galileo Galilei de Madrid, aunque la ubicación es distinta en algunas ocasiones. En cada programa, se presenta a dos invitados (cuatro, en caso de los episodios especiales). El presentador introduce un tema con un fragmento de una serie o de una película que sirva de ejemplo sobre lo que se debatirá en el programa y, a continuación, se realiza una serie de preguntas en torno al tema que se debate. Seguidamente, el presentador realiza preguntas con respuestas cortas y, para finalizar, se realiza una sola ronda de preguntas que miden los conocimientos tanto de los colaboradores como de los invitados.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Javier Coronas",
+    "Dani Rodríguez"
+   ],
+   "reparto": [
+    "Javier Coronas",
+    "Pepe Colubi",
+    "Javier Cansado"
+   ],
+   "fondos": [
+    [
+     "/kDV679vDedA72qxKrO4AG0YPrhd.jpg",
+     3840,
+     1
+    ],
+    [
+     "/9SyIMyoNxIB9FZhMJyxQdMQA6T3.jpg",
+     3840,
+     0
+    ],
+    [
+     "/iv0PcWPdgKRibuOxSOwnz1nX4h4.jpg",
+     3840,
+     0
+    ],
+    [
+     "/b8uEhXJHSFXIYxwu6f8kkicoi7o.jpg",
+     3840,
+     0
+    ],
+    [
+     "/lctrfGwcIfsPP1AnxWQ3eM646le.jpg",
+     3840,
+     0
+    ],
+    [
+     "/sdEbjCvhdYZVItkWvADbjlLh4xu.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mbNdKKAXb0OzjE5yJXEQScbE7Oz.jpg",
+     3840,
+     0
+    ],
+    [
+     "/8sKnmkCRtJY5Cra25EinvDCoJiD.jpg",
+     3840,
+     0
+    ],
+    [
+     "/f7su3JKtkW86SjlI3nwD0PkRxNc.jpg",
+     1280,
+     0
+    ],
+    [
+     "/o77wFT2GFF57T83qCfERepVkwZ8.jpg",
+     1920,
+     0
+    ]
+   ]
+  }
+ }
+}
