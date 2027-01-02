@@ -1,0 +1,1934 @@
+{
+ "titulos": {
+  "alien": {
+   "tmdb": 348,
+   "titulo": "Alien: El octavo pasajero",
+   "original": "Alien",
+   "fecha": "1979-05-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "San Sebastián Film Festival",
+       "release_date": "1979-09-16T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1979-09-24T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Director's Cut",
+       "release_date": "2003-10-24T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 117,
+   "temporadas": [],
+   "generos": [
+    "Terror",
+    "Ciencia ficción"
+   ],
+   "sinopsis": "De regreso a la Tierra, la nave de carga Nostromo interrumpe su viaje y despierta a sus siete tripulantes. El ordenador central, MADRE, ha detectado la misteriosa transmisión de una forma de vida desconocida, procedente de un planeta cercano aparentemente deshabitado. La nave se dirige entonces al extraño planeta para investigar el origen de la comunicación.",
+   "presupuesto": 11000000,
+   "taquilla": 104931801,
+   "direccion": [
+    "Derek Vanlint",
+    "Ridley Scott"
+   ],
+   "reparto": [
+    "Tom Skerritt",
+    "Sigourney Weaver",
+    "Veronica Cartwright",
+    "Harry Dean Stanton",
+    "John Hurt",
+    "Ian Holm",
+    "Yaphet Kotto",
+    "Bolaji Badejo"
+   ],
+   "fondos": [
+    [
+     "/AmR3JG1VQVxU8TfAvljUhfSFUOx.jpg",
+     1920,
+     31
+    ],
+    [
+     "/3BNbh8ODH68JRLEc4YveMHuTcH1.jpg",
+     1920,
+     17
+    ],
+    [
+     "/cEobq5QrnOJjO6giDs8q4RxmMKh.jpg",
+     1920,
+     16
+    ],
+    [
+     "/3epzWQQbtQWWY8Lq8tJ0GTrhjls.jpg",
+     3840,
+     15
+    ],
+    [
+     "/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+     3840,
+     9
+    ],
+    [
+     "/iIc9tyskQedMEJpa7S4w4HkTBZz.jpg",
+     1920,
+     9
+    ],
+    [
+     "/pKqFaIq5LpqZcB8CLrM1UAkjEO1.jpg",
+     3840,
+     9
+    ],
+    [
+     "/bJQ7zl9VtY4UUwTfOlMddwdrdhL.jpg",
+     3840,
+     9
+    ],
+    [
+     "/usJ4KU5MI3J2T1XImo8tbsmyTJU.jpg",
+     1920,
+     7
+    ],
+    [
+     "/yP7bSdSNu9gwmv2UtfMqDOiILcf.jpg",
+     1920,
+     6
+    ],
+    [
+     "/pUs4xw6HtVBzTIfT41n1u8MOJJE.jpg",
+     1920,
+     6
+    ],
+    [
+     "/jUsn2uoc9DeqS4I6NgMYEZphJj.jpg",
+     1920,
+     6
+    ],
+    [
+     "/6HXoVFrDbd2Cohqt1j78BKgpcJ3.jpg",
+     1920,
+     6
+    ],
+    [
+     "/zo1X8fCK0E6EQIH5mzkLqNwgXHz.jpg",
+     1920,
+     6
+    ],
+    [
+     "/zelAq1xbYdjsmQvLsh2A07g7E.jpg",
+     1920,
+     6
+    ],
+    [
+     "/8ZPNCAS7Yp4dFUArwfbQCWoRHA9.jpg",
+     1920,
+     6
+    ],
+    [
+     "/zpJHMerrI6vK4BcXzkab1iMOPBR.jpg",
+     3840,
+     6
+    ],
+    [
+     "/rEEbDb5wwucMsOAzSkpCG48qyJY.jpg",
+     3840,
+     6
+    ],
+    [
+     "/eoEiFDW9trON5ZA5CEnPwHa3UEe.jpg",
+     1920,
+     4
+    ],
+    [
+     "/9V0C4ipJkFhFJ6KrTzJ0ocAadTM.jpg",
+     1920,
+     4
+    ],
+    [
+     "/86S5OjV7jmCUj8g3UlhoNB2bVvM.jpg",
+     3840,
+     4
+    ],
+    [
+     "/288qKw0PoaNgf2wr7zSDKoAT0Lx.jpg",
+     3840,
+     4
+    ],
+    [
+     "/ov9axDGTgaHoE54HJgCpMzBeqK2.jpg",
+     3840,
+     4
+    ],
+    [
+     "/vkxOlRWwD1PTFwVazRNYR7DqHcw.jpg",
+     3840,
+     4
+    ],
+    [
+     "/vbDsM4Z7faA6lpBwpKSMze4rilg.jpg",
+     3840,
+     4
+    ],
+    [
+     "/g83K6PGg0F8BWOahx0ChcrkXCUw.jpg",
+     1483,
+     4
+    ],
+    [
+     "/okuvlpeEriAFLjET4kZK9krzTep.jpg",
+     1451,
+     4
+    ],
+    [
+     "/7JvTZ1SJGnBUBLShQDtkrz89Ocs.jpg",
+     2000,
+     4
+    ],
+    [
+     "/8SEfp0FgnI1m76ec0dFPaVwm2O.jpg",
+     1780,
+     3
+    ],
+    [
+     "/zUYFrUA9s9kmE8ngDm3NsVRXtn7.jpg",
+     2839,
+     3
+    ],
+    [
+     "/hwGxdaP9UA4buN8VQtQUWLz9F5G.jpg",
+     1920,
+     3
+    ],
+    [
+     "/q6e4mEBze2z79zBrvgBtYzM3Ux0.jpg",
+     1920,
+     3
+    ],
+    [
+     "/yj7AaC2WXZlcvl39l3fVwTnireu.jpg",
+     1919,
+     3
+    ],
+    [
+     "/hv0uNxfGSqv1z5qyVWfX9ETUuh8.jpg",
+     2247,
+     3
+    ],
+    [
+     "/ccd4J4fJaeljkkP3jEODoGQcUeg.jpg",
+     3840,
+     3
+    ],
+    [
+     "/yJYLBVelvuIF1ifthErpEClk5Yf.jpg",
+     2057,
+     3
+    ]
+   ]
+  },
+  "oz": {
+   "tmdb": 630,
+   "titulo": "El mago de Oz",
+   "original": "The Wizard of Oz",
+   "fecha": "1939-08-21",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1945-03-01T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1945-03-31T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 103,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Familia"
+   ],
+   "sinopsis": "La huérfana Dorothy Gale vive una vida sencilla en Kansas con su tía Emma Clara Blandick, su tío Henry y tres pintorescos peones: Hunk, Zeke y Hickory. Un día la severa vecina Miss Gulch es mordida por el perro de Dorothy, Toto. Miss Gulch se lo lleva, por orden del sheriff, a pesar de las apasionadas protestas de tía Emma y el tío Henry. Toto escapa y regresa junto a Dorothy, la cual se alegra momentáneamente, pero pronto se da cuenta de que Miss Gulch regresará. Decide llevarse a Toto y fugarse en busca de una vida mejor 'en algún lugar sobre el arco iris'.",
+   "presupuesto": 2777000,
+   "taquilla": 33754967,
+   "direccion": [
+    "Victor Fleming",
+    "Harold Rosson"
+   ],
+   "reparto": [
+    "Judy Garland",
+    "Frank Morgan",
+    "Ray Bolger",
+    "Bert Lahr",
+    "Jack Haley",
+    "Billie Burke",
+    "Margaret Hamilton",
+    "Charley Grapewin"
+   ],
+   "fondos": [
+    [
+     "/nRsr98MFztBGm532hCVMGXV6qOp.jpg",
+     1920,
+     14
+    ],
+    [
+     "/qCU097AXMPAsmpVK4j9kzMTxt2d.jpg",
+     1920,
+     13
+    ],
+    [
+     "/qAvou7F5P4VcIR72JzzrnKEQSN3.jpg",
+     3840,
+     12
+    ],
+    [
+     "/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+     3840,
+     9
+    ],
+    [
+     "/zL4gtCeoPZkAFCKR0kNERpUiuPR.jpg",
+     1920,
+     6
+    ],
+    [
+     "/zUvwVdoqCCkZTsV3o0h7pgHpOWm.jpg",
+     1920,
+     5
+    ],
+    [
+     "/yaiCNd5XfvSKgMgUs4PxuGAg6nV.jpg",
+     3840,
+     4
+    ],
+    [
+     "/jcKzv99gZKHbyCIRtjxkfezbAxB.jpg",
+     1920,
+     4
+    ],
+    [
+     "/2bfPkOnLj18NuBUmiJ6w0jfRHiz.jpg",
+     1600,
+     3
+    ],
+    [
+     "/6fRIunIQEC52wTImp2rIAdL0b2H.jpg",
+     3840,
+     3
+    ],
+    [
+     "/t6m2F4wp0rOX6bMqp24lfgDpX7s.jpg",
+     3840,
+     3
+    ],
+    [
+     "/aRd8CN7fj0Fi9lWiMj2ukdNuz0.jpg",
+     1920,
+     3
+    ],
+    [
+     "/fb68jAs7otpJoC5ocV1c0aciZ7N.jpg",
+     1920,
+     3
+    ],
+    [
+     "/mOcLJ2Ij2KwVDYJTexkeTSJw8IA.jpg",
+     1920,
+     3
+    ],
+    [
+     "/rWyAhbAS07ZoJ7PEzbywuzGwdVc.jpg",
+     3840,
+     2
+    ],
+    [
+     "/221zCODo8tlFVuiYHyc34cZ65ne.jpg",
+     3840,
+     2
+    ],
+    [
+     "/qxqB9oe0AGcNJCLwUj9o5LBpaO.jpg",
+     1280,
+     2
+    ],
+    [
+     "/wJcVHjcW3lv8bCHKuL4G48XXhrD.jpg",
+     1920,
+     2
+    ],
+    [
+     "/h1luOMZmNNzBsvWlGkQJWUYZZKd.jpg",
+     1920,
+     2
+    ],
+    [
+     "/njiyh0FrpRRmYF31eMJVucbrR1T.jpg",
+     1920,
+     1
+    ],
+    [
+     "/bnonEFEZOrsC2uHNw9Z36VQwx32.jpg",
+     3840,
+     1
+    ],
+    [
+     "/mveGXcdHVw4cEQr3Y6oxIF3gD7s.jpg",
+     3840,
+     1
+    ],
+    [
+     "/n0h2SP4F46JspKtnw4qObhID5YI.jpg",
+     1920,
+     1
+    ],
+    [
+     "/cZL2FKasrNKL2jAMYzWXfzFj0zq.jpg",
+     3336,
+     1
+    ],
+    [
+     "/k8LCHTluC7yACNZJmaYNW4IUj82.jpg",
+     1920,
+     0
+    ],
+    [
+     "/j0r0L3juPJSxuZdrbIchRav8Xhz.jpg",
+     3328,
+     0
+    ],
+    [
+     "/xiooutmK9SY2yHU7YHqYO5eWzN6.jpg",
+     2886,
+     0
+    ],
+    [
+     "/4Jh2Yi8STXPEPtKKkbTYa5kfGJg.jpg",
+     1920,
+     0
+    ],
+    [
+     "/zrJEji4aMrjIzeUb3bSbzXPS58D.jpg",
+     1920,
+     0
+    ],
+    [
+     "/31HaqbsY8g51ry8yd5PBzfaPomC.jpg",
+     1920,
+     0
+    ],
+    [
+     "/xatnantVQ0QpLCff7psf0aYCh2C.jpg",
+     1920,
+     0
+    ],
+    [
+     "/e4Hqjd2u2QtxFCYQplffcQRNy6O.jpg",
+     1920,
+     0
+    ],
+    [
+     "/qQulEmnvtGJ3fDi0jP0cGkzFqFh.jpg",
+     1280,
+     0
+    ],
+    [
+     "/zvs15AQVDN0EvXddHyRwWW1kLH4.jpg",
+     1280,
+     0
+    ],
+    [
+     "/z3nZvpPskhvNjA4fvfMegndqpR9.jpg",
+     1280,
+     0
+    ],
+    [
+     "/9ozQ52olwKG5dxomxdloSxZEAFe.jpg",
+     3420,
+     0
+    ]
+   ]
+  },
+  "bladerunner": {
+   "tmdb": 78,
+   "titulo": "Blade Runner",
+   "original": "Blade Runner",
+   "fecha": "1982-06-25",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1982-08-21T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Final Cut",
+       "release_date": "2007-11-16T00:00:00.000Z",
+       "type": 5
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "1982 Final Cut Re-release",
+       "release_date": "2015-03-18T00:00:00.000Z",
+       "type": 5
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Director's Cut",
+       "release_date": "1992-12-29T00:00:00.000Z",
+       "type": 5
+      }
+     ]
+    }
+   ],
+   "min": 117,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Drama",
+    "Suspense"
+   ],
+   "sinopsis": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
+   "presupuesto": 28000000,
+   "taquilla": 41722424,
+   "direccion": [
+    "Ridley Scott",
+    "Jordan Cronenweth"
+   ],
+   "reparto": [
+    "Harrison Ford",
+    "Rutger Hauer",
+    "Sean Young",
+    "Edward James Olmos",
+    "M. Emmet Walsh",
+    "Daryl Hannah",
+    "William Sanderson",
+    "Brion James"
+   ],
+   "fondos": [
+    [
+     "/eIi3klFf7mp3oL5EEF4mLIDs26r.jpg",
+     1920,
+     33
+    ],
+    [
+     "/wfQTVBIQj1wJUe0jV3OZ4zOivIO.jpg",
+     2844,
+     29
+    ],
+    [
+     "/qr7dUqleMRd0VgollazbmyP9XjI.jpg",
+     3840,
+     17
+    ],
+    [
+     "/c8iM9ipgkZNDSyfQYNSKBB7ORaG.jpg",
+     1280,
+     14
+    ],
+    [
+     "/hJ5R9d6QuH3tzr8L8neZZTuzNXm.jpg",
+     1280,
+     8
+    ],
+    [
+     "/cFZRtb1Q4whERknfYtj7Fjsvxpg.jpg",
+     1920,
+     8
+    ],
+    [
+     "/s2zFcsLxnsu94T3iPq16Wv0i7Nz.jpg",
+     1920,
+     7
+    ],
+    [
+     "/mgEa0PnoEICKcphLKiYcpIxhaJT.jpg",
+     3840,
+     7
+    ],
+    [
+     "/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+     3840,
+     6
+    ],
+    [
+     "/nVvixN2c5ZsDz8Foici2Zfvi7jS.jpg",
+     1422,
+     5
+    ],
+    [
+     "/rj6rHZVrNJBOgvIrd8MuDZgvRol.jpg",
+     1920,
+     5
+    ],
+    [
+     "/k5Pa4QEBVOVKN3ZfGKnZN8iGbCT.jpg",
+     1920,
+     5
+    ],
+    [
+     "/bOEjq57GRaR3T929uA8B6ZCnfuv.jpg",
+     1920,
+     4
+    ],
+    [
+     "/9iwu7P1fp4VLsIWOkV3MpGVOAlj.jpg",
+     1280,
+     4
+    ],
+    [
+     "/5iPXoOd5OvHy7e1h2EQIWYVt7PO.jpg",
+     3840,
+     3
+    ],
+    [
+     "/nuoMg4JXwcwLDay70kFsKjUKO8f.jpg",
+     3840,
+     3
+    ],
+    [
+     "/WtCMzZyc3X8ttK1IzK4O24TpqW.jpg",
+     1920,
+     3
+    ],
+    [
+     "/aAx6ckg7ZHDkaT1Wgd4rOuRtHMl.jpg",
+     3840,
+     3
+    ],
+    [
+     "/tExIq4dEKaEskhnaauuDwN9HR0u.jpg",
+     3664,
+     2
+    ],
+    [
+     "/rQLgeuQBN3Ii07B8Beh1CRZ0QUq.jpg",
+     1920,
+     2
+    ],
+    [
+     "/42pGHomAszivyq9tzz6Ea7f8ouH.jpg",
+     1541,
+     2
+    ],
+    [
+     "/wsC1dLqBP8W7ZuglhgjOx9EsqY4.jpg",
+     1280,
+     2
+    ],
+    [
+     "/fTumbxTJJyHwxcXsXr0yFRioxuW.jpg",
+     1437,
+     2
+    ],
+    [
+     "/shNwAiBhRufO0r0tNXXzxHLK4L0.jpg",
+     1600,
+     2
+    ],
+    [
+     "/y1GbghWnGatAFajOJZ7xAkOfaGZ.jpg",
+     1600,
+     2
+    ],
+    [
+     "/e6l1t5cewyDR4WikGONHq62eCHL.jpg",
+     3840,
+     2
+    ],
+    [
+     "/cxBOHhFS5cv1cLpt0tY4G6hLT9S.jpg",
+     3840,
+     2
+    ],
+    [
+     "/tY2YdSgBhGydMvcjcFuTgy1lqxc.jpg",
+     3840,
+     2
+    ],
+    [
+     "/doh4VEbcBcSebyTT6CV5u9OV35d.jpg",
+     3840,
+     2
+    ],
+    [
+     "/sbMA55wwhVCKvGsYGQGVrnvBfj7.jpg",
+     3840,
+     2
+    ],
+    [
+     "/z5P7sIWNbS0S8mp2lK31MAAed1c.jpg",
+     3840,
+     2
+    ],
+    [
+     "/adpWc1QpKYWYUDW1shKNHP6lNjI.jpg",
+     2560,
+     2
+    ],
+    [
+     "/tPkcp0U54tWmxZdaid7ojFtHafA.jpg",
+     1920,
+     2
+    ],
+    [
+     "/fLGODevkndu3D8yftha2xfylxET.jpg",
+     2831,
+     1
+    ],
+    [
+     "/vXtlwGBpSPTHOSwResDcdan5MWP.jpg",
+     2842,
+     1
+    ],
+    [
+     "/rBCB7kquWHUOQY7K2GOeJIO10VA.jpg",
+     2831,
+     1
+    ]
+   ]
+  },
+  "ran": {
+   "tmdb": 11645,
+   "titulo": "Ran",
+   "original": "乱",
+   "fecha": "1985-06-01",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Donostia-San Sebastian International Film Festival",
+       "release_date": "1985-08-31T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "ICAA 860651",
+       "release_date": "1985-11-22T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 162,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Drama",
+    "Historia"
+   ],
+   "sinopsis": "En el Japón medieval, el poderoso señor Hidetora decide abdicar y repartir sus dominios entre sus tres hijos. El menor considera que la idea es absurda y sólo servirá para causar problemas. Su padre, enfurecido, lo deshereda. Muy pronto descubrirá su error: la ambición hará que sus hijos mayores se enfrenten por el poder en una cruenta guerra. Se inspira en el drama de Shakespeare \"El rey Lear\".",
+   "presupuesto": 12000000,
+   "taquilla": 23334156,
+   "direccion": [
+    "斎藤孝雄",
+    "上田正治",
+    "中井朝一",
+    "Akira Kurosawa"
+   ],
+   "reparto": [
+    "Tatsuya Nakadai",
+    "寺尾聰",
+    "Jinpachi Nezu",
+    "隆大介",
+    "原田美枝子",
+    "宮崎美子",
+    "二世野村萬斎",
+    "井川比佐志"
+   ],
+   "fondos": [
+    [
+     "/vxEfLEdPbUJW8ZD9ymGQ6ZJzuyf.jpg",
+     1920,
+     8
+    ],
+    [
+     "/gfR3GEClL7WrNpQOg8mcPhM8fx6.jpg",
+     1920,
+     8
+    ],
+    [
+     "/3ssNAWypRl47iriwBFNx7RUEUub.jpg",
+     3840,
+     6
+    ],
+    [
+     "/zbcrN5wDVYG4wS6AybRGmgrzM9v.jpg",
+     1849,
+     4
+    ],
+    [
+     "/4NCZqq3BaVXXvqyu6daXaDhJHXK.jpg",
+     1920,
+     4
+    ],
+    [
+     "/vEg1MsBDgrpLZQx5ZzwR4ZDMUAS.jpg",
+     1600,
+     4
+    ],
+    [
+     "/8GbCYjxJje77hl4OoO2QSl7AvWG.jpg",
+     3648,
+     3
+    ],
+    [
+     "/3nQm5pMc2mJTCNnjfDOrmVD7xNX.jpg",
+     1920,
+     3
+    ],
+    [
+     "/8wdxa4JgiAXvITgqkra1W0Dpii5.jpg",
+     1842,
+     3
+    ],
+    [
+     "/bKdsXPWIIuRrDOxoO2WlSSUm5lU.jpg",
+     3840,
+     3
+    ],
+    [
+     "/eR4t0diFApeFIKAdZveyeRKj2Gl.jpg",
+     3840,
+     3
+    ],
+    [
+     "/wYcE6HVf5g2oeyPdtUNjXm0ZNbZ.jpg",
+     1280,
+     2
+    ],
+    [
+     "/c6exditSYZboQmb5bw5BB2IOy2R.jpg",
+     3616,
+     1
+    ],
+    [
+     "/gHgWjgoUjOUS9r3RylbUKEFgJ1P.jpg",
+     3616,
+     1
+    ],
+    [
+     "/gOW0Xr5ZMi0Hz1kDtYr0vJBukHf.jpg",
+     1842,
+     1
+    ],
+    [
+     "/mvRIbjbhP1ceqvMgKd6zkEdz3HQ.jpg",
+     1945,
+     1
+    ],
+    [
+     "/98F9glSQ3VZBgNuXQcWkY3Xo9QM.jpg",
+     2905,
+     1
+    ],
+    [
+     "/uaWJhfT0SFvrHZZwfaayuE829XY.jpg",
+     1842,
+     0
+    ],
+    [
+     "/5p7H9BtWtG2cY2OoQ3AdGnRwBvT.jpg",
+     1842,
+     0
+    ],
+    [
+     "/ufz6bSaLQRZl1U0cJCbaiSHxRBM.jpg",
+     1842,
+     0
+    ],
+    [
+     "/9h3C4kNbkV7a3BR8VRICCiqrc3C.jpg",
+     1842,
+     0
+    ],
+    [
+     "/zgSQtlxmBZH5TwitpJaIDNNDLA3.jpg",
+     1842,
+     0
+    ],
+    [
+     "/aA9XeiLuVElqfshqEhNtKK5kw53.jpg",
+     1842,
+     0
+    ],
+    [
+     "/lMuV9Ba9CQDewoUyO9hPs8Kq4je.jpg",
+     1842,
+     0
+    ],
+    [
+     "/djgIYxq8iIfnUPHgmzmxdijkc7E.jpg",
+     1842,
+     0
+    ],
+    [
+     "/nhITUEuog2AJaiT1pMCeZvwWNgd.jpg",
+     3840,
+     0
+    ],
+    [
+     "/d7LgLFB7RvKqWZKzzYSo8WAdpn2.jpg",
+     3464,
+     0
+    ],
+    [
+     "/oekL9ZdCdQahqRdWEWmDVuwJzxd.jpg",
+     3464,
+     0
+    ],
+    [
+     "/y9nf70rwRLPUo1u4EN79JcTuWio.jpg",
+     3464,
+     0
+    ],
+    [
+     "/69r4cbN1xrU1On6w7kSGU5QET3v.jpg",
+     3464,
+     0
+    ],
+    [
+     "/f1wTWKLlJmdE9jATYMk6bZ99BhA.jpg",
+     3840,
+     0
+    ],
+    [
+     "/3z6J0QTyn7eyNllzpFn4JBsmZXk.jpg",
+     3840,
+     0
+    ],
+    [
+     "/7bP87rL1xtcWGb4GGq5KMASmInl.jpg",
+     3840,
+     0
+    ],
+    [
+     "/pMDomloKkgcsuRkEdO0hiIBxZMG.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mskOx5hlQd7s0ZgZS2Tg674srqG.jpg",
+     3840,
+     0
+    ],
+    [
+     "/a17OLf2WTzwHbkFRlukA9E20D7d.jpg",
+     3840,
+     0
+    ]
+   ]
+  },
+  "avatar": {
+   "tmdb": 19995,
+   "titulo": "Avatar",
+   "original": "Avatar",
+   "fecha": "2009-12-16",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "7",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2009-12-18T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "2009-12-15T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 162,
+   "temporadas": [],
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ],
+   "sinopsis": "Año 2154. Jake Sully, un exmarine en silla de ruedas, es enviado al planeta Pandora, donde se ha creado el programa Avatar, gracias al cual los seres humanos pueden controlar de forma remota un cuerpo biológico con apariencia y genética de la especie nativa. Pronto se encontrará con la encrucijada entre seguir las órdenes de sus superiores o defender al mundo que le ha acogido y siente como suyo.",
+   "presupuesto": 237000000,
+   "taquilla": 2923706026,
+   "direccion": [
+    "James Cameron",
+    "Mauro Fiore"
+   ],
+   "reparto": [
+    "Sam Worthington",
+    "Zoe Saldaña",
+    "Sigourney Weaver",
+    "Stephen Lang",
+    "Michelle Rodríguez",
+    "Giovanni Ribisi",
+    "Joel David Moore",
+    "CCH Pounder"
+   ],
+   "fondos": [
+    [
+     "/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+     3840,
+     44
+    ],
+    [
+     "/Yc9q6QuWrMp9nuDm5R8ExNqbEq.jpg",
+     3840,
+     26
+    ],
+    [
+     "/8I37NtDffNV7AZlDa7uDvvqhovU.jpg",
+     2560,
+     19
+    ],
+    [
+     "/jlQJDD0L5ZojjlS0KYnApdO0n19.jpg",
+     1920,
+     16
+    ],
+    [
+     "/o0s4XsEDfDlvit5pDRKjzXR4pp2.jpg",
+     3840,
+     15
+    ],
+    [
+     "/chauy3iJaZtrMbTr72rgNmOZwo3.jpg",
+     1920,
+     15
+    ],
+    [
+     "/AmHOQ7rpHwiaUMRjKXztnauSJb7.jpg",
+     1920,
+     14
+    ],
+    [
+     "/7JNzw1tSZZEgsBw6lu0VfO2X2Ef.jpg",
+     3840,
+     12
+    ],
+    [
+     "/xMMrBziwJqrgjerqpNeQvwuwiUp.jpg",
+     3840,
+     8
+    ],
+    [
+     "/r8z2HRNFag56tGvaXBxEg6EgwoY.jpg",
+     1920,
+     7
+    ],
+    [
+     "/2YLOjUiczXEgVZFDSIeH3iWB3Ub.jpg",
+     1920,
+     7
+    ],
+    [
+     "/usXjm3T1iOUl4CZ3mCnFlWR8bi9.jpg",
+     3840,
+     7
+    ],
+    [
+     "/ruziOM4OlILvyrOdChvvFqy4Ggw.jpg",
+     1280,
+     5
+    ],
+    [
+     "/qCv5kKfYRAofZGxYCPWlIuE6jP5.jpg",
+     3840,
+     4
+    ],
+    [
+     "/eD1C60oJXvA5uYVBx3k6lq2RMve.jpg",
+     3840,
+     4
+    ],
+    [
+     "/7fIiB5ARRZdge8HaaPasALEIp2p.jpg",
+     3840,
+     4
+    ],
+    [
+     "/3BhYo9HUBlQ5XY3unbuqc2HaeYn.jpg",
+     3840,
+     4
+    ],
+    [
+     "/rOxGl2QJBRPUpfLGfwn7gxohU16.jpg",
+     3840,
+     3
+    ],
+    [
+     "/1szuVwgtlzo83LHF0kEEYmBluFR.jpg",
+     3840,
+     3
+    ],
+    [
+     "/vleYRzYlnT61icJyaBFHV86m9pR.jpg",
+     3840,
+     3
+    ],
+    [
+     "/tvaFREoQ7ssrPcwfz7Xbj2A7B2t.jpg",
+     3840,
+     3
+    ],
+    [
+     "/yvgZcsjoPOEa1Zi2QmflHN7vWC1.jpg",
+     1920,
+     3
+    ],
+    [
+     "/9aOHPhg7ezyOoXQiMyg5lUD0OBA.jpg",
+     1920,
+     3
+    ],
+    [
+     "/uvI7pMTzKrn2N783B00JTArKo7U.jpg",
+     3840,
+     3
+    ],
+    [
+     "/nTQX4UL6DK59gxgWYgCWiENSxoD.jpg",
+     3840,
+     3
+    ],
+    [
+     "/iZvSazhTTS3VpYKMxLRcXovdzS6.jpg",
+     3840,
+     3
+    ],
+    [
+     "/c2OmCBARLIk2rsN8OTqyd5eXIxN.jpg",
+     3840,
+     3
+    ],
+    [
+     "/bDKhGOBGBh2oxcS2ZG5URAUdA7P.jpg",
+     3840,
+     3
+    ],
+    [
+     "/njIrxDJ9qvndx5weMFb6eCX6uLV.jpg",
+     3840,
+     3
+    ],
+    [
+     "/jVOFaJx0TecMlGHzbAc9sHDgOXg.jpg",
+     3840,
+     2
+    ],
+    [
+     "/brYHUMl6o2VxJfyH9MWPziGzoQW.jpg",
+     1920,
+     2
+    ],
+    [
+     "/55XziVCAYLOF0hAkpB01FtUF8fq.jpg",
+     1920,
+     2
+    ],
+    [
+     "/3AOjItDNXMdnwyz5WTKUMSHWt1e.jpg",
+     1920,
+     2
+    ],
+    [
+     "/eDwzMSFGjwlwtLDCNJSJ7MAW7nr.jpg",
+     3840,
+     2
+    ],
+    [
+     "/8oouyeJMRBwErWae7e0vgVECC8u.jpg",
+     3840,
+     2
+    ],
+    [
+     "/rduMryHhWbrnzwJB7WyCJEMAwe9.jpg",
+     3840,
+     2
+    ]
+   ]
+  },
+  "titanic": {
+   "tmdb": 597,
+   "titulo": "Titanic",
+   "original": "Titanic",
+   "fecha": "1997-12-18",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "16",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1998-01-08T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "25th Anniversary re-release",
+       "release_date": "2023-02-10T00:00:00.000Z",
+       "type": 2
+      }
+     ]
+    }
+   ],
+   "min": 194,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "sinopsis": "Jack, un joven artista de origen humilde, y Rose, una muchacha de clase alta atrapada en un compromiso que no desea, se conocen durante la travesía inaugural del Titanic, el transatlántico más lujoso de su época. A pesar de las diferencias sociales que los separan, entre ambos surge una intensa historia de amor que cambiará sus vidas para siempre. Sin embargo, su felicidad se verá truncada cuando el barco choque contra un iceberg y comience a hundirse en las gélidas aguas del Atlántico. En medio del caos y la desesperación, Jack y Rose deberán luchar por sobrevivir mientras descubren el verdadero significado del amor, el sacrificio y la esperanza.",
+   "presupuesto": 200000000,
+   "taquilla": 2264162353,
+   "direccion": [
+    "Russell Carpenter",
+    "James Cameron"
+   ],
+   "reparto": [
+    "Leonardo DiCaprio",
+    "Kate Winslet",
+    "Billy Zane",
+    "Kathy Bates",
+    "Frances Fisher",
+    "Gloria Stuart",
+    "Bill Paxton",
+    "Bernard Hill"
+   ],
+   "fondos": [
+    [
+     "/rzdPqYx7Um4FUZeD8wpXqjAUcEm.jpg",
+     3000,
+     47
+    ],
+    [
+     "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+     3840,
+     24
+    ],
+    [
+     "/AjoaBmNAmEPkAcQyhOk08u0mCcu.jpg",
+     2880,
+     22
+    ],
+    [
+     "/tupgjqhWx5oieQrdyesO3aclUX9.jpg",
+     3840,
+     21
+    ],
+    [
+     "/xnHVX37XZEp33hhCbYlQFq7ux1J.jpg",
+     3840,
+     20
+    ],
+    [
+     "/wOFY2xA3D3VHi3G6DPtrXXhPrqQ.jpg",
+     3840,
+     16
+    ],
+    [
+     "/sDH1LkdFOkQmTJaF1sIIniQyFOk.jpg",
+     3840,
+     15
+    ],
+    [
+     "/4eylxg940ocgdkHjab2Tm8jv2hb.jpg",
+     1920,
+     12
+    ],
+    [
+     "/xXCuto8YVp5RFqBJ7yKmVmLOWpF.jpg",
+     3840,
+     10
+    ],
+    [
+     "/4MS3PY7syZUULFGlujYeqQqnIoG.jpg",
+     1920,
+     8
+    ],
+    [
+     "/qBChUbS8ksbJoPTfZpogsnxG5tY.jpg",
+     2160,
+     8
+    ],
+    [
+     "/q0UPmP4m7BpzxdcoYWCrJRoD8bj.jpg",
+     1920,
+     5
+    ],
+    [
+     "/2Fv2OILXyZVGirfXdKhZA8mYYyv.jpg",
+     1920,
+     4
+    ],
+    [
+     "/6MUf1aCivr1xggIYpnxPjCpU8Qr.jpg",
+     3840,
+     4
+    ],
+    [
+     "/yQjSl8rhFmNBATEU0MYb6c5jWiL.jpg",
+     3840,
+     4
+    ],
+    [
+     "/f6O9huB8uo26gWyvCn2HSKXaX8t.jpg",
+     3840,
+     4
+    ],
+    [
+     "/krKERj8uimICVAWJEDfaq8RGzRN.jpg",
+     3840,
+     4
+    ],
+    [
+     "/e5mBN38IyHa3DR0MsHjhG1biG15.jpg",
+     3840,
+     4
+    ],
+    [
+     "/f7uiYhM92k2qttFhg7qHZgv1Wva.jpg",
+     3840,
+     4
+    ],
+    [
+     "/7u7maCjEvSlRks5aO5ynOHjeCkk.jpg",
+     1920,
+     4
+    ],
+    [
+     "/thO5hqnkDGixr3LotVexKOKHyfk.jpg",
+     3840,
+     4
+    ],
+    [
+     "/p60lgELmYhsmGdxCQtAdzOAp1jl.jpg",
+     2048,
+     4
+    ],
+    [
+     "/tHfvDajjVAfJvXnRdBN1Qsr3JRW.jpg",
+     3840,
+     3
+    ],
+    [
+     "/9tQEj7j6JDugWqDGvlDkn6Ce5cI.jpg",
+     3840,
+     3
+    ],
+    [
+     "/srkKuhjFwAUqbBAw3unCeYZFxKc.jpg",
+     3840,
+     3
+    ],
+    [
+     "/gDwaFvEtB88flWSCfcELONnNvE5.jpg",
+     3840,
+     3
+    ],
+    [
+     "/uaK5o05LC37nPxJccitp02Mi5rp.jpg",
+     3840,
+     3
+    ],
+    [
+     "/do7Eg5QvQJkiACLXdEMTGnCpCgg.jpg",
+     3840,
+     3
+    ],
+    [
+     "/86whU1jJLXDXeGwT8ENPXyKmplM.jpg",
+     2894,
+     3
+    ],
+    [
+     "/3fHnBQAMfZ9FGfZFpzmbdvgH1ul.jpg",
+     1920,
+     3
+    ],
+    [
+     "/3YtiuwMZsr79SRClEA4hRude0iG.jpg",
+     1920,
+     3
+    ],
+    [
+     "/q2V8wqusCIfCkbzFCBMYliySmls.jpg",
+     3000,
+     3
+    ],
+    [
+     "/okc9M6whMEElmN9lZOxZOLJlnFj.jpg",
+     3840,
+     3
+    ],
+    [
+     "/uGQzVsNLkdQntGbRjICHiStbvDR.jpg",
+     3840,
+     3
+    ],
+    [
+     "/egD4GWXpwISNCapzttHoXYtsloL.jpg",
+     1920,
+     3
+    ],
+    [
+     "/iNPXPAEfdaVlf1NU0W0ec5716UE.jpg",
+     1920,
+     2
+    ]
+   ]
+  },
+  "marshall": {
+   "tmdb": 31936,
+   "titulo": "¡Bienvenido, Mister Marshall!",
+   "original": "¡Bienvenido, Mister Marshall!",
+   "fecha": "1953-04-04",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "A",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1953-04-04T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 95,
+   "temporadas": [],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Años 50. Villar del Río es un pequeño y tranquilo pueblo en el que nunca pasa nada. Sin embargo, el mismo día en que llegan la cantante folclórica Carmen Vargas y su representante, se recibe la noticia de la inminente visita de un comité del Plan Marshall (proyecto económico americano para la reconstrucción de Europa). La novedad provoca un gran revuelo entre la gente, y el bonachón alcalde del pueblo (Pepe Isbert) propone a los vecinos que se disfracen al más puro estilo andaluz para causar buena impresión a los americanos que vienen a repartir dinero.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Luis García Berlanga",
+    "Manuel Berenguer"
+   ],
+   "reparto": [
+    "José Isbert",
+    "Manolo Morán",
+    "Lolita Sevilla",
+    "Alberto Romea",
+    "Elvira Quintillá",
+    "Luis Pérez de León",
+    "Félix Fernández",
+    "Nicolás D. Perchicot"
+   ],
+   "fondos": [
+    [
+     "/ccW55iIsh8gTN8fRkv0rIkuu46B.jpg",
+     1280,
+     0
+    ],
+    [
+     "/YWDvGbn8VuA1s9XI90NjudkBEE.jpg",
+     2800,
+     0
+    ],
+    [
+     "/f7u6nzBdZBXJi4qXVHlhOTyW7Ll.jpg",
+     2800,
+     0
+    ],
+    [
+     "/rHtUGIHKSERZeytrwwUo8b3gA7E.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "placido": {
+   "tmdb": 51317,
+   "titulo": "Plácido",
+   "original": "Plácido",
+   "fecha": "1962-06-27",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Barcelona",
+       "release_date": "1961-10-20T00:00:00.000Z",
+       "type": 1
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "Madrid",
+       "release_date": "1961-11-13T00:00:00.000Z",
+       "type": 1
+      }
+     ]
+    }
+   ],
+   "min": 84,
+   "temporadas": [],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "En una pequeña ciudad española, durante las fiestas de Navidad, un grupo de ricas ancianas organizan un evento peculiar que consiste en invitar a una persona sin hogar a sentarse a cenar en su abundante mesa. Plácido, un humilde trabajador, es contratado por las organizadoras para participar en una cabalgata con su motocarro, un encargo aparentemente simple que, sin embargo, no le será fácil cumplir.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Luis García Berlanga",
+    "Francisco Sempere"
+   ],
+   "reparto": [
+    "Cassen",
+    "José Luis López Vázquez",
+    "Elvira Quintillá",
+    "Manuel Alexandre",
+    "Mario Bustos",
+    "María Francés",
+    "Carmen Yepes",
+    "Jesús Puche"
+   ],
+   "fondos": [
+    [
+     "/txL0KJhlfEd9n43yOxCFG0uxfxT.jpg",
+     1920,
+     2
+    ],
+    [
+     "/tmqRK8UblrJ24nkItT9uWXrc6do.jpg",
+     1920,
+     2
+    ],
+    [
+     "/oZNevLcjER0NVhaAxfzLpWijti6.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "verdugo": {
+   "tmdb": 4498,
+   "titulo": "El verdugo",
+   "original": "El verdugo",
+   "fecha": "1963-08-31",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1964-02-17T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 90,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "sinopsis": "José Luis, empleado en una funeraria, está pensando en emigrar a Alemania para convertirse en un buen mecánico. Enamorado de Carmen, hija de Amadeo, un «administrador de justicia» que parece tener soluciones para todo, será sorprendido con ella en la intimidad, por lo que se ven obligados a casarse. Ante la acuciante falta de medios económicos y la necesidad de buscar un piso para fundar el nuevo hogar, Amadeo, que está a punto de jubilarse, convence a José Luis para que solicite la plaza de verdugo que va a dejar vacante, y con la que tendrá derecho a una vivienda. Basta con que José Luis herede la profesión de su suegro. Esa es la única condición que pone el Patronato de la Vivienda. Presionado por la familia, José Luis acepta y, convencido de que jamás ejercerá, se hace verdugo.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Tonino Delli Colli",
+    "Luis García Berlanga"
+   ],
+   "reparto": [
+    "Nino Manfredi",
+    "Emma Penella",
+    "José Isbert",
+    "José Luis López Vázquez",
+    "Ángel Álvarez",
+    "Guido Alberti",
+    "Julia Caba Alba",
+    "María Luisa Ponte"
+   ],
+   "fondos": [
+    [
+     "/2Pr7CpHan1PUvXafEjczAimZqP2.jpg",
+     1920,
+     1
+    ],
+    [
+     "/cbocducCXkXT1mA8VNCW5BR56Ki.jpg",
+     1600,
+     0
+    ],
+    [
+     "/Wik0pu1uP5ldWhjPZv10YO4dNw.jpg",
+     1600,
+     0
+    ],
+    [
+     "/t8Ejooo83GZl8WQEGtVXFI8bZFD.jpg",
+     2494,
+     0
+    ],
+    [
+     "/eUeS0vGbpJ6fvlkzzTleFm5Qvfv.jpg",
+     3484,
+     0
+    ],
+    [
+     "/ia7hEibhppXmaFoZ1Z6b21iZAzp.jpg",
+     2379,
+     0
+    ]
+   ]
+  },
+  "escopeta": {
+   "tmdb": 116312,
+   "titulo": "La escopeta nacional",
+   "original": "La escopeta nacional",
+   "fecha": "1978-09-14",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "18",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "1978-09-14T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 87,
+   "temporadas": [],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Un fabricante catalán de porteros electrónicos viaja a Madrid, acompañado de su amante, para asistir a una cacería que él mismo ha organizado. Lo que pretende es relacionarse con gente de la alta sociedad para promocionar su negocio. En la finca del marqués de Leguineche conoce a diversos personajes y vive las situaciones más absurdas y disparatadas.",
+   "presupuesto": 0,
+   "taquilla": 1622164,
+   "direccion": [
+    "Luis García Berlanga",
+    "Carlos Suárez"
+   ],
+   "reparto": [
+    "José «Saza» Sazatornil",
+    "Luis Escobar",
+    "José Luis López Vázquez",
+    "Antonio Ferrandis",
+    "Agustín González",
+    "Mónica Randall",
+    "Laly Soldevila",
+    "Andrés Mejuto"
+   ],
+   "fondos": [
+    [
+     "/b0F0k58AQmsqroqjBHQLFXhf00Y.jpg",
+     1280,
+     0
+    ]
+   ]
+  },
+  "vaquilla": {
+   "tmdb": 71799,
+   "titulo": "La vaquilla",
+   "original": "La vaquilla",
+   "fecha": "1985-03-06",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "12",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "1985-03-06T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 122,
+   "temporadas": [],
+   "generos": [
+    "Comedia",
+    "Bélica"
+   ],
+   "sinopsis": "Guerra Civil Española (1936-1939). En el frente, un grupo de soldados se limita a escribir cartas o a dormitar. Pero la tranquilidad se rompe cuando un altavoz de la Zona Nacional anuncia que, con motivo de la Virgen de Agosto, se va a celebrar en un pueblo cercano una corrida. Cinco combatientes de la Zona Republicana deciden robar la vaquilla para arruinarle la fiesta al enemigo y conseguir la comida que necesitan.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Luis García Berlanga",
+    "Carlos Suárez"
+   ],
+   "reparto": [
+    "Alfredo Landa",
+    "Guillermo Montesinos",
+    "Santiago Ramos",
+    "Juanjo Puigcorbé",
+    "José Sacristán",
+    "Carles Velat",
+    "Eduardo Calvo",
+    "Violeta Cela"
+   ],
+   "fondos": [
+    [
+     "/pm3l0g98hEyEJEEPJyNre905EPm.jpg",
+     1920,
+     0
+    ],
+    [
+     "/jUyrJNcWNcTe9jMMYmZjjUIvV0X.jpg",
+     1280,
+     0
+    ],
+    [
+     "/ks2vvUUtM1f7a10uvSjUbamkxOt.jpg",
+     1280,
+     0
+    ],
+    [
+     "/uYk6v8knVzmy0FELDflGSZJ6QUg.jpg",
+     1920,
+     0
+    ],
+    [
+     "/14AIVd8HLYckSCCKpNclVA74FAS.jpg",
+     1920,
+     0
+    ]
+   ]
+  }
+ },
+ "tendencias": {
+  "movie": [
+   [
+    "Vengadores: Doomsday",
+    1003596
+   ],
+   [
+    "Dune: Parte tres",
+    1170608
+   ],
+   [
+    "Los juegos del hambre: Amanecer en la cosecha",
+    1300968
+   ],
+   [
+    "Spider-Man: Brand New Day",
+    969681
+   ],
+   [
+    "Digger",
+    1248832
+   ],
+   [
+    "Licantropo",
+    1421903
+   ],
+   [
+    "La Odisea",
+    1368337
+   ],
+   [
+    "Scrooge y los fantasmas de la Navidad",
+    1567605
+   ],
+   [
+    "Obsession",
+    1339713
+   ],
+   [
+    "Jumanji: Mundo abierto",
+    1260649
+   ],
+   [
+    "Ahora los suegros son ellos",
+    1400336
+   ],
+   [
+    "Wildwood: El Bosque Salvaje",
+    791523
+   ],
+   [
+    "Club Kid",
+    1585239
+   ],
+   [
+    "Ray Gunn",
+    940009
+   ],
+   [
+    "Clayface",
+    1400940
+   ],
+   [
+    "Las nuevas desventuras de Cliff Booth",
+    1457866
+   ],
+   [
+    "Soldado fantasma",
+    1562642
+   ],
+   [
+    "Resident Evil",
+    1423191
+   ],
+   [
+    "Primetime",
+    1375441
+   ],
+   [
+    "Proyecto Salvación",
+    687163
+   ]
+  ],
+  "tv": [
+   [
+    "Harry Potter",
+    224377
+   ],
+   [
+    "El gemelo",
+    249037
+   ],
+   [
+    "Dexter: Resurrección",
+    259909
+   ],
+   [
+    "The Day",
+    339650
+   ],
+   [
+    "Monogatari",
+    46195
+   ],
+   [
+    "Frisco King",
+    296244
+   ],
+   [
+    "Vivimos en Nanjing",
+    290897
+   ],
+   [
+    "Ahsoka",
+    114461
+   ],
+   [
+    "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+    336994
+   ],
+   [
+    "ゾンビのあふれた世界で俺だけが襲われない",
+    245198
+   ],
+   [
+    "Black Snow",
+    210178
+   ],
+   [
+    "すだちの魔王城",
+    337733
+   ],
+   [
+    "Yellowjackets",
+    117488
+   ],
+   [
+    "Hamal",
+    337982
+   ],
+   [
+    "Animal",
+    243200
+   ],
+   [
+    "Cómo perderlo todo",
+    345598
+   ],
+   [
+    "The Pitt",
+    250307
+   ],
+   [
+    "Los Simpson",
+    456
+   ],
+   [
+    "Emily en París",
+    82596
+   ],
+   [
+    "Mark Rober Experimental",
+    344580
+   ]
+  ]
+ }
+}
