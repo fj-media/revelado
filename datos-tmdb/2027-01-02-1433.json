@@ -1,0 +1,220 @@
+{
+ "titulos": {
+  "singluten2": {
+   "tmdb": 293756,
+   "titulo": "Sin gluten",
+   "original": "Sin gluten",
+   "fecha": "2025-10-08",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     8,
+     "2025-10-08"
+    ],
+    [
+     "Temporada 2",
+     8,
+     "2027-01-02"
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Ricardo, socio de un prestigioso restaurante que acaba de recibir una estrella Michelin, es despedido por su crisis personal, marcada por un alcoholismo galopante. Sin otra opción, empieza a ejercer de profesor en la vieja escuela de cocina donde se formó.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Araceli Álvarez de Sotomayor",
+    "Javier Aguayo",
+    "Germán Aparicio"
+   ],
+   "reparto": [
+    "Diego Martín",
+    "Adam Jezierski",
+    "Alicia Rubio",
+    "Iñaki Ardanaz",
+    "Teresa Cuesta",
+    "Antonio Resines",
+    "Paula Muriana",
+    "Najwa Khliwa"
+   ],
+   "fondos": [],
+   "episodios": [
+    {
+     "ep": 1,
+     "titulo": "Episodio 1",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 2,
+     "titulo": "Episodio 2",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 3,
+     "titulo": "Episodio 3",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 4,
+     "titulo": "Episodio 4",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 5,
+     "titulo": "Episodio 5",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 6,
+     "titulo": "Episodio 6",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 7,
+     "titulo": "Episodio 7",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    },
+    {
+     "ep": 8,
+     "titulo": "Episodio 8",
+     "fecha": null,
+     "min": null,
+     "stills": []
+    }
+   ]
+  },
+  "singluten1": {
+   "tmdb": 293756,
+   "titulo": "Sin gluten",
+   "original": "Sin gluten",
+   "fecha": "2025-10-08",
+   "es": [],
+   "min": null,
+   "temporadas": [
+    [
+     "Temporada 1",
+     8,
+     "2025-10-08"
+    ],
+    [
+     "Temporada 2",
+     8,
+     "2027-01-02"
+    ]
+   ],
+   "generos": [
+    "Comedia"
+   ],
+   "sinopsis": "Ricardo, socio de un prestigioso restaurante que acaba de recibir una estrella Michelin, es despedido por su crisis personal, marcada por un alcoholismo galopante. Sin otra opción, empieza a ejercer de profesor en la vieja escuela de cocina donde se formó.",
+   "presupuesto": null,
+   "taquilla": null,
+   "direccion": [
+    "Araceli Álvarez de Sotomayor",
+    "Javier Aguayo",
+    "Germán Aparicio"
+   ],
+   "reparto": [
+    "Diego Martín",
+    "Adam Jezierski",
+    "Alicia Rubio",
+    "Iñaki Ardanaz",
+    "Teresa Cuesta",
+    "Antonio Resines",
+    "Paula Muriana",
+    "Najwa Khliwa"
+   ],
+   "fondos": [],
+   "episodios": [
+    {
+     "ep": 1,
+     "titulo": "Magret de pato con setas",
+     "fecha": "2025-10-08",
+     "min": 55,
+     "stills": [
+      "/tJAT8YOL4fQpbmE5Dan0UjoUXRf.jpg"
+     ]
+    },
+    {
+     "ep": 2,
+     "titulo": "Arroz \"Mar y Montaña\" con sepia, secreto ibérico y piparras",
+     "fecha": "2025-10-08",
+     "min": 52,
+     "stills": [
+      "/74XzoqIGOD7WN4N0y0iCoeVWBYS.jpg"
+     ]
+    },
+    {
+     "ep": 3,
+     "titulo": "Sopa de sobre holandesa",
+     "fecha": "2025-10-15",
+     "min": 52,
+     "stills": [
+      "/6WrOD60P2dnXK8rDngtUoyp1K7i.jpg"
+     ]
+    },
+    {
+     "ep": 4,
+     "titulo": "Bacalao en daditos con vichyssoise",
+     "fecha": "2025-10-15",
+     "min": 52,
+     "stills": [
+      "/uj8S9V23Uy5MKjqbuBQkvGsczbf.jpg"
+     ]
+    },
+    {
+     "ep": 5,
+     "titulo": "Gazpacho de remolacha caliente",
+     "fecha": "2025-10-22",
+     "min": 51,
+     "stills": [
+      "/mnM2QxuSsIgcuzxJCEpbmRVCqVH.jpg"
+     ]
+    },
+    {
+     "ep": 6,
+     "titulo": "Pipirrana de pulpo",
+     "fecha": "2025-10-22",
+     "min": 53,
+     "stills": [
+      "/gr3NipuiJ1tf4pte5AzvsAwefzg.jpg"
+     ]
+    },
+    {
+     "ep": 7,
+     "titulo": "Carpaccio de gambas con mango",
+     "fecha": "2025-10-29",
+     "min": 51,
+     "stills": [
+      "/7hIDb3o2Vz4IQQmv2egCYOmKHE1.jpg"
+     ]
+    },
+    {
+     "ep": 8,
+     "titulo": "Sashimi de salmón con alcaparras gluten free",
+     "fecha": "2025-10-29",
+     "min": 60,
+     "stills": [
+      "/xJqYG3GZ4LT8XTzH2Az1Hu2xLEi.jpg"
+     ]
+    }
+   ]
+  }
+ }
+}
