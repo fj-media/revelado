@@ -1,0 +1,677 @@
+{
+ "titulos": {
+  "dodeskaden": {
+   "tmdb": 33205,
+   "titulo": "Dodeskaden",
+   "original": "どですかでん",
+   "fecha": "1970-10-31",
+   "es": [],
+   "min": 140,
+   "temporadas": [],
+   "generos": [
+    "Drama"
+   ],
+   "sinopsis": "Por momentos trágico y trascendente, la película de Akira Kurosawa sigue la vida cotidiana de un grupo de personas que apenas se arrastran en un barrio pobre en las afueras de Tokio. Sin embargo, por desesperadas que sean sus circunstancias, cada uno de ellos, el padre y el hijo sin hogar imaginando la casa de sus sueños; la joven maltratada por su tío; el niño que se imagina a sí mismo como conductor de un tranvía, encuentra razones para continuar. El inolvidable Dodes’ka-den se hizo en un momento tumultuoso en la vida de Kurosawa. Y todas sus esperanzas, miedos y pasión artística se muestran fervientemente en esta, su primera película en color gloriosamente filmada.",
+   "presupuesto": 0,
+   "taquilla": 0,
+   "direccion": [
+    "Akira Kurosawa",
+    "斎藤孝雄"
+   ],
+   "reparto": [
+    "頭師佳孝",
+    "菅井きん",
+    "Toshiyuki Tonomura",
+    "三波伸介",
+    "楠侑子",
+    "伴淳三郎",
+    "丹下キヨ子",
+    "日野道夫"
+   ],
+   "fondos": [
+    [
+     "/6CsuEnJUbrHb2xVLgkB4zxb1Kta.jpg",
+     1280,
+     0
+    ],
+    [
+     "/fEiJFStTFHT0LLWV4qf280juXux.jpg",
+     1468,
+     0
+    ],
+    [
+     "/zPCecGmtnMkyqnUOwFlPaEzycg8.jpg",
+     1468,
+     0
+    ],
+    [
+     "/nhF0hekUKZSTiBdkHmV2W8mfV3K.jpg",
+     1468,
+     0
+    ],
+    [
+     "/j1R15gyq7G52t8QvRiWYCNzXb7o.jpg",
+     1468,
+     0
+    ],
+    [
+     "/vpjavQ4wrHgOQuDKOyu62KFIKED.jpg",
+     1468,
+     0
+    ],
+    [
+     "/pJSpUieLRuiNxlZ984AzY2VsgyN.jpg",
+     2048,
+     0
+    ],
+    [
+     "/3kDRczW4XRXFcGJw0tlXedCyT0u.jpg",
+     2048,
+     0
+    ],
+    [
+     "/6fiYxU7x4rwoTWCDomzcPiiDdfG.jpg",
+     1960,
+     0
+    ],
+    [
+     "/oNZ2c6LzoQ0ISgqwOm7STHDCgeb.jpg",
+     1920,
+     0
+    ]
+   ]
+  },
+  "dersu": {
+   "tmdb": 9764,
+   "titulo": "Dersu Uzala (El cazador)",
+   "original": "Дерсу Узала",
+   "fecha": "1975-08-02",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "1976-10-28T00:00:00.000Z",
+       "type": 3
+      },
+      {
+       "certification": "",
+       "descriptors": [],
+       "iso_639_1": "",
+       "note": "",
+       "release_date": "2020-07-10T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 144,
+   "temporadas": [],
+   "generos": [
+    "Aventura",
+    "Drama"
+   ],
+   "sinopsis": "Un explorador del ejército conoce a un hombre de la tribu Goldi en los bosques no mapeados de Rusia. Con el tiempo, se crea un vínculo duradero entre los dos hombres: uno civilizado en el sentido usual, y el otro que tiene por hogar los bosques glaciares de Siberia.",
+   "presupuesto": 4000000,
+   "taquilla": 0,
+   "direccion": [
+    "Akira Kurosawa",
+    "Фёдор Добронравов",
+    "Юрий Гантман",
+    "中井朝一"
+   ],
+   "reparto": [
+    "Юрий Соломин",
+    "Максим Мунзук",
+    "Михаил Бычков",
+    "B. Khorulev",
+    "Vladimir Kremena",
+    "Александр Пятков",
+    "Svetlana Danilchenko",
+    "Dmitri Korshikov"
+   ],
+   "fondos": [
+    [
+     "/gLA1cUHcGGDO8pXYxhSljLId5wq.jpg",
+     1920,
+     2
+    ],
+    [
+     "/oAmI2VY7Ua5qtQqXeyA3vrbyRa3.jpg",
+     1849,
+     2
+    ],
+    [
+     "/hEBqj3w1SwczGx3ammeKawQl2QY.jpg",
+     2889,
+     2
+    ],
+    [
+     "/33hRze5MIFzwV2MR3kF5QzPkgjR.jpg",
+     1920,
+     1
+    ],
+    [
+     "/7byBh4ZuZxsvRnSrcvlFqwHebna.jpg",
+     2400,
+     1
+    ],
+    [
+     "/vrBsaUcM47sipB3DV5fMQ2iVQH3.jpg",
+     1920,
+     1
+    ],
+    [
+     "/hf1qqWdIBTsMKgI6VvFWLQRUllE.jpg",
+     3840,
+     1
+    ],
+    [
+     "/4Gfa3tGyC4u6Nz6czjZ1oP9EKVN.jpg",
+     1808,
+     1
+    ],
+    [
+     "/96dCoyA6lF6p9ZjsEOmHaY2vr3f.jpg",
+     2172,
+     1
+    ],
+    [
+     "/9C3QKFKToQ19ui1tx6zmbDtaodD.jpg",
+     1451,
+     0
+    ],
+    [
+     "/eDVFArKKP5NRjkLPhcAOB2BAOX2.jpg",
+     1451,
+     0
+    ],
+    [
+     "/nE2hgDAQv3b3oxJQpjqoO8zsW34.jpg",
+     1451,
+     0
+    ],
+    [
+     "/yQmCJhYYvX9kGvLKvaGR9hNjG2c.jpg",
+     1920,
+     0
+    ],
+    [
+     "/tFv81wCTLXDGx0osqJ6Koc4YBHc.jpg",
+     2144,
+     0
+    ],
+    [
+     "/Asru9wVgyVfteyj5BrhBrLtS9bF.jpg",
+     2188,
+     0
+    ],
+    [
+     "/A2Mxe4o9thdybk5CeBne1EfMPeh.jpg",
+     2216,
+     0
+    ],
+    [
+     "/t7aSYpGQ6VnxlLHulrg83QNkAbe.jpg",
+     2160,
+     0
+    ],
+    [
+     "/85Uk4jVmqoyy3y0nLYXPGe80YIl.jpg",
+     2120,
+     0
+    ],
+    [
+     "/c1riV9NYpBaswJqdJPO2kxHeQjM.jpg",
+     2468,
+     0
+    ],
+    [
+     "/fgMJHn6jf1gU2lQbEFM4FpVQCMb.jpg",
+     2156,
+     0
+    ],
+    [
+     "/5nC1KOZ7yBDGwpPO84jMVPrBvk0.jpg",
+     2168,
+     0
+    ],
+    [
+     "/rizFEBr6VATp1tF9GoeVX2woC8r.jpg",
+     2168,
+     0
+    ]
+   ]
+  },
+  "kagemusha": {
+   "tmdb": 11953,
+   "titulo": "Kagemusha, la sombra del guerrero",
+   "original": "影武者",
+   "fecha": "1980-04-26",
+   "es": [],
+   "min": 160,
+   "temporadas": [],
+   "generos": [
+    "Acción",
+    "Drama",
+    "Historia",
+    "Bélica"
+   ],
+   "sinopsis": "El poderoso Daimyō Takeda Shingen ha alcanzado tanta fama como el lema escrito en sus estandartes de guerra: \"Rápido como el viento, sereno como el bosque, fiero como el fuego, inmóvil como la montaña\". Mientras yace agonizante por las heridas sufridas en el combate, Shingen ordena a sus guerreros que encuentren un doble o sosias que le sustituya, para mantener su inminente muerte en secreto e impedir que sus enemigos (Oda Nobunaga y Tokugawa Ieyasu) aprovechen la circunstancia para atacar. El kagemusha (la sombra del guerrero) elegido por el Clan Takeda es un pequeño delincuente (Tatsuya Nakadai) que debe hacerse pasar por un gran líder y erigirse en comandante de una gran alianza de 25.000 samuráis.",
+   "presupuesto": 6000000,
+   "taquilla": 4000000,
+   "direccion": [
+    "Akira Kurosawa",
+    "斎藤孝雄",
+    "上田正治"
+   ],
+   "reparto": [
+    "Tatsuya Nakadai",
+    "山崎努",
+    "萩原健一",
+    "Jinpachi Nezu",
+    "Hideji Ōtaki",
+    "隆大介",
+    "油井昌由樹",
+    "Kaori Momoi"
+   ],
+   "fondos": [
+    [
+     "/lkivVsolS6RPCuy8wgHvixGRJcE.jpg",
+     1920,
+     4
+    ],
+    [
+     "/yQ6cX3vLG7vEiRrW38rwfwv7aiw.jpg",
+     1280,
+     3
+    ],
+    [
+     "/8QUXaqEnCL6PwPAzO95EQ3Z3FO7.jpg",
+     1600,
+     3
+    ],
+    [
+     "/A6uHDR2dT7i56EBZLSk1ooWUgee.jpg",
+     1500,
+     2
+    ],
+    [
+     "/fFSsT7MzNG6FWsawPasWcE3vr7i.jpg",
+     2866,
+     2
+    ],
+    [
+     "/ovAUxtrvgAxfIYmCjrWtlFqk7A.jpg",
+     1600,
+     2
+    ],
+    [
+     "/7qsKE8GsgjreeQ2mTLd5oKZ7Tbf.jpg",
+     1920,
+     1
+    ],
+    [
+     "/riOWPLe9hVZTHCwS3FcfS58eYwV.jpg",
+     1600,
+     1
+    ],
+    [
+     "/2ZyNE529NZjGQnexww74uOtyNXY.jpg",
+     1920,
+     1
+    ],
+    [
+     "/gNkRKkqqlOj06dDcQyHLbI1h107.jpg",
+     1920,
+     0
+    ],
+    [
+     "/foVbqCoar4qR8mtF5AojWfOzCgO.jpg",
+     1600,
+     0
+    ],
+    [
+     "/eYwwyGkTptpj7BFFgGoLYg5OYg6.jpg",
+     1280,
+     0
+    ],
+    [
+     "/nysbaOaDxfaN0Ex97zo6PmU8Czq.jpg",
+     1280,
+     0
+    ],
+    [
+     "/bgzqYAXUQLiVi7e1vUAPWYXpFaP.jpg",
+     1600,
+     0
+    ],
+    [
+     "/aApgoPJfTMJ84cqsNHboa2UD2NF.jpg",
+     1843,
+     0
+    ],
+    [
+     "/9MALSAJ0j0PzpxE5iNhZd7KxaEy.jpg",
+     1844,
+     0
+    ],
+    [
+     "/fqK1rjXJBe6Cm2smwVLwqAuqeJ4.jpg",
+     1844,
+     0
+    ],
+    [
+     "/nr14VXufR0NmtViTau4w8YCIpd0.jpg",
+     1844,
+     0
+    ],
+    [
+     "/2MY7hQVkoJI9GDCzNkBtNsztUYH.jpg",
+     1844,
+     0
+    ],
+    [
+     "/mVLFYtTJk4QaM1vzTel18sFMlCw.jpg",
+     1844,
+     0
+    ],
+    [
+     "/f4xTUR92Ii9aZrdyVgRYVvbvl9g.jpg",
+     3840,
+     0
+    ],
+    [
+     "/mHVtULXtMF743vvRRcbSZLeiOi6.jpg",
+     3840,
+     0
+    ],
+    [
+     "/wVigJ9L2AJ0nELX7sq9iXkSGlAW.jpg",
+     3840,
+     0
+    ],
+    [
+     "/4GdUXtaljULn6o9ldPMiw9nDCbB.jpg",
+     1692,
+     0
+    ],
+    [
+     "/qPd64gQIKndP9ldfk5ac5NiNUD0.jpg",
+     1819,
+     0
+    ],
+    [
+     "/bgtrhWRoTYxlIUinCrVqQAGT3uj.jpg",
+     1311,
+     0
+    ],
+    [
+     "/l7B5nFRnTLBb0cZ5HTv7NPic39k.jpg",
+     1920,
+     0
+    ],
+    [
+     "/oSK2OHPLorUXYpTh63f0XCWkFpW.jpg",
+     2885,
+     0
+    ],
+    [
+     "/6NBnuOD2mzlmKpq8iyJbvdaovPo.jpg",
+     2896,
+     0
+    ],
+    [
+     "/m6jGH7ADOzPIKNKAZdupOA6ZsNP.jpg",
+     2886,
+     0
+    ],
+    [
+     "/bM8zLzWJGSbS8Q21LuxgUgFqcvy.jpg",
+     1672,
+     0
+    ],
+    [
+     "/2xFNmCTa884zQh6B7RBoYsh5O5C.jpg",
+     1672,
+     0
+    ],
+    [
+     "/jIkBY7Ht3NCG5ERCFFOXjmG6HzJ.jpg",
+     1670,
+     0
+    ]
+   ]
+  },
+  "suenos": {
+   "tmdb": 2323,
+   "titulo": "Campo de sueños",
+   "original": "Field of Dreams",
+   "fecha": "1989-04-21",
+   "es": [
+    {
+     "iso_3166_1": "ES",
+     "release_dates": [
+      {
+       "certification": "APTA",
+       "descriptors": [],
+       "iso_639_1": "es",
+       "note": "",
+       "release_date": "1990-02-14T00:00:00.000Z",
+       "type": 3
+      }
+     ]
+    }
+   ],
+   "min": 106,
+   "temporadas": [],
+   "generos": [
+    "Drama",
+    "Fantasía"
+   ],
+   "sinopsis": "Un granjero de Iowa (Kevin Costner), casado y con una hija, tiene un día una experiencia sobrenatural: una misteriosa voz le ordena construir en sus tierras de cultivo un campo de béisbol para que las viejas glorias de ese deporte bajen del cielo y vuelvan a jugar...",
+   "presupuesto": 15000000,
+   "taquilla": 84431625,
+   "direccion": [
+    "Phil Alden Robinson",
+    "John Lindley"
+   ],
+   "reparto": [
+    "Kevin Costner",
+    "Amy Madigan",
+    "Gaby Hoffmann",
+    "Ray Liotta",
+    "Timothy Busfield",
+    "James Earl Jones",
+    "Burt Lancaster",
+    "Frank Whaley"
+   ],
+   "fondos": [
+    [
+     "/g5gwbwR98yN1TvycqHCJZhCPa7O.jpg",
+     1920,
+     4
+    ],
+    [
+     "/truDuwEGbE1qwYP1IY1ymkJNZda.jpg",
+     1920,
+     2
+    ],
+    [
+     "/4srHHwIQvDEw4Ya42Cdfn3V1yhb.jpg",
+     1920,
+     2
+    ],
+    [
+     "/3yDqfGE5YZKMa6PiI0vxHowR1Pg.jpg",
+     1920,
+     2
+    ],
+    [
+     "/c2n5iJNo6MtXP0rE9LYwkaW9XmN.jpg",
+     3840,
+     2
+    ],
+    [
+     "/3hxGPkmIEIgd7OZbnqyW6rtSXCH.jpg",
+     2048,
+     0
+    ],
+    [
+     "/2AWo623mhcrSo46f7gmqH4clgV8.jpg",
+     3840,
+     0
+    ],
+    [
+     "/g0oa6QpxNN4SmfbKUpD4Kp1N6bh.jpg",
+     3000,
+     0
+    ],
+    [
+     "/lYAhYUR2kORi2M1WjLOzZ0U12zF.jpg",
+     2440,
+     0
+    ],
+    [
+     "/hhTetGsfPVEgQRPSkpMRQTbCHj.jpg",
+     3592,
+     0
+    ],
+    [
+     "/vpUVoAYZbkbri7TZPhrqMlcWK9j.jpg",
+     2048,
+     0
+    ],
+    [
+     "/2X1Y7cqxcia4DJwaMooK6IQJeTA.jpg",
+     3494,
+     0
+    ],
+    [
+     "/7lWee7xf7UMxSxGnwabHx6fue1E.jpg",
+     1968,
+     0
+    ],
+    [
+     "/4mK8crErjwYopIrSuTncYLHR2ML.jpg",
+     3840,
+     0
+    ],
+    [
+     "/6xirpEMRYzj6rM6EKfluI1m5Vrx.jpg",
+     1974,
+     0
+    ],
+    [
+     "/9PBDHl1I8HU63wcKdiitU3q5mwR.jpg",
+     2048,
+     0
+    ],
+    [
+     "/yJ5GCTgbzEFrKEm4cTl6E3XM4IT.jpg",
+     2021,
+     0
+    ],
+    [
+     "/hiw4XAlYcujIYCYWZ3od1QKsuhh.jpg",
+     2500,
+     0
+    ],
+    [
+     "/iKwI0qiAmDmXzMU3bXX9b8pwkpY.jpg",
+     2048,
+     0
+    ],
+    [
+     "/coon6Ci5SUAdqUj1JecHjo5ML3p.jpg",
+     2160,
+     0
+    ],
+    [
+     "/irYpjsJeM92hLsw5Zpb7SdSwOUN.jpg",
+     2048,
+     0
+    ],
+    [
+     "/eZCUbtDT5stYFnSEcnyjnN3lN1S.jpg",
+     2400,
+     0
+    ],
+    [
+     "/blmnZUv7McDz2b95PCtANuSTWio.jpg",
+     3691,
+     0
+    ],
+    [
+     "/AoXPEscWkEMgTxCGAj6YLj6PStg.jpg",
+     3691,
+     0
+    ],
+    [
+     "/wNzkyuR13p35AFha8EBo4zYN89a.jpg",
+     3691,
+     0
+    ],
+    [
+     "/kvosYwbnfGjGE40P0J4RKp6btKr.jpg",
+     3691,
+     0
+    ],
+    [
+     "/wxBsEjJkCTgdgZgX0AvYi462W4W.jpg",
+     3691,
+     0
+    ],
+    [
+     "/wSKoIMDwEsFJDKyAIbMYsiyVcOJ.jpg",
+     3691,
+     0
+    ],
+    [
+     "/5zGet49oPok2NQrv4ONv2fK197m.jpg",
+     3691,
+     0
+    ],
+    [
+     "/fJMtAqU0gEvslp8s0LSWcye0NSi.jpg",
+     3691,
+     0
+    ],
+    [
+     "/wcS9Xpg91Hj8ylKYDvPs7U4pZnq.jpg",
+     3691,
+     0
+    ],
+    [
+     "/lUat9zUsDwcQRcA6xm3Evd9DjIZ.jpg",
+     2400,
+     0
+    ],
+    [
+     "/8XvFN9OrUwTTx6XGTbJ6vTmH0sx.jpg",
+     2898,
+     0
+    ],
+    [
+     "/piqihKdEwJomWnIVLv3Jt4eQakY.jpg",
+     2905,
+     0
+    ],
+    [
+     "/Zzf2FLlMnAgfjptfrShvJ92060.jpg",
+     2901,
+     0
+    ],
+    [
+     "/grytkUxsEIgeZW26NvwcKReJ20x.jpg",
+     2894,
+     0
+    ]
+   ]
+  }
+ }
+}
